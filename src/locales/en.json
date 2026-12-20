@@ -1,0 +1,3608 @@
+{
+  "countries": {
+    "oR>=1rtM!6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Bulgaria|The Republic of Bulgaria",
+      "Accepted Capital": "Sofia"
+    },
+    "VS[?t``*AW": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "United Arab Emirates|United Arab Emirates, The|UAE",
+      "Accepted Capital": "Abu Dhabi"
+    },
+    "N*pO{jh@bd": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Niger|Niger, The|The Republic of the Niger",
+      "Accepted Capital": "Niamey"
+    },
+    "XKTKT90XqQ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Gabon|The Gabonese Republic",
+      "Accepted Capital": "Libreville"
+    },
+    "0(>0sS716N": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Guyana|The Co-operative Republic of Guyana",
+      "Accepted Capital": "Georgetown"
+    },
+    "O4hYE1Fi}B": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Malta|The Republic of Malta",
+      "Accepted Capital": "Valletta"
+    },
+    ":J#<hUrJkW": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Georgia",
+      "Accepted Capital": "Tbilisi|Tiflis"
+    },
+    "ERfOujTYQT": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Melanesia",
+      "Accepted Country": "Vanuatu|The Republic of Vanuatu",
+      "Accepted Capital": "Port Vila"
+    },
+    "ada7AHyJce": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Norway|The Kingdom of Norway",
+      "Accepted Capital": "Oslo"
+    },
+    "6:UlZ51=oX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Luxembourg|The Grand Duchy of Luxembourg",
+      "Accepted Capital": "Luxembourg|Luxembourg City"
+    },
+    "Bfp(3$2#_H": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Monaco|The Principality of Monaco",
+      "Accepted Capital": "Monaco"
+    },
+    "PVKKGo9m2X": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Indonesia|The Republic of Indonesia",
+      "Accepted Capital": "Jakarta"
+    },
+    "Iow_8gTO9g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Brazil|The Federative Republic of Brazil",
+      "Accepted Capital": "Brasília"
+    },
+    "@:H?/Kb8dS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Nigeria|The Federal Republic of Nigeria",
+      "Accepted Capital": "Abuja"
+    },
+    "/<Lw]eaIrd": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Mozambique|The Republic of Mozambique",
+      "Accepted Capital": "Maputo"
+    },
+    "(_pt(njX.V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Tunisia|The Republic of Tunisia",
+      "Accepted Capital": "Tunis"
+    },
+    "F`3c^xJ#h9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "Japan",
+      "Accepted Capital": "Tokyo"
+    },
+    "ehlkZFlIMQ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Venezuela|The Bolivarian Republic of Venezuela",
+      "Accepted Capital": "Caracas"
+    },
+    ":.[#LRy1sT": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Grenada",
+      "Accepted Capital": "St. George’s|Saint Georges|St Georges"
+    },
+    "Cvx#]L/X=S": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Burundi|The Republic of Burundi",
+      "Accepted Capital": "Gitega"
+    },
+    "}38NlvOH>f": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "El Salvador|The Republic of El Salvador",
+      "Accepted Capital": "San Salvador"
+    },
+    "|6/+MvR*ig": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Croatia|The Republic of Croatia",
+      "Accepted Capital": "Zagreb"
+    },
+    "h(Ii$X[,tV": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Guinea|The Republic of Guinea",
+      "Accepted Capital": "Conakry"
+    },
+    "8D8r2KX<(5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain",
+      "Accepted Capital": "London"
+    },
+    "19Exd8c9M8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Rwanda|The Republic of Rwanda",
+      "Accepted Capital": "Kigali"
+    },
+    "U@sh>.5h&R": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Melanesia",
+      "Accepted Country": "Papua New Guinea|The Independent State of Papua New Guinea|PNG",
+      "Accepted Capital": "Port Moresby"
+    },
+    "y=o%Z:{AhS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Somalia|The Federal Republic of Somalia",
+      "Accepted Capital": "Mogadishu"
+    },
+    "~+0eGFqa-X": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Jordan|The Hashemite Kingdom of Jordan",
+      "Accepted Capital": "Amman"
+    },
+    "*HJimXz!;V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "India|The Republic of India",
+      "Accepted Capital": "New Delhi|Delhi"
+    },
+    "~bQBpjsWv5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Country": "Turkmenistan",
+      "Accepted Capital": "Ashgabat"
+    },
+    "iOXRC|=6e9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Portugal|The Portuguese Republic",
+      "Accepted Capital": "Lisbon"
+    },
+    "AXb6S.rs54": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Uganda|The Republic of Uganda",
+      "Accepted Capital": "Kampala"
+    },
+    "PpvaOSMntB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "South Sudan|The Republic of South Sudan",
+      "Accepted Capital": "Juba"
+    },
+    "xu$1w9@|zQ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Hungary",
+      "Accepted Capital": "Budapest"
+    },
+    "WF{qrU*[vB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Dominican Republic|Dominican Republic, The",
+      "Accepted Capital": "Santo Domingo"
+    },
+    "/J<r$z>j.D": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Cameroon|The Republic of Cameroon",
+      "Accepted Capital": "Yaoundé"
+    },
+    "Kzrr6-PTYF": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Singapore|The Republic of Singapore",
+      "Accepted Capital": "Singapore"
+    },
+    "E_iUv)rneL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Eritrea|The State of Eritrea",
+      "Accepted Capital": "Asmara"
+    },
+    "1Ic.]vOaxH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Belarus|The Republic of Belarus",
+      "Accepted Capital": "Minsk"
+    },
+    "sTb#FKu*8E": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Togo|The Togolese Republic",
+      "Accepted Capital": "Lomé"
+    },
+    ",63@V.OWXE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Tuvalu",
+      "Accepted Capital": "Funafuti"
+    },
+    "5/~4hO?E(9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Cyprus|The Republic of Cyprus",
+      "Accepted Capital": "Nicosia"
+    },
+    "@cqcZ=LrEG": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Russia|The Russian Federation|Russian Federation",
+      "Accepted Capital": "Moscow"
+    },
+    "?wgFDCVx(g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Sierra Leone|The Republic of Sierra Leone",
+      "Accepted Capital": "Freetown"
+    },
+    "`dH^F2q;0N": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Côte d’Ivoire (Ivory Coast)|Côte d’Ivoire / Ivory Coast, The|The Republic of Côte d’Ivoire|Ivory Coast|Côte d’Ivoire",
+      "Accepted Capital": "Yamoussoukro|Abidjan|Yamoussoukro Abidjan"
+    },
+    "DY:(BBML45": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Vatican City|Holy See, The / Vatican City State|Holy See|Vatican City State|Vatican",
+      "Accepted Capital": "Vatican City|Vatican"
+    },
+    "Id;KY2.Zv2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Barbados",
+      "Accepted Capital": "Bridgetown"
+    },
+    "hb9hZq^kET": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Southern Africa",
+      "Accepted Country": "Lesotho|The Kingdom of Lesotho",
+      "Accepted Capital": "Maseru"
+    },
+    "?4L`pU0VFS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Sri Lanka|The Democratic Socialist Republic of Sri Lanka",
+      "Accepted Capital": "Sri Jayawardenepura|Colombo|Sri Jayawardenepura Colombo|Sri Jayawardenepura Kotte|Kotte"
+    },
+    "-mT~%fvI}a": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Greece|The Hellenic Republic",
+      "Accepted Capital": "Athens"
+    },
+    "u`4EZP%ZG7": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "Australia|The Commonwealth of Australia",
+      "Accepted Capital": "Canberra"
+    },
+    "8gkk;9[e+P": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Israel|The State of Israel",
+      "Accepted Capital": "Jerusalem"
+    },
+    "AHEj5h6mAE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Syria|Syrian Arab Republic",
+      "Accepted Capital": "Damascus"
+    },
+    "DnzV<X~qz5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Country": "Kazakhstan|The Republic of Kazakhstan",
+      "Accepted Capital": "Astana|Nur-Sultan"
+    },
+    "9/~EF3!/^B": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Saint Vincent and the Grenadines|St Vincent and the Grenadines|Saint Vincent",
+      "Accepted Capital": "Kingstown"
+    },
+    "`pr([$8Lgf": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "China|The People’s Republic of China",
+      "Accepted Capital": "Beijing|Peking"
+    },
+    "SKdq$X}Xx3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Latvia|The Republic of Latvia",
+      "Accepted Capital": "Riga"
+    },
+    "}Ilg8zNS?d": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Malaysia",
+      "Accepted Capital": "Kuala Lumpur|Putrajaya|Kuala Lumpur Putrajaya"
+    },
+    "<QoW%NcKrK": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Ukraine",
+      "Accepted Capital": "Kyiv|Kiev"
+    },
+    "<@!I2Jg@|I": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Melanesia",
+      "Accepted Country": "Fiji|The Republic of Fiji",
+      "Accepted Capital": "Suva"
+    },
+    "JbLWQ$Gnm4": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Costa Rica|The Republic of Costa Rica",
+      "Accepted Capital": "San José"
+    },
+    "?DyVU[T~UN": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Ethiopia|The Federal Democratic Republic of Ethiopia",
+      "Accepted Capital": "Addis Ababa"
+    },
+    "?PB8JnHe$2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Iran|The Islamic Republic of Iran",
+      "Accepted Capital": "Tehran"
+    },
+    "hZ{:i7U)NP": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Egypt|The Arab Republic of Egypt",
+      "Accepted Capital": "Cairo"
+    },
+    "g!FCa@*gg6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Libya|The State of Libya",
+      "Accepted Capital": "Tripoli"
+    },
+    "]@*D;iw*pR": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Angola|The Republic of Angola",
+      "Accepted Capital": "Luanda"
+    },
+    "C6(V;Gr948": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Brunei|The Nation of Brunei, the Abode of Peace|Brunei Darussalam",
+      "Accepted Capital": "Bandar Seri Begawan"
+    },
+    "co$i5(F;XY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Belgium|The Kingdom of Belgium",
+      "Accepted Capital": "Brussels"
+    },
+    "a9h=P*b$wa": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Saint Kitts and Nevis|Federation of Saint Christopher and Nevis|St Kitts and Nevis",
+      "Accepted Capital": "Basseterre"
+    },
+    "lWS.*0CcIP": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Morocco|The Kingdom of Morocco",
+      "Accepted Capital": "Rabat"
+    },
+    "F5NNcICAta": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Laos|The Lao People’s Democratic Republic",
+      "Accepted Capital": "Vientiane"
+    },
+    "5j&Y=(GE-Q": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Lebanon|The Lebanese Republic",
+      "Accepted Capital": "Beirut"
+    },
+    "T3{minWz.R": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Southern Africa",
+      "Accepted Country": "Botswana|The Republic of Botswana",
+      "Accepted Capital": "Gaborone"
+    },
+    "?A?Iesmkr6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Austria|The Republic of Austria",
+      "Accepted Capital": "Vienna"
+    },
+    "J8`|ig,1e1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Italy|The Italian Republic",
+      "Accepted Capital": "Rome"
+    },
+    "`wj~({4%sN": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Bhutan|The Kingdom of Bhutan",
+      "Accepted Capital": "Thimphu"
+    },
+    "YwANqL4U{8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Algeria|The People’s Democratic Republic of Algeria",
+      "Accepted Capital": "Algiers"
+    },
+    "I.vxEBLmK8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Iraq|The Republic of Iraq",
+      "Accepted Capital": "Baghdad"
+    },
+    "%i|[/(bf^W": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Seychelles|The Republic of Seychelles",
+      "Accepted Capital": "Victoria"
+    },
+    "SsFHc$!dDg": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Slovenia|The Republic of Slovenia",
+      "Accepted Capital": "Ljubljana"
+    },
+    "!x%nh.7sME": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Switzerland|The Swiss Confederation",
+      "Accepted Capital": "Bern"
+    },
+    "Nz3QeS1bmB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "Mongolia|The State of Mongolia",
+      "Accepted Capital": "Ulaanbaatar|Ulan Bator"
+    },
+    "-9[2mNyL.3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "New Zealand",
+      "Accepted Capital": "Wellington"
+    },
+    "-3GfOX(}>5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "South Korea|The Republic of Korea|Korea|ROK",
+      "Accepted Capital": "Seoul"
+    },
+    "y1Yf|i&x0h": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Thailand|The Kingdom of Thailand",
+      "Accepted Capital": "Bangkok|Krung Thep"
+    },
+    "9;?*-qYBT5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Vietnam|The Socialist Republic of Vietnam|Viet Nam",
+      "Accepted Capital": "Hanoi|Ha Noi"
+    },
+    "8+$X1z_:QP": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Moldova|The Republic of Moldova",
+      "Accepted Capital": "Chișinău|Kishinev"
+    },
+    ".o!^s+vnoU": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Liechtenstein|The Principality of Liechtenstein",
+      "Accepted Capital": "Vaduz"
+    },
+    "xC_3ub<2%B": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Cambodia|The Kingdom of Cambodia",
+      "Accepted Capital": "Phnom Penh"
+    },
+    "JA0o>%;?sX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Finland|The Republic of Finland",
+      "Accepted Capital": "Helsinki"
+    },
+    "+gb$o_:EhY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Armenia|The Republic of Armenia",
+      "Accepted Capital": "Yerevan"
+    },
+    "ZU[J4EwcF1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Saudi Arabia|The Kingdom of Saudi Arabia",
+      "Accepted Capital": "Riyadh"
+    },
+    "yCXgpwzWeY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Spain|The Kingdom of Spain",
+      "Accepted Capital": "Madrid"
+    },
+    ":=yeLBw>fc": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Honduras|The Republic of Honduras",
+      "Accepted Capital": "Tegucigalpa"
+    },
+    "Q*T3^3y`HH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Bosnia and Herzegovina|Bosnia",
+      "Accepted Capital": "Sarajevo"
+    },
+    "nZ;>EF%e~e": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Mexico|The United Mexican States",
+      "Accepted Capital": "Mexico City|Mexico"
+    },
+    "ygJ1dYYG?2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Zimbabwe|The Republic of Zimbabwe",
+      "Accepted Capital": "Harare"
+    },
+    "&9MkDLtV*5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Cabo Verde|The Republic of Cabo Verde|Cape Verde",
+      "Accepted Capital": "Praia"
+    },
+    "jKM}!cUcIJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Uruguay|The Oriental Republic of Uruguay",
+      "Accepted Capital": "Montevideo"
+    },
+    "7EPRa@c=dI": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Kuwait|The State of Kuwait",
+      "Accepted Capital": "Kuwait City|Kuwait"
+    },
+    "{]LD*)O<tD": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Southern Africa",
+      "Accepted Country": "Namibia|The Republic of Namibia",
+      "Accepted Capital": "Windhoek"
+    },
+    "2tg=O]xDlb": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Turkey|The Republic of Turkey|Turkiye",
+      "Accepted Capital": "Ankara"
+    },
+    "RZyZRFnndf": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Guatemala|The Republic of Guatemala",
+      "Accepted Capital": "Guatemala City|Guatemala"
+    },
+    "A3:tLu9[@5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Cuba|The Republic of Cuba",
+      "Accepted Capital": "Havana"
+    },
+    "ym{xp>(FYB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Trinidad and Tobago|The Republic of Trinidad and Tobago|Trinidad",
+      "Accepted Capital": "Port of Spain"
+    },
+    "*H;UrD@XwZ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Mali|The Republic of Mali",
+      "Accepted Capital": "Bamako"
+    },
+    "KVs1*@(~y8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Haiti|The Republic of Haiti",
+      "Accepted Capital": "Port-au-Prince"
+    },
+    "UDa+UgD}nW": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Netherlands|Netherlands, The|The Kingdom of the Netherlands|Holland",
+      "Accepted Capital": "Amsterdam|The Hague|Amsterdam The Hague|Hague"
+    },
+    ":l`|,zdV?S": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Denmark|The Kingdom of Denmark",
+      "Accepted Capital": "Copenhagen"
+    },
+    "4`7bfza6hK": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Marshall Islands|Marshall Islands, The|The Republic of the Marshall Islands",
+      "Accepted Capital": "Majuro"
+    },
+    "g7bUFu[G=V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Colombia|The Republic of Colombia",
+      "Accepted Capital": "Bogotá"
+    },
+    "YJ;UCqZ3YB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Southern Africa",
+      "Accepted Country": "Eswatini|The Kingdom of Eswatini|Swaziland",
+      "Accepted Capital": "Mbabane|Lobamba|Mbabane Lobamba"
+    },
+    "c$sOD1KdkS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Bolivia|The Plurinational State of Bolivia",
+      "Accepted Capital": "Sucre|La Paz|Sucre La Paz"
+    },
+    "tf,Vj@-]WJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Afghanistan|Islamic Emirate of Afghanistan",
+      "Accepted Capital": "Kabul"
+    },
+    "G76uDkMi;4": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Sweden|The Kingdom of Sweden",
+      "Accepted Capital": "Stockholm"
+    },
+    "-+]iX0K/)a": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Sao Tome and Principe|The Democratic Republic of São Tomé and Príncipe",
+      "Accepted Capital": "São Tomé"
+    },
+    "LGsF_`IVI9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Benin|The Republic of Benin",
+      "Accepted Capital": "Porto-Novo|Cotonou|Porto-Novo Cotonou"
+    },
+    "QAjp~%M9hf": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Madagascar|The Republic of Madagascar",
+      "Accepted Capital": "Antananarivo"
+    },
+    "JJyJ)H16CG": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Ireland|Ireland / Republic of Ireland|Republic of Ireland",
+      "Accepted Capital": "Dublin"
+    },
+    "#u9#tn8pc5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Maldives|The Republic of Maldives",
+      "Accepted Capital": "Malé"
+    },
+    "O5qJvD}_~8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Nicaragua|The Republic of Nicaragua",
+      "Accepted Capital": "Managua"
+    },
+    "CdZ1p/N0XB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Czech Republic|The Czech Republic|Czechia",
+      "Accepted Capital": "Prague"
+    },
+    "z(QLj:?q%D": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Romania",
+      "Accepted Capital": "Bucharest"
+    },
+    ">$5PC|4I^c": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Tonga|The Kingdom of Tonga",
+      "Accepted Capital": "Nukuʻalofa"
+    },
+    "}=}{OZq;TL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Azerbaijan|The Republic of Azerbaijan",
+      "Accepted Capital": "Baku"
+    },
+    "P<&hTNZ6/6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Comoros|Comoros, The|The Union of the Comoros",
+      "Accepted Capital": "Moroni"
+    },
+    "4E?G+@kd#C": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Panama|The Republic of Panamá",
+      "Accepted Capital": "Panama City|Panama"
+    },
+    "I@7q6QuE`F": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Country": "Kyrgyzstan|The Kyrgyz Republic",
+      "Accepted Capital": "Bishkek"
+    },
+    "%E*|yB:^ZY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Zambia|The Republic of Zambia",
+      "Accepted Capital": "Lusaka"
+    },
+    "059V_A<EwL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Kenya|The Republic of Kenya",
+      "Accepted Capital": "Nairobi"
+    },
+    "upo`b7cWGb": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Montenegro",
+      "Accepted Capital": "Podgorica"
+    },
+    "KREi!`P(OZ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Ghana|The Republic of Ghana",
+      "Accepted Capital": "Accra"
+    },
+    "WW^dtlILrR": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Equatorial Guinea|The Republic of Equatorial Guinea",
+      "Accepted Capital": "Ciudad de la Paz|Malabo|Ciudad de la Paz Malabo|Oyala"
+    },
+    "J8WM#KY*oQ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Southern Africa",
+      "Accepted Country": "South Africa|The Republic of South Africa",
+      "Accepted Capital": "Pretoria|Cape Town|Bloemfontein|Pretoria Cape Town Bloemfontein"
+    },
+    "3>M!/Y6nNN": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Senegal|The Republic of Senegal",
+      "Accepted Capital": "Dakar"
+    },
+    "E1~exZ@s`C": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Andorra|The Principality of Andorra",
+      "Accepted Capital": "Andorra la Vella"
+    },
+    "+tt$|8d=qQ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Djibouti|The Republic of Djibouti",
+      "Accepted Capital": "Djibouti City|Djibouti"
+    },
+    "8Fg3S1x%Ae": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Jamaica",
+      "Accepted Capital": "Kingston"
+    },
+    "=T?6EYUCFL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Serbia|The Republic of Serbia",
+      "Accepted Capital": "Belgrade"
+    },
+    "KKGa|[&3ye": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Iceland",
+      "Accepted Capital": "Reykjavík"
+    },
+    "Pw[HLt|jG6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Suriname|The Republic of Suriname",
+      "Accepted Capital": "Paramaribo"
+    },
+    "*zKWw4|slB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Country": "Tajikistan|The Republic of Tajikistan",
+      "Accepted Capital": "Dushanbe"
+    },
+    "DB.e2ekl^8": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Malawi|The Republic of Malawi",
+      "Accepted Capital": "Lilongwe"
+    },
+    "}>qCu7*-JJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Bahrain|The Kingdom of Bahrain",
+      "Accepted Capital": "Manama"
+    },
+    "WuKGJMLw7e": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Lithuania|The Republic of Lithuania",
+      "Accepted Capital": "Vilnius"
+    },
+    "]ZX>GX@45J": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Philippines|Philippines, The|The Republic of the Philippines",
+      "Accepted Capital": "Manila"
+    },
+    "FDvG/Yt8i9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Cook Islands",
+      "Accepted Capital": "Avarua"
+    },
+    "*^P!Qo=WlE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Dominica|The Commonwealth of Dominica",
+      "Accepted Capital": "Roseau"
+    },
+    "s)##>r6z@A": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Burkina Faso",
+      "Accepted Capital": "Ouagadougou / Wagadugu|Ouagadougou|Wagadugu"
+    },
+    "Lb/C>U^B(R": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Guinea-Bissau|The Republic of Guinea-Bissau",
+      "Accepted Capital": "Bissau"
+    },
+    "AZ6r,;!ERM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Paraguay|The Republic of Paraguay",
+      "Accepted Capital": "Asunción"
+    },
+    "1|Ft.Eaq|Y": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Liberia|The Republic of Liberia",
+      "Accepted Capital": "Monrovia"
+    },
+    "hME[lhLX=T": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "San Marino|The Republic of San Marino",
+      "Accepted Capital": "San Marino|City of San Marino"
+    },
+    "#jZmQ($KcO": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Nepal|The Federal Democratic Republic of Nepal",
+      "Accepted Capital": "Kathmandu"
+    },
+    "9J(&Mx0-d5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Country": "Belize",
+      "Accepted Capital": "Belmopan"
+    },
+    "AtqE[OB~nX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Tanzania|The United Republic of Tanzania",
+      "Accepted Capital": "Dodoma|Dar es Salaam|Dodoma Dar es Salaam"
+    },
+    "`b!X>)/qN6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Estonia|The Republic of Estonia",
+      "Accepted Capital": "Tallinn"
+    },
+    "Fn_eve3!8b": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Chile|The Republic of Chile",
+      "Accepted Capital": "Santiago de Chile|Santiago"
+    },
+    "(^ehk~TVVL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Albania|The Republic of Albania",
+      "Accepted Capital": "Tirana"
+    },
+    "}.r9>F&PU6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Antigua and Barbuda|Antigua",
+      "Accepted Capital": "Saint John’s|St. John's|St Johns|Saint Johns"
+    },
+    "[AlvxyQD)9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Bangladesh|The People’s Republic of Bangladesh",
+      "Accepted Capital": "Dhaka"
+    },
+    "0o9zH0FBl6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Slovakia|The Slovak Republic",
+      "Accepted Capital": "Bratislava"
+    },
+    "UXqXG7i[>3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "North Macedonia|Republic of North Macedonia|Macedonia",
+      "Accepted Capital": "Skopje"
+    },
+    "mtsb9iKPw7": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Palau|The Republic of Palau",
+      "Accepted Capital": "Ngerulmud|Melekeok"
+    },
+    ",8~Q0-WSK5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Argentina|The Argentine Republic",
+      "Accepted Capital": "Buenos Aires"
+    },
+    "NLTgB@%XcH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Saint Lucia|St Lucia",
+      "Accepted Capital": "Castries"
+    },
+    "W^pKc9:J+R": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "France|The French Republic",
+      "Accepted Capital": "Paris"
+    },
+    "5U7kwbQZu5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Oman|The Sultanate of Oman",
+      "Accepted Capital": "Muscat"
+    },
+    "/|0YWl]oyI": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Mauritania|The Islamic Republic of Mauritania",
+      "Accepted Capital": "Nouakchott"
+    },
+    "WugsyTgd-V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Country": "United States|United States, The|The United States of America|United States of America|USA|US|America",
+      "Accepted Capital": "Washington, D.C.|Washington|D.C.|Washington DC"
+    },
+    "NU7SVs2)QU": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Chad|The Republic of Chad",
+      "Accepted Capital": "N’Djamena|Ndjamena"
+    },
+    "+PV^7j1qU2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Country": "Germany|The Federal Republic of Germany",
+      "Accepted Capital": "Berlin"
+    },
+    ">Wh(|fSA5J": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "The Gambia|Gambia, The|The Republic of The Gambia|Gambia",
+      "Accepted Capital": "Banjul"
+    },
+    "T2&0Z#,)g1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Democratic Republic of the Congo|Congo, The Democratic Republic of the|The Democratic Republic of the Congo|DRC|DR Congo|Congo-Kinshasa",
+      "Accepted Capital": "Kinshasa"
+    },
+    "[BEj4fV,:H": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Peru|The Republic of Perú",
+      "Accepted Capital": "Lima"
+    },
+    "y{Pd;/pti4": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Mauritius|The Republic of Mauritius",
+      "Accepted Capital": "Port Louis"
+    },
+    "V|Uj!0=$ED": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Sudan|Sudan, The|The Republic of the Sudan",
+      "Accepted Capital": "Khartoum"
+    },
+    "R</El|42]a": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Country": "Poland|The Republic of Poland",
+      "Accepted Capital": "Warsaw"
+    },
+    "B|2OnMNWfe": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Ecuador|The Republic of Ecuador",
+      "Accepted Capital": "Quito"
+    },
+    "THXm<}[ekB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Qatar|The State of Qatar",
+      "Accepted Capital": "Doha"
+    },
+    ":Dz/~:^MPH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Central African Republic|Central African Republic, The|CAR",
+      "Accepted Capital": "Bangui"
+    },
+    "VIuiJc2GN7": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "North Korea|The Democratic People’s Republic of Korea|DPRK",
+      "Accepted Capital": "Pyongyang"
+    },
+    "l9`&E`0ltY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "The Bahamas|Bahamas, The|The Commonwealth of The Bahamas|Bahamas",
+      "Accepted Capital": "Nassau"
+    },
+    "$)Gu,mycgM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Yemen|The Republic of Yemen",
+      "Accepted Capital": "Sanaa|Aden|Sanaa Aden|Sana'a"
+    },
+    ";38/$KR{uX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Samoa|The Independent State of Samoa",
+      "Accepted Capital": "Apia"
+    },
+    "DVv)<c7!N3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Timor-Leste (East Timor)|The Democratic Republic of Timor-Leste|Timor-Leste|East Timor",
+      "Accepted Capital": "Dili"
+    },
+    "we}T$`XaQP": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Middle Africa",
+      "Accepted Country": "Republic of the Congo|Congo, The Republic of the|The Republic of the Congo|Congo|Congo-Brazzaville",
+      "Accepted Capital": "Brazzaville"
+    },
+    ";CTkJe+G,2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Country": "Pakistan|The Islamic Republic of Pakistan",
+      "Accepted Capital": "Islamabad"
+    },
+    "h(b4|U<7a2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Micronesia|The Federated States of Micronesia|Federated States of Micronesia|FSM",
+      "Accepted Capital": "Palikir"
+    },
+    "|]y~6zwUJN": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Country": "Uzbekistan|The Republic of Uzbekistan",
+      "Accepted Capital": "Tashkent"
+    },
+    "8*M+>/Rk!Y": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Nauru|Naoero|The Republic of Naoero",
+      "Accepted Capital": "Yaren"
+    },
+    "m^bAHas9Ye": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Country": "Canada",
+      "Accepted Capital": "Ottawa"
+    },
+    "b%*RhDVZ6d": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Country": "Myanmar (Burma)|The Republic of the Union of Myanmar|Myanmar|Burma",
+      "Accepted Capital": "Naypyidaw|Nay Pyi Taw"
+    },
+    "ZF4!Y<ZE=M": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Melanesia",
+      "Accepted Country": "Solomon Islands|The Solomon Islands",
+      "Accepted Capital": "Honiara"
+    },
+    "*XYXqu>mcU": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Kiribati|The Republic of Kiribati",
+      "Accepted Capital": "South Tarawa|Tarawa"
+    },
+    "l]Pn[|0e?g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Guadeloupe",
+      "Accepted Capital": "Basse-Terre"
+    },
+    "R/mlRiJJ(S": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Anguilla",
+      "Accepted Capital": "The Valley|Valley"
+    },
+    "uOCoQ#v&bM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Curaçao",
+      "Accepted Capital": "Willemstad"
+    },
+    "x0Z*Z^M+Rf": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Falkland Islands",
+      "Accepted Capital": "Stanley"
+    },
+    "xh&y`{j.d9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "Hong Kong|Hong Kong Special Administrative Region of the People’s Republic of China",
+      "Accepted Capital": "Hong Kong"
+    },
+    "Tr2,gKo^%W": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Réunion",
+      "Accepted Capital": "Saint-Denis"
+    },
+    "$_]2|C.@7N": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Isle of Man",
+      "Accepted Capital": "Douglas"
+    },
+    "Y%~5F;^!]g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Martinique",
+      "Accepted Capital": "Fort-de-France"
+    },
+    "SN%~2`A[O5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Niue",
+      "Accepted Capital": "Alofi"
+    },
+    "bHBIer@ik2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe · Channel Islands",
+      "Accepted Country": "Jersey|Bailiwick of Jersey",
+      "Accepted Capital": "Saint Helier"
+    },
+    "xZo$3.|p1L": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "United States Virgin Islands|United States Virgin Islands / Virgin Islands of the United States|Virgin Islands of the United States|US Virgin Islands|USVI",
+      "Accepted Capital": "Charlotte Amalie"
+    },
+    "R#^z4ml$[Z": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Country": "Palestine|State of Palestine",
+      "Accepted Capital": "East Jerusalem|Ramallah|East Jerusalem Ramallah|Jerusalem"
+    },
+    "fy<zQOynIJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Faroe Islands",
+      "Accepted Capital": "Tórshavn"
+    },
+    "#;ZjR.uNDP": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Sint Maarten",
+      "Accepted Capital": "Philipsburg"
+    },
+    "i%I;Xy}`2W": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Svalbard and Jan Mayen|Svalbard",
+      "Accepted Capital": "Longyearbyen"
+    },
+    "|aeqi~YGF1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Country": "Western Sahara|Western Sahara / Sahrawi Republic|Sahrawi Arab Democratic Republic|Sahrawi Republic",
+      "Accepted Capital": "El Aaiún|Laayoune"
+    },
+    "ar)yMDh?#V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "Macau|Macao / Macau|Macao Special Administrative Region of the People’s Republic of China|Macao",
+      "Accepted Capital": "Macao"
+    },
+    ",|PfeG8D?W": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Wallis and Futuna|Territory of the Wallis and Futuna Islands",
+      "Accepted Capital": "Mata-Utu"
+    },
+    "M/z}E^z;Wd": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Melanesia",
+      "Accepted Country": "New Caledonia",
+      "Accepted Capital": "Nouméa"
+    },
+    "ihxy3i@HLL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "British Virgin Islands|Virgin Islands / British Virgin Islands|Virgin Islands|BVI",
+      "Accepted Capital": "Road Town"
+    },
+    "x!C:8Qo#nd": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Country": "Bermuda",
+      "Accepted Capital": "Hamilton"
+    },
+    "[C2J,dXB(L": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Northern Mariana Islands|Commonwealth of the Northern Mariana Islands",
+      "Accepted Capital": "Saipan"
+    },
+    "rjMipp$0Q2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Country": "Greenland",
+      "Accepted Capital": "Nuuk"
+    },
+    ";4wp|``j^f": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Saint-Martin|St Martin",
+      "Accepted Capital": "Marigot"
+    },
+    "s-B;fDfR-T": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Kosovo|Republic of Kosovo",
+      "Accepted Capital": "Pristina"
+    },
+    "Qi/]~9ban": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Aruba",
+      "Accepted Capital": "Oranjestad"
+    },
+    "SPtOsMKm:O": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "American Samoa",
+      "Accepted Capital": "Pago Pago|Fagatogo|Pago Pago Fagatogo"
+    },
+    "48e9(JY3Vg": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "French Guiana",
+      "Accepted Capital": "Cayenne"
+    },
+    "Z*7o0+F0@5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Country": "Gibraltar",
+      "Accepted Capital": "Gibraltar"
+    },
+    "w}h1tE:aXG": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Country": "Åland|Åland Islands",
+      "Accepted Capital": "Mariehamn"
+    },
+    "i&Sd#_K>h5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Micronesia",
+      "Accepted Country": "Guam",
+      "Accepted Capital": "Hagåtña"
+    },
+    "Q|3aWrZ$6J": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Turks and Caicos Islands",
+      "Accepted Capital": "Cockburn Town"
+    },
+    "YU_eFqi61C": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Cayman Islands",
+      "Accepted Capital": "George Town"
+    },
+    "8Qpr:H_YWZ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe · Northern Europe · Channel Islands",
+      "Accepted Country": "Guernsey|Bailiwick of Guernsey",
+      "Accepted Capital": "St. Peter Port|Saint Peter Port|St Peter Port"
+    },
+    "i7*Z>BuL0X": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Country": "Taiwan|Republic of China (Taiwan)|Republic of China",
+      "Accepted Capital": "Taipei"
+    },
+    "U<w6E{z97M": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Puerto Rico|Commonwealth of Puerto Rico",
+      "Accepted Capital": "San Juan"
+    },
+    "QrYgV..E.b": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "French Polynesia",
+      "Accepted Capital": "Papeete"
+    },
+    "0znV9zx=1h": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "Mayotte|Department of Mayotte",
+      "Accepted Capital": "Mamoudzou"
+    },
+    "9kO*|mc<u6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "Bouvet Island",
+      "Accepted Capital": "Oslo"
+    },
+    "S]bJaI]Q^5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "British Indian Ocean Territory",
+      "Accepted Capital": "London"
+    },
+    "}VQeA&9X/Q": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Caribbean Netherlands|Bonaire, Sint Eustatius and Saba / Caribbean Netherlands|Bonaire, Sint Eustatius and Saba",
+      "Accepted Capital": "Kralendijk|Oranjestad|The Bottom|Kralendijk Oranjestad The Bottom"
+    },
+    "/kHC}b7:@T": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "Christmas Island|Territory of Christmas Island",
+      "Accepted Capital": "Flying Fish Cove"
+    },
+    "_<~(x|^V*W": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "Cocos (Keeling) Islands|Cocos Islands / Keeling Islands|Cocos Islands|Keeling Islands",
+      "Accepted Capital": "West Island"
+    },
+    "(OK/Cf>PH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Country": "French Southern and Antarctic Lands",
+      "Accepted Capital": "Saint Pierre"
+    },
+    "_97y%f&kvT": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "Heard Island and McDonald Islands",
+      "Accepted Capital": "Canberra"
+    },
+    "^|Z;m%,F#5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Montserrat",
+      "Accepted Capital": "Plymouth|Brades|Plymouth Brades"
+    },
+    "c8G!RY8JEM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Country": "Norfolk Island|Territory of Norfolk Island",
+      "Accepted Capital": "Kingston"
+    },
+    "~mR$8UL@tX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Pitcairn Islands",
+      "Accepted Capital": "Adamstown"
+    },
+    "3+r{*ET=NF": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Caribbean",
+      "Accepted Country": "Saint Barthélemy|St Barts",
+      "Accepted Capital": "Gustavia"
+    },
+    "p)~A579w~E": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Country": "Saint Helena, Ascension and Tristan da Cunha|Saint Helena",
+      "Accepted Capital": "Jamestown"
+    },
+    ",ozSr!+P~3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Country": "Saint Pierre and Miquelon|St Pierre and Miquelon",
+      "Accepted Capital": "Saint-Pierre"
+    },
+    "4w`Ny)g!,e": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Americas · South America",
+      "Accepted Country": "South Georgia and the South Sandwich Islands",
+      "Accepted Capital": "King Edward Point"
+    },
+    "V0gWc%|)HV": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania · Polynesia",
+      "Accepted Country": "Tokelau",
+      "Accepted Capital": "Fakaofo"
+    },
+    "8Cy/OtSmv": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "North America",
+      "Accepted Capital": ""
+    },
+    "E|X~DSSwD6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "Antarctica",
+      "Accepted Capital": ""
+    },
+    "#B%NN3Q?;T": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "Africa",
+      "Accepted Capital": ""
+    },
+    "6<L+0TQ:GC": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "Oceania",
+      "Accepted Capital": ""
+    },
+    "4<1tg5(_<2": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "Europe",
+      "Accepted Capital": ""
+    },
+    "oT];_~NC[A": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "South America",
+      "Accepted Capital": ""
+    },
+    "P7J:OD+s@D": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Continent",
+      "Accepted Country": "Asia",
+      "Accepted Capital": ""
+    },
+    "9x>xD-O8PS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "South China Sea",
+      "Accepted Capital": ""
+    },
+    "4)$jhU1nPK": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Baltic Sea",
+      "Accepted Capital": ""
+    },
+    "Wk[8N(23nc": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Arctic Ocean",
+      "Accepted Capital": ""
+    },
+    "NAiF^d?RgY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "White Sea",
+      "Accepted Capital": ""
+    },
+    "mpdMB^Xr{3": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Celebes Sea",
+      "Accepted Capital": ""
+    },
+    "75u>JGZcKE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Aral Sea",
+      "Accepted Capital": ""
+    },
+    "mYTtwFMKyH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Alaska",
+      "Accepted Capital": ""
+    },
+    "PR!+PUDYrT": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Indian Ocean",
+      "Accepted Capital": ""
+    },
+    ".^}wEPF^T9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of California|Sea of Cortez",
+      "Accepted Capital": ""
+    },
+    "{?3LuyyMjY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Barents Sea",
+      "Accepted Capital": ""
+    },
+    "-xzSmAQz@C": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Celtic Sea",
+      "Accepted Capital": ""
+    },
+    "G5s12?.(QM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Tasman Sea",
+      "Accepted Capital": ""
+    },
+    "Gh#ERd9.`D": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Philippine Sea",
+      "Accepted Capital": ""
+    },
+    "NM<2,ogL9d": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Labrador Sea",
+      "Accepted Capital": ""
+    },
+    "ze/v-C%]Aa": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Adriatic Sea",
+      "Accepted Capital": ""
+    },
+    "]dATTvbavL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Sea of Okhotsk",
+      "Accepted Capital": ""
+    },
+    "aLO2i)}IY": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Guinea",
+      "Accepted Capital": ""
+    },
+    ".+2pWI-GXK": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Caspian Sea",
+      "Accepted Capital": ""
+    },
+    ")UGy7^JAhe": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Carpentaria",
+      "Accepted Capital": ""
+    },
+    "t={r<AoMCc": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Mexico",
+      "Accepted Capital": ""
+    },
+    "K<4Z-12`WE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Banda Sea",
+      "Accepted Capital": ""
+    },
+    "4u>$!$O.WM": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bering Strait",
+      "Accepted Capital": ""
+    },
+    "tYLhH4@@)a": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Aegean Sea",
+      "Accepted Capital": ""
+    },
+    "AIxmGG^0>D": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Arabian Sea",
+      "Accepted Capital": ""
+    },
+    "[L<2/}TrH5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bay of Biscay",
+      "Accepted Capital": ""
+    },
+    "uQz/WVV!#G": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "East China Sea",
+      "Accepted Capital": ""
+    },
+    "3T=]D`p/,g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Pacific Ocean",
+      "Accepted Capital": ""
+    },
+    "BUR<v[i)oB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Atlantic Ocean",
+      "Accepted Capital": ""
+    },
+    ".5_osgT2d": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Coral Sea",
+      "Accepted Capital": ""
+    },
+    "P,3#79}zFR": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Yellow Sea",
+      "Accepted Capital": ""
+    },
+    "R*C=Ri]umE": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "East Siberian Sea",
+      "Accepted Capital": ""
+    },
+    "NI#k/#K1sc": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Red Sea",
+      "Accepted Capital": ""
+    },
+    "KF;cXqu5&P": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Sea of Galilee|Lake Tiberias",
+      "Accepted Capital": ""
+    },
+    "vHj{=8ZYMC": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Norwegian Sea",
+      "Accepted Capital": ""
+    },
+    ";(VJ`Y?,62": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Timor Sea",
+      "Accepted Capital": ""
+    },
+    "20|a2ME`$C": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "North Sea",
+      "Accepted Capital": ""
+    },
+    "%.4)P3fT]5": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Denmark Strait",
+      "Accepted Capital": ""
+    },
+    "uO*Z5~3K*1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Mediterranean Sea",
+      "Accepted Capital": ""
+    },
+    "z)QZRw}L#g": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Persian Gulf",
+      "Accepted Capital": ""
+    },
+    "4^f||.otpK": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bay of Bengal",
+      "Accepted Capital": ""
+    },
+    "mhRR-:7H47": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "English Channel",
+      "Accepted Capital": ""
+    },
+    "otn<}k[::H": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Caribbean Sea",
+      "Accepted Capital": ""
+    },
+    "?PG9eX[l82": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Black Sea",
+      "Accepted Capital": ""
+    },
+    "~ASWc3Cn#1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Hudson Bay",
+      "Accepted Capital": ""
+    },
+    "E^CDb/eM>d": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Sea of Japan|East Sea",
+      "Accepted Capital": ""
+    },
+    "Wa?Ue%y0)H": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Dead Sea",
+      "Accepted Capital": ""
+    },
+    "^7KKli.{xV": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Thailand",
+      "Accepted Capital": ""
+    },
+    "DP$LhzSWm9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Southern Ocean",
+      "Accepted Capital": ""
+    },
+    ":h&yb@AF[": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "England",
+      "Accepted Capital": "London"
+    },
+    "5|eCXh/OSD": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Akrotiri and Dhekelia",
+      "Accepted Capital": ""
+    },
+    "?8BnWf4_NB": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Kaliningrad Oblast",
+      "Accepted Capital": ""
+    },
+    "UU~@=@)5UZ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Bali",
+      "Accepted Capital": ""
+    },
+    "]a23ngL#ND": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa",
+      "Accepted Country": "Canary Islands",
+      "Accepted Capital": ""
+    },
+    "]1mS.MsMbV": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Transnistria",
+      "Accepted Capital": "Tiraspol"
+    },
+    "6.D43ND<af": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Sicily",
+      "Accepted Capital": ""
+    },
+    "NMc%BoQQfV": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Sardinia",
+      "Accepted Capital": ""
+    },
+    "AH?`BFaxPL": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Azores",
+      "Accepted Capital": ""
+    },
+    "hMf=0T6Apd": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Scandinavia",
+      "Accepted Capital": ""
+    },
+    "{x^p5VIvxb": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Java",
+      "Accepted Capital": ""
+    },
+    "YpEJd?tS3N": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa",
+      "Accepted Country": "Zanzibar",
+      "Accepted Capital": ""
+    },
+    "kfE;n`Z0EO": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Northern Ireland",
+      "Accepted Capital": "Belfast"
+    },
+    "Y>eVTSKGQ1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania",
+      "Accepted Country": "Hawaii",
+      "Accepted Capital": ""
+    },
+    "iX:jWVqvY6": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Madeira",
+      "Accepted Capital": ""
+    },
+    "l^JDNI)@_4": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Africa",
+      "Accepted Country": "Somaliland",
+      "Accepted Capital": "Hargeisa"
+    },
+    "/=[Y^PQ)Mg": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Wales",
+      "Accepted Capital": "Cardiff"
+    },
+    "X2d;Uayv99": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Corsica",
+      "Accepted Capital": ""
+    },
+    "^-Uk/SbzKX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "South Ossetia",
+      "Accepted Capital": "Tskhinvali"
+    },
+    "$Z%N5Fc[qS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Balkan Peninsula",
+      "Accepted Capital": ""
+    },
+    "QojkyM_~&V": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "European Union",
+      "Accepted Capital": ""
+    },
+    "G|0jkVEY-H": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Scotland",
+      "Accepted Capital": "Edinburgh"
+    },
+    "nPfulZ.2CJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania",
+      "Accepted Country": "Melanesia",
+      "Accepted Capital": ""
+    },
+    "n#St0#^4OX": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania",
+      "Accepted Country": "Polynesia",
+      "Accepted Capital": ""
+    },
+    "T#*{F(QYWH": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Sumatra",
+      "Accepted Capital": ""
+    },
+    "OX~q@E0;.S": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania",
+      "Accepted Country": "Bougainville",
+      "Accepted Capital": ""
+    },
+    "rB/(O(g!&1": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Northern Cyprus",
+      "Accepted Capital": "North Nicosia"
+    },
+    "RSk)CDh+dJ": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Asia",
+      "Accepted Country": "Jeju",
+      "Accepted Capital": ""
+    },
+    "1$5BCYCxa9": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceania",
+      "Accepted Country": "Micronesia",
+      "Accepted Capital": ""
+    },
+    "b2.UBFOSMc": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Europe",
+      "Accepted Country": "Abkhazia",
+      "Accepted Capital": "Sukhumi"
+    },
+    "v^vxL}0PGS": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "North America",
+      "Accepted Country": "Alaska",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_gibraltar": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Strait of Gibraltar|Gibraltar Strait",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_bosphorus": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bosphorus|Bosporus|Bosphorus Strait",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_hormuz": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Strait of Hormuz",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_malacca": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Strait of Malacca",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_drake": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Drake Passage",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_magellan": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Strait of Magellan",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_bab_el_mandeb": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bab-el-Mandeb|Bab el Mandeb",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_bering_sea": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Bering Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_kara": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Kara Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_laptev": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Laptev Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_chukchi": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Chukchi Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_azov": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Sea of Azov",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_sargasso": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Sargasso Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_weddell": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Weddell Sea",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_aden": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Gulf of Aden",
+      "Accepted Capital": ""
+    },
+    "orbis-water-w_mozambique": {
+      "Country RU": "",
+      "Capital RU": "",
+      "Region": "Oceans & Seas",
+      "Accepted Country": "Mozambique Channel",
+      "Accepted Capital": ""
+    }
+  },
+  "landmarks": {
+    "wglm_34996526f12e": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Saint Peter's Basilica|St Peter's Basilica|St. Peter's Basilica|San Pietro in Vaticano|Papal Basilica of Saint Peter in the Vatican",
+      "Accepted Location": "Vatican City|Rome|Italy|Holy See, The / Vatican City State|Holy See|Vatican City State|Vatican"
+    },
+    "wglm_511018e98f3c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Saint Basil's Cathedral|Pokrovsky Cathedral|Cathedral of Vasily the Blessed",
+      "Accepted Location": "Red Square, Moscow, Russia|Moscow|Russia|The Russian Federation|Russian Federation"
+    },
+    "wglm_79f9fdda6c11": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Sagrada Família|Temple Expiatori de la Sagrada Família",
+      "Accepted Location": "Barcelona, Spain|Barcelona|Spain|The Kingdom of Spain"
+    },
+    "wglm_b044cdd25997": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Hagia Sophia|Ayasofya|Sancta Sapientia",
+      "Accepted Location": "Istanbul, Turkey|Istanbul|Constantinople|Turkey|The Republic of Turkey|Turkiye"
+    },
+    "wglm_f13b17e85734": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Santa Maria del Fiore|Florence Cathedral|Duomo di Firenze",
+      "Accepted Location": "Florence, Tuscany, Italy|Florence|Tuscany|Italy|The Italian Republic"
+    },
+    "wglm_a195ee661b50": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Pisa Cathedral|Duomo di Pisa|Duomo di Santa Maria Assunta",
+      "Accepted Location": "Pisa, Tuscany, Italy|Pisa|Tuscany|Italy|The Italian Republic"
+    },
+    "wglm_e584ecb04b82": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Basilica di San Marco|Saint Mark's Basilica|Chiesa d'Oro",
+      "Accepted Location": "Venice, Italy|Venice|Italy|The Italian Republic"
+    },
+    "wglm_35ddeb74b2b8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Cordoba Cathedral-Mosque|Mezquita-Catedral de Córdoba|Catedral de Nuestra Señora de la Asunción",
+      "Accepted Location": "Córdoba, Andalusia, Spain|Cordoba|Andalusia|Spain|The Kingdom of Spain"
+    },
+    "wglm_a809ee49db91": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Notre Dame de Paris|Notre Dame",
+      "Accepted Location": "Paris, France|Paris|France|The French Republic"
+    },
+    "wglm_8d2c16285e4d": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Basilique du Sacré-Cœur|Sacre Coeur|Sacre-Coeur|Basilica of the Sacred Heart of Paris",
+      "Accepted Location": "Paris, France|Paris|Montmartre|France|The French Republic"
+    },
+    "wglm_317983811e06": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Saint Paul's Cathedral|St Paul's Cathedral|St. Paul's Cathedral|Cathedral Church of St. Paul the Apostle",
+      "Accepted Location": "London, England, United Kingdom|London|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_b712d5ceab92": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Kölner Dom|Cologne Cathedral|High Cathedral of Saint Peter",
+      "Accepted Location": "Cologne, North Rhine-Westphalia, Germany|Cologne|Köln|Germany|The Federal Republic of Germany"
+    },
+    "wglm_d223d3db419c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Milan Cathedral|Duomo di Milano",
+      "Accepted Location": "Milan, Lombardy, Italy|Milan|Lombardy|Italy|The Italian Republic"
+    },
+    "wglm_de98a4c8c402": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · South America",
+      "Accepted Name": "Basilica of Our Lady of Aparecida|Basílica de Nossa Senhora Aparecida",
+      "Accepted Location": "Aparecida, São Paulo, Brazil|Aparecida|Sao Paulo|Brazil|The Federative Republic of Brazil"
+    },
+    "wglm_46b4a6cb9652": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Seville Cathedral|Catedral de Santa María de la Sede|Cathedral of Saint Mary of the See",
+      "Accepted Location": "Seville, Andalusia, Spain|Seville|Andalusia|Spain|The Kingdom of Spain"
+    },
+    "wglm_6bcc2a871fed": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Saint John the Divine Cathedral|Cathedral of St. John the Divine|Saint John the Divine Saint|John the Unfinished",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_8e37ec5e97a6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Our Lady of Licheń",
+      "Accepted Location": "Licheń Stary, Greater Poland, Poland|Lichen Stary|Poland|The Republic of Poland"
+    },
+    "wglm_6e934ad0a771": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Liverpool Cathedral",
+      "Accepted Location": "Liverpool, England, United Kingdom|Liverpool|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_1a3ecc5e287f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Name": "Our Lady of Peace Basilica|Basilique Notre-Dame de la Paix",
+      "Accepted Location": "Yamoussoukro, Côte d'Ivoire|Yamoussoukro|Côte d’Ivoire (Ivory Coast)|Côte d’Ivoire / Ivory Coast, The|The Republic of Côte d’Ivoire|Ivory Coast|Côte d’Ivoire"
+    },
+    "wglm_cd45bc5df0cc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Saint Isaac's Cathedral|St Isaac's Cathedral|St. Isaac's Cathedral",
+      "Accepted Location": "Saint Petersburg, Russia|Saint Petersburg|St Petersburg|St. Petersburg|Russia|The Russian Federation|Russian Federation"
+    },
+    "wglm_010cd31674be": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Speyer Cathedral|Speyerer Dom",
+      "Accepted Location": "Speyer, Rhineland-Palatinate, Germany|Speyer|Germany|The Federal Republic of Germany"
+    },
+    "wglm_93d5ae54f47f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Basílica da Santíssima Trindade|Basilica of the Most Holy Trinity",
+      "Accepted Location": "Fátima, Portugal|Fatima|Portugal|The Portuguese Republic"
+    },
+    "wglm_792d2fe08d2d": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Ulmer Münster|Ulm Minster",
+      "Accepted Location": "Ulm, Baden-Württemberg, Germany|Ulm|Germany|The Federal Republic of Germany"
+    },
+    "wglm_f181964b3ddc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Lincoln Cathedral|Cathedral Church of the Blessed Virgin Mary of Lincoln",
+      "Accepted Location": "Lincoln, England, United Kingdom|Lincoln|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_b38de808e280": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Saint Olaf's Church|Oleviste kirik",
+      "Accepted Location": "Tallinn, Estonia|Tallinn|Estonia|The Republic of Estonia"
+    },
+    "wglm_130a47ff69e8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Beauvais Cathedral|Cathédrale Saint-Pierre de Beauvais",
+      "Accepted Location": "Beauvais, Picardy, France|Beauvais|France|The French Republic"
+    },
+    "wglm_ba7cfe592d1e": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "St.-Marien-Kirche|Saint Mary's Church",
+      "Accepted Location": "Stralsund, Western Pomerania, Germany|Stralsund|Germany|The Federal Republic of Germany"
+    },
+    "wglm_d8351106904d": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Rouen Cathedral|Cathédrale primatiale Notre-Dame de l'Assomption de Rouen",
+      "Accepted Location": "Rouen, Normandy, France|Rouen|Normandy|France|The French Republic"
+    },
+    "wglm_d972e318be82": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Strasbourg Cathedral|Cathédrale Notre-Dame de Strasbourg",
+      "Accepted Location": "Strasbourg, Alsace, France|Strasbourg|Alsace|France|The French Republic"
+    },
+    "wglm_38a594efdce6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Peter and Paul Cathedral",
+      "Accepted Location": "Zayachy Island, Saint Petersburg, Russia|Saint Petersburg|St Petersburg|St. Petersburg|Russia|The Russian Federation|Russian Federation"
+    },
+    "wglm_95ac4e818bb1": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Salisbury Cathedral",
+      "Accepted Location": "Salisbury, England, United Kingdom|Salisbury|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_1569355b6add": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Metéora monasteries|Meteora|Μετέωρα",
+      "Accepted Location": "Plain of Thessaly, Greece|Thessaly|Kalabaka|Greece|The Hellenic Republic"
+    },
+    "wglm_054d53fb4e92": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Le Mont-Saint-Michel|Mont Saint-Michel|Mont-Saint-Michel",
+      "Accepted Location": "Mont Saint-Michel, Normandy, France|Normandy|Mont Saint-Michel|France|The French Republic"
+    },
+    "wglm_ed4c95bdc05a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Africa · Eastern Africa",
+      "Accepted Name": "Rock-hewn churches of Lalibela|Lalibela",
+      "Accepted Location": "Lalibela, Ethiopia|Lalibela|Ethiopia|The Federal Democratic Republic of Ethiopia"
+    },
+    "wglm_9c510562f7e5": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Rock-hewn churches of Ivanovo|Ivanovski skalni tsarkvi",
+      "Accepted Location": "Ivanovo, Bulgaria|Ivanovo|Bulgaria|The Republic of Bulgaria"
+    },
+    "wglm_d760c138d058": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Rila Monastery|Rilski manastir",
+      "Accepted Location": "Rila Mountains, Bulgaria|Rila|Bulgaria|The Republic of Bulgaria"
+    },
+    "wglm_f839f6df69d9": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Churches of Peace|Kościoły Pokoju",
+      "Accepted Location": "Świdnica and Jawor, Poland|Swidnica|Jawor|Poland|The Republic of Poland"
+    },
+    "wglm_0768271b4178": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Sümela Monastery|Sumela|Μονή Παναγίας Σουμελά|Sümela Manastırı",
+      "Accepted Location": "Maçka, Trabzon Province, Turkey|Trabzon|Macka|Turkey|The Republic of Turkey|Turkiye"
+    },
+    "wglm_a80d3c2ff7d2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Name": "Paoay Church|Iglesia de San Agustín de Paoay",
+      "Accepted Location": "Paoay, Ilocos Norte, Philippines|Paoay|Philippines|Philippines, The|The Republic of the Philippines"
+    },
+    "wglm_161d1a59290b": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Borgund Stave Church|Borgund stavkyrkje",
+      "Accepted Location": "Borgund, Norway|Borgund|Norway|The Kingdom of Norway"
+    },
+    "wglm_e9260a6fe8ac": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Khor Virap|Խոր Վիրապ",
+      "Accepted Location": "Ararat Province, Armenia|Ararat|Armenia|The Republic of Armenia"
+    },
+    "wglm_4287d7a89679": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Continent",
+      "Accepted Name": "Trinity Church",
+      "Accepted Location": "King George Island, Antarctica|King George Island|Bellingshausen|Antarctica"
+    },
+    "wglm_afa0496d5ea2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Skellig Michael Monastery|Skellig Michael|Sceilg Mhichíl",
+      "Accepted Location": "Skellig Islands, County Kerry, Ireland|Kerry|Skellig|Ireland|Ireland / Republic of Ireland|Republic of Ireland"
+    },
+    "wglm_ecbab5839b9b": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Basilica di San Vitale|San Vitale|San Vitale di Ravenna",
+      "Accepted Location": "Ravenna, Italy|Ravenna|Italy|The Italian Republic"
+    },
+    "wglm_e3eda6120fb8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Euphrasian Basilica|Eufrazijeva bazilika",
+      "Accepted Location": "Poreč, Croatia|Porec|Croatia|The Republic of Croatia"
+    },
+    "wglm_0c47a6147ca2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Saint Sophia Cathedral",
+      "Accepted Location": "Veliky Novgorod, Russia|Novgorod|Veliky Novgorod|Russia|The Russian Federation|Russian Federation"
+    },
+    "wglm_fd7e5b2a4c42": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Abbaye aux Hommes|Abbey of Saint-Étienne",
+      "Accepted Location": "Caen, Normandy, France|Caen|Normandy|France|The French Republic"
+    },
+    "wglm_abe1405c22a7": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Trierer Dom|Trier Cathedral",
+      "Accepted Location": "Trier, Rhineland-Palatinate, Germany|Trier|Germany|The Federal Republic of Germany"
+    },
+    "wglm_a056f124d4ea": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Sé Velha|Old Cathedral of Coimbra",
+      "Accepted Location": "Coimbra, Portugal|Coimbra|Portugal|The Portuguese Republic"
+    },
+    "wglm_4c5f613f4fb8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Abbaye Sainte-Marie-Madeleine de Vézelay|Vézelay Abbey",
+      "Accepted Location": "Vézelay, Burgundy, France|Vezelay|Burgundy|France|The French Republic"
+    },
+    "wglm_55ac66c14f3f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Worms Cathedral|Wormser Dom|Dom St. Peter",
+      "Accepted Location": "Worms, Rhineland-Palatinate, Germany|Worms|Germany|The Federal Republic of Germany"
+    },
+    "wglm_0382473b1b4d": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Basilica di San Nicola|San Nicola di Bari",
+      "Accepted Location": "Bari, Puglia, Italy|Bari|Puglia|Italy|The Italian Republic"
+    },
+    "wglm_c7a6229e3d4c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Notre Dame de Reims|Reims Cathedral",
+      "Accepted Location": "Reims, Champagne-Ardenne, France|Reims|France|The French Republic"
+    },
+    "wglm_f0bd95e73969": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Chartres Cathedral",
+      "Accepted Location": "Chartres, Centre, France|Chartres|France|The French Republic"
+    },
+    "wglm_5233c3555ebc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Basilica of Saint Denis",
+      "Accepted Location": "Saint-Denis, Paris, France|Saint-Denis|Paris|France|The French Republic"
+    },
+    "wglm_5b8388e1dbb2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "York Minster|Cathedral and Metropolitical Church of St Peter",
+      "Accepted Location": "York, England, United Kingdom|York|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_e8af64a8fe21": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Catedral de Santa María de Burgos|Burgos Cathedral",
+      "Accepted Location": "Burgos, Castile and León, Spain|Burgos|Spain|The Kingdom of Spain"
+    },
+    "wglm_53449ce25fa0": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Roskilde Cathedral|Roskilde Domkirke",
+      "Accepted Location": "Roskilde, Denmark|Roskilde|Denmark|The Kingdom of Denmark"
+    },
+    "wglm_220ed19294b7": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Stephansdom|Saint Stephen's Cathedral|St. Stephen's Cathedral|Steffl",
+      "Accepted Location": "Vienna, Austria|Vienna|Wien|Austria|The Republic of Austria"
+    },
+    "wglm_b32757ad7719": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Mosteiro da Batalha|Batalha Monastery|Mosteiro de Santa Maria da Vitória",
+      "Accepted Location": "Batalha, Centro Region, Portugal|Batalha|Portugal|The Portuguese Republic"
+    },
+    "wglm_09dc92624211": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "La Sainte-Chapelle|Sainte-Chapelle",
+      "Accepted Location": "Palais de la Cité, Paris, France|Paris|France|The French Republic"
+    },
+    "wglm_9134837ce2e2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Tempietto|Martyrium in San Pietro in Montorio",
+      "Accepted Location": "Rome, Italy|Rome|Italy|The Italian Republic"
+    },
+    "wglm_5fb3dab719c8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Santa Maria Novella",
+      "Accepted Location": "Florence, Italy|Florence|Italy|The Italian Republic"
+    },
+    "wglm_dcc008963f76": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "El Escorial|Escorial|San Lorenzo de El Escorial",
+      "Accepted Location": "San Lorenzo de El Escorial, near Madrid, Spain|Madrid|El Escorial|Spain|The Kingdom of Spain"
+    },
+    "wglm_515dab0429c7": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Catedral Nueva de la Asunción de la Virgen|Salamanca New Cathedral",
+      "Accepted Location": "Salamanca, Spain|Salamanca|Spain|The Kingdom of Spain"
+    },
+    "wglm_d793fe9a53f9": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Katedrala sv. Jakova|Cathedral of Saint James",
+      "Accepted Location": "Šibenik, Croatia|Sibenik|Croatia|The Republic of Croatia"
+    },
+    "wglm_a30911b931ca": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Cappella Sistina|Sistine Chapel",
+      "Accepted Location": "Apostolic Palace, Vatican City|Rome|Italy|Vatican City|Holy See, The / Vatican City State|Holy See|Vatican City State|Vatican"
+    },
+    "wglm_172d3b42b9e2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Saint Hedwig's Basilica",
+      "Accepted Location": "Berlin, Germany|Berlin|Germany|The Federal Republic of Germany"
+    },
+    "wglm_910ad18a547a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Frauenkirche (Munich)|Frauenkirche",
+      "Accepted Location": "Munich, Bavaria, Germany|Munich|München|Bavaria|Germany|The Federal Republic of Germany"
+    },
+    "wglm_80b37ca8e978": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Frauenkirche (Dresden)|Frauenkirche",
+      "Accepted Location": "Dresden, Saxony, Germany|Dresden|Saxony|Germany|The Federal Republic of Germany"
+    },
+    "wglm_5e8539627189": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Saint Mary's Church|Marienkirche",
+      "Accepted Location": "Lübeck, Germany|Lubeck|Germany|The Federal Republic of Germany"
+    },
+    "wglm_90eb740d3a13": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Palazzo Pubblico",
+      "Accepted Location": "Siena, Tuscany, Italy|Siena|Tuscany|Italy|The Italian Republic"
+    },
+    "wglm_8b1ea7d3f151": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Altes Museum|Old museum",
+      "Accepted Location": "Berlin, Germany|Berlin|Germany|The Federal Republic of Germany"
+    },
+    "wglm_290922ebadfc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Pantheon",
+      "Accepted Location": "Rome, Italy|Rome|Italy|The Italian Republic"
+    },
+    "wglm_33c20f59199a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Burj Khalifa",
+      "Accepted Location": "Dubai, United Arab Emirates|Dubai|United Arab Emirates|United Arab Emirates, The|UAE"
+    },
+    "wglm_11f87ad8686a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Villa Savoye",
+      "Accepted Location": "Poissy, outside Paris, France|Poissy|Paris|France|The French Republic"
+    },
+    "wglm_9552883ea303": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Flatiron Building|Flatiron",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_f9e98fbcec8e": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Guggenheim Museum|Solomon R. Guggenheim Museum",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_91304e1823b4": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Fallingwater|Kaufmann Residence",
+      "Accepted Location": "Mill Run, Pennsylvania, United States|Pennsylvania|Mill Run|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_871028035ec6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Buckingham Palace|Buckingham House",
+      "Accepted Location": "Westminster, London, United Kingdom|London|Westminster|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_565d505413e6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Space Needle",
+      "Accepted Location": "Seattle, Washington, United States|Seattle|Washington|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_57515fb5e1bc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Oceania · Australia and New Zealand",
+      "Accepted Name": "Sydney Opera House",
+      "Accepted Location": "Sydney, New South Wales, Australia|Sydney|Australia|The Commonwealth of Australia"
+    },
+    "wglm_a72a431f3384": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Casa Batlló|Casa dels ossos",
+      "Accepted Location": "Eixample, Barcelona, Spain|Barcelona|Spain|The Kingdom of Spain"
+    },
+    "wglm_cf240862228f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Eiffel Tower|Tour Eiffel",
+      "Accepted Location": "Paris, France|Paris|France|The French Republic"
+    },
+    "wglm_ffe6c53d7558": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Africa · Northern Africa",
+      "Accepted Name": "Great Pyramid of Giza|Great Pyramid|Pyramid of Khufu|Pyramid of Cheops",
+      "Accepted Location": "Giza, near Cairo, Egypt|Giza|Cairo|Egypt|The Arab Republic of Egypt"
+    },
+    "wglm_14c9dc99799c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Taj Mahal",
+      "Accepted Location": "Agra, Uttar Pradesh, India|Agra|India|The Republic of India"
+    },
+    "wglm_02c7ff657dd7": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Dome of the Rock|Qubbat al-Sakhrah",
+      "Accepted Location": "Jerusalem|Palestine|Israel|The State of Israel"
+    },
+    "wglm_4c3b0f47d964": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Casa Milà|La Pedrera",
+      "Accepted Location": "Barcelona, Spain|Barcelona|Spain|The Kingdom of Spain"
+    },
+    "wglm_184746a4a6aa": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "One World Trade Center|One WTC|1 WTC|Freedom Tower",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_d8ea99fa21e8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Name": "Petronas Towers|Petronas|Menara Petronas",
+      "Accepted Location": "Kuala Lumpur, Malaysia|Kuala Lumpur|Malaysia"
+    },
+    "wglm_bec6671768b8": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Empire State Building",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_181a1691dd07": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Chrysler Building",
+      "Accepted Location": "Manhattan, New York City, United States|New York|New York City|NYC|Manhattan|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_e7c2c7a881ab": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Gothic architecture|Gothic",
+      "Accepted Location": ""
+    },
+    "wglm_794887a4181a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Romanesque architecture|Romanesque",
+      "Accepted Location": ""
+    },
+    "wglm_9ffda67e15dd": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Renaissance architecture|Renaissance",
+      "Accepted Location": ""
+    },
+    "wglm_e5760df533fd": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Western Europe",
+      "Accepted Name": "Neuschwanstein Castle|Neuschwanstein|Schloss Neuschwanstein",
+      "Accepted Location": "Hohenschwangau, Bavaria, Germany|Bavaria|Hohenschwangau|Fussen|Germany|The Federal Republic of Germany"
+    },
+    "wglm_94cdf4dc2c30": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Byzantine architecture|Byzantine",
+      "Accepted Location": ""
+    },
+    "wglm_75e2445d0249": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Guggenheim Museum Bilbao",
+      "Accepted Location": "Bilbao, Basque Country, Spain|Bilbao|Basque Country|Spain|The Kingdom of Spain"
+    },
+    "wglm_fcf1d1afb898": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Forbidden City",
+      "Accepted Location": "Beijing, China|Beijing|China|The People’s Republic of China"
+    },
+    "wglm_038647e2a073": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Great Wall of China|Great Wall|万里长城",
+      "Accepted Location": "Northern China|China|The People’s Republic of China"
+    },
+    "wglm_7d536a695a5f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Temple of Heaven",
+      "Accepted Location": "Beijing, China|Beijing|China|The People’s Republic of China"
+    },
+    "wglm_0ea154958ddd": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Giant Wild Goose Pagoda|大雁塔",
+      "Accepted Location": "Xi'an, Shaanxi, China|Xian|Xi'an|China|The People’s Republic of China"
+    },
+    "wglm_91a848558a7e": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Potala Palace|Potala",
+      "Accepted Location": "Lhasa, Tibet, China|Lhasa|Tibet|China|The People’s Republic of China"
+    },
+    "wglm_78f9508e1b0b": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Shanghai Tower|上海中心大厦",
+      "Accepted Location": "Pudong, Shanghai, China|Shanghai|Pudong|China|The People’s Republic of China"
+    },
+    "wglm_302b24ce82cf": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Oriental Pearl Tower|东方明珠塔",
+      "Accepted Location": "Shanghai, China|Shanghai|China|The People’s Republic of China"
+    },
+    "wglm_4596d4440af3": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Tokyo Skytree|東京スカイツリー",
+      "Accepted Location": "Tokyo, Japan|Tokyo|Japan"
+    },
+    "wglm_684455d48301": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Horyuji Temple|Horyu-ji|Horyuji|法隆寺|Temple of the Flourishing Dharma",
+      "Accepted Location": "Ikaruga, Nara Prefecture, Japan|Nara|Ikaruga|Japan"
+    },
+    "wglm_e67338eaf63d": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Himeji Castle|Himeji|姫路城",
+      "Accepted Location": "Himeji, Hyogo Prefecture, Japan|Himeji|Japan"
+    },
+    "wglm_50cc8d4a9ea4": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Sanjusangen-do|三十三間堂|thirty-three ken hall",
+      "Accepted Location": "Higashiyama, Kyoto, Japan|Kyoto|Japan"
+    },
+    "wglm_3f28c9edf007": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Name": "El Castillo in Chichen Itza|Chichen Itza|El Castillo|Temple of Kukulcan",
+      "Accepted Location": "Yucatán, Mexico|Yucatan|Chichen Itza|Mexico|The United Mexican States"
+    },
+    "wglm_563eeed99797": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Name": "Angkor Wat",
+      "Accepted Location": "Siem Reap, Cambodia|Siem Reap|Cambodia|The Kingdom of Cambodia"
+    },
+    "wglm_9a79aa0c2dfe": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Colosseum|Coliseum|Amphitheatrum Flavium",
+      "Accepted Location": "Rome, Italy|Rome|Italy|The Italian Republic"
+    },
+    "wglm_dcb761c2c399": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Faisal Mosque",
+      "Accepted Location": "Islamabad, Pakistan|Islamabad|Pakistan|The Islamic Republic of Pakistan"
+    },
+    "wglm_0a3f404d280b": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Alhambra|الْحَمْرَاء‎",
+      "Accepted Location": "Granada, Andalusia, Spain|Granada|Andalusia|Spain|The Kingdom of Spain"
+    },
+    "wglm_2811a0766889": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Citadel of Aleppo|قلعة حلب",
+      "Accepted Location": "Aleppo, Syria|Aleppo|Syria|Syrian Arab Republic"
+    },
+    "wglm_8aab6fc92a2c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Name": "Borobudur|Candi Borobudur|ꦧꦫꦧꦸꦝꦸꦂ",
+      "Accepted Location": "Magelang, Java, Indonesia|Java|Magelang|Indonesia|The Republic of Indonesia"
+    },
+    "wglm_b78da85f2ba6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Lakshmana Temple",
+      "Accepted Location": "Khajuraho, Madhya Pradesh, India|Khajuraho|India|The Republic of India"
+    },
+    "wglm_5e6e473b1d94": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Lotus Temple",
+      "Accepted Location": "Delhi, India|Delhi|New Delhi|India|The Republic of India"
+    },
+    "wglm_0cbcd9d6d627": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Ajanta Caves|Ajanta",
+      "Accepted Location": "Aurangabad, Maharashtra, India|Aurangabad|Maharashtra|India|The Republic of India"
+    },
+    "wglm_83901af8dcdb": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Chand Baori",
+      "Accepted Location": "Abhaneri, Rajasthan, India|Abhaneri|Rajasthan|India|The Republic of India"
+    },
+    "wglm_129488bbb1a1": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Khajuraho Monuments|Khajuraho|खजुराहो|Kharjuravāhaka",
+      "Accepted Location": "Chhatarpur, Madhya Pradesh, India|Khajuraho|Chhatarpur|India|The Republic of India"
+    },
+    "wglm_e35d6d915199": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Golden Temple|Harmandir Sahib|Darbār Sahib",
+      "Accepted Location": "Amritsar, Punjab, India|Amritsar|Punjab|India|The Republic of India"
+    },
+    "wglm_86bc7d8ac654": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Al-Masjid an-Nabawi|Prophet's Mosque|المسجد النبوي‎",
+      "Accepted Location": "Medina, Saudi Arabia|Medina|Saudi Arabia|The Kingdom of Saudi Arabia"
+    },
+    "wglm_41d7e01878fd": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Great Mosque of Mecca|Kaaba|اَلْمَسْجِدُ ٱلْحَرَامُ",
+      "Accepted Location": "Mecca, Hejaz, Saudi Arabia|Mecca|Saudi Arabia|The Kingdom of Saudi Arabia"
+    },
+    "wglm_0f0cda327dcd": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Harpa Concert Hall|Harpa",
+      "Accepted Location": "Reykjavík, Iceland|Reykjavik|Iceland"
+    },
+    "wglm_f38d01e087a0": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Western Asia",
+      "Accepted Name": "Heydar Aliyev Center|Heydər Əliyev Mərkəzi",
+      "Accepted Location": "Baku, Azerbaijan|Baku|Azerbaijan|The Republic of Azerbaijan"
+    },
+    "wglm_c9c90692455a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · South America",
+      "Accepted Name": "Cathedral of Brasília|Catedral Metropolitana Nossa Senhora Aparecida",
+      "Accepted Location": "Brasília, Brazil|Brasilia|Brazil|The Federative Republic of Brazil"
+    },
+    "wglm_420721b56c3c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Northern America",
+      "Accepted Name": "Milwaukee Art Museum|MAM",
+      "Accepted Location": "Milwaukee, Wisconsin, United States|Milwaukee|Wisconsin|United States|United States, The|The United States of America|United States of America|USA|US|America"
+    },
+    "wglm_e9ea3f9771dc": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Dancing House|Tancici dum|Tančící dům",
+      "Accepted Location": "Prague, Czech Republic|Prague|Praha|Czech Republic|The Czech Republic|Czechia"
+    },
+    "wglm_6dfd34a1ba07": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Eastern Asia",
+      "Accepted Name": "Ryugyong Hotel|Ryugyong|류경호텔",
+      "Accepted Location": "Pyongyang, North Korea|Pyongyang|North Korea|The Democratic People’s Republic of Korea|DPRK"
+    },
+    "wglm_b58a8e4dcf58": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Africa · Western Africa",
+      "Accepted Name": "Great Mosque of Djenné|الجامع الكبير في جينيه",
+      "Accepted Location": "Djenné, Mali|Djenne|Mali|The Republic of Mali"
+    },
+    "wglm_f4e48b599244": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "The Shard|Shard|London Bridge Tower",
+      "Accepted Location": "London, England, United Kingdom|London|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_c1ada9d7f799": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · South America",
+      "Accepted Name": "Santuario de Las Lajas|Las Lajas|Las Lajas Sanctuary",
+      "Accepted Location": "Nariño, Colombia|Narino|Ipiales|Colombia|The Republic of Colombia"
+    },
+    "wglm_3c7149ee1279": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Northern Europe",
+      "Accepted Name": "Lloyd's building|Lloyd's",
+      "Accepted Location": "London, England, United Kingdom|London|England|United Kingdom|United Kingdom, The|The United Kingdom of Great Britain and Northern Ireland|UK|Britain|Great Britain"
+    },
+    "wglm_820ca3d83bd2": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southeast Asia",
+      "Accepted Name": "Parkroyal Collection Pickering|Parkroyal Pickering",
+      "Accepted Location": "Singapore|The Republic of Singapore"
+    },
+    "wglm_46fb4500a9d9": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Paro Taktsang|Tiger's Nest|སྤ་གྲོ་སྟག་ཚང་",
+      "Accepted Location": "Paro, Bhutan|Paro|Bhutan|The Kingdom of Bhutan"
+    },
+    "wglm_c381bbdb7a4f": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Southern Asia",
+      "Accepted Name": "Ranganathaswamy Temple|Thiruvarangam",
+      "Accepted Location": "Srirangam, Tamil Nadu, India|Srirangam|Tamil Nadu|India|The Republic of India"
+    },
+    "wglm_3c79483136d6": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · South America",
+      "Accepted Name": "Santuário Dom Bosco",
+      "Accepted Location": "Brasília, Brazil|Brasilia|Brazil|The Federative Republic of Brazil"
+    },
+    "wglm_10459200980a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Eastern Europe",
+      "Accepted Name": "Bublik Apartments",
+      "Accepted Location": "Moscow, Russia|Moscow|Russia|The Russian Federation|Russian Federation"
+    },
+    "wglm_8919d27c0d44": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Asia · Central Asia",
+      "Accepted Name": "Shah-i-Zinda|Shohizinda|شاه زنده|The Living King",
+      "Accepted Location": "Samarkand, Uzbekistan|Samarkand|Uzbekistan|The Republic of Uzbekistan"
+    },
+    "wglm_f23ed1807d36": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Europe · Southern Europe",
+      "Accepted Name": "Parthenon|Παρθενώνας",
+      "Accepted Location": "Acropolis, Athens, Greece|Athens|Acropolis|Greece|The Hellenic Republic"
+    },
+    "wglm_e00cc7cf557b": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Baroque architecture|Baroque",
+      "Accepted Location": ""
+    },
+    "wglm_fb50f87a2e8a": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "Americas · Central America",
+      "Accepted Name": "Templo de San Francisco Acatepec|Church of San Francisco Acatepec",
+      "Accepted Location": "San Francisco Acatepec, Puebla, Mexico|Puebla|Acatepec|Mexico|The United Mexican States"
+    },
+    "wglm_bb35dd7f5f8c": {
+      "Name RU": "",
+      "Location RU": "",
+      "Country RU": "",
+      "Region": "",
+      "Accepted Name": "Neoclassical architecture|Neoclassical",
+      "Accepted Location": ""
+    }
+  }
+}

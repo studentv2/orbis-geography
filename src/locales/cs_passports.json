@@ -1,0 +1,6945 @@
+{
+  "water": {
+    "w_pacific": {
+      "en": "Tichý oceán",
+      "typeEn": "Oceán",
+      "factEn": "Pokrývá přes 30 % povrchu Země — větší než všechny kontinenty dohromady — a skrývá nejhlubší místo planety.",
+      "parent": "Světový oceán",
+      "connects": "",
+      "area": "165 250 000 km²",
+      "deepName": "Prohlubeň Challenger (Marianský příkop)",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "045",
+          "Čína",
+          1
+        ],
+        [
+          "175",
+          "Filipíny",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ],
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "142",
+          "Mexiko",
+          1
+        ],
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "174",
+          "Peru",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "w_atlantic": {
+      "en": "Atlantský oceán",
+      "typeEn": "Oceán",
+      "factEn": "Nejslanější z pěti oceánů, rozdělený uprostřed 16 000 km dlouhým Středoatlantickým hřbetem.",
+      "parent": "Světový oceán",
+      "connects": "",
+      "area": "106 460 000 km²",
+      "deepName": "Prohlubeň Milwaukee (Portorický příkop)",
+      "salLbl": "Slaná",
+      "coasts": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "031",
+          "Brazílie",
+          1
+        ],
+        [
+          "010",
+          "Argentina",
+          1
+        ],
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "178",
+          "Portugalsko",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ],
+        [
+          "160",
+          "Nigérie",
+          1
+        ],
+        [
+          "207",
+          "Jihoafrická republika",
+          1
+        ],
+        [
+          "102",
+          "Island",
+          1
+        ]
+      ]
+    },
+    "w_indian": {
+      "en": "Indický oceán",
+      "typeEn": "Oceán",
+      "factEn": "Nejteplejší světový oceán a jediný, který je pojmenován podle jediného státu.",
+      "parent": "Světový oceán",
+      "connects": "",
+      "area": "70 560 000 km²",
+      "deepName": "Jávský (Sundský) příkop",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "103",
+          "Indie",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "207",
+          "Jihoafrická republika",
+          1
+        ],
+        [
+          "131",
+          "Madagaskar",
+          1
+        ],
+        [
+          "150",
+          "Mosambik",
+          1
+        ],
+        [
+          "220",
+          "Tanzanie",
+          1
+        ],
+        [
+          "116",
+          "Keňa",
+          1
+        ],
+        [
+          "206",
+          "Somálsko",
+          1
+        ],
+        [
+          "167",
+          "Omán",
+          1
+        ],
+        [
+          "168",
+          "Pákistán",
+          1
+        ],
+        [
+          "212",
+          "Srí Lanka",
+          1
+        ]
+      ]
+    },
+    "w_arctic": {
+      "en": "Severní ledový oceán",
+      "typeEn": "Oceán",
+      "factEn": "Nejmenší a nejmělčí z pěti oceánů s nejnižší průměrnou salinitou díky přítoku sibiřských a kanadských řek.",
+      "parent": "Světový oceán",
+      "connects": "",
+      "area": "14 060 000 km²",
+      "deepName": "Prohlubeň Molloy (Framův průliv)",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "166",
+          "Norsko",
+          1
+        ],
+        [
+          "087",
+          "Grónsko",
+          1
+        ],
+        [
+          "102",
+          "Island",
+          1
+        ]
+      ]
+    },
+    "w_southern": {
+      "en": "Jižní oceán",
+      "typeEn": "Oceán",
+      "factEn": "Obklopuje Antarktidu jižně od 60° j. š. a pohání jej nejmohutnější proud Země — Západní příhon.",
+      "parent": "Světový oceán",
+      "connects": "",
+      "area": "21 960 000 km²",
+      "deepName": "Prohlubeň Factorian (Jihosandwichský příkop)",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "010",
+          "Argentina",
+          1
+        ],
+        [
+          "207",
+          "Jihoafrická republika",
+          1
+        ],
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ]
+      ]
+    },
+    "w_mediterranean": {
+      "en": "Středozemní moře",
+      "typeEn": "Vnitřní moře",
+      "factEn": "Téměř zcela obklopené Evropou, Afrikou a Asií — s Atlantikem jej spojuje jen 14 km široký Gibraltarský průliv.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "2 500 000 km²",
+      "deepName": "Prohlubeň Calypso (Jónské moře)",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "086",
+          "Řecko",
+          1
+        ],
+        [
+          "228",
+          "Turecko",
+          1
+        ],
+        [
+          "065",
+          "Egypt",
+          1
+        ],
+        [
+          "227",
+          "Tunisko",
+          1
+        ],
+        [
+          "004",
+          "Alžírsko",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ],
+        [
+          "055",
+          "Chorvatsko",
+          1
+        ],
+        [
+          "126",
+          "Libye",
+          1
+        ],
+        [
+          "109",
+          "Izrael",
+          1
+        ]
+      ]
+    },
+    "w_black_sea": {
+      "en": "Černé moře",
+      "typeEn": "Vnitřní moře",
+      "factEn": "Největší anoxická vodní masa světa: pod ~150 m chybí kyslík, takže na dně zůstávají zachovány starověké dřevěné vraky.",
+      "parent": "Atlantský oceán (Středozemní moře)",
+      "connects": "",
+      "area": "436 400 km²",
+      "deepName": "Jižní centrální pánev",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "233",
+          "Ukrajina",
+          1
+        ],
+        [
+          "183",
+          "Rumunsko",
+          1
+        ],
+        [
+          "034",
+          "Bulharsko",
+          1
+        ],
+        [
+          "228",
+          "Turecko",
+          1
+        ],
+        [
+          "082",
+          "Gruzie",
+          1
+        ]
+      ]
+    },
+    "w_baltic": {
+      "en": "Baltské moře",
+      "typeEn": "Brakické vnitřní moře",
+      "factEn": "Největší brakická vodní plocha světa — má tak nízkou salinitu, že části jeho severních zálivů každou zimu zamrzají.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "377 000 km²",
+      "deepName": "Landsortská prohlubeň",
+      "salLbl": "Brakická",
+      "coasts": [
+        [
+          "216",
+          "Švédsko",
+          1
+        ],
+        [
+          "075",
+          "Finsko",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "069",
+          "Estonsko",
+          1
+        ],
+        [
+          "122",
+          "Lotyšsko",
+          1
+        ],
+        [
+          "128",
+          "Litva",
+          1
+        ],
+        [
+          "177",
+          "Polsko",
+          1
+        ],
+        [
+          "083",
+          "Německo",
+          1
+        ],
+        [
+          "060",
+          "Dánsko",
+          1
+        ]
+      ]
+    },
+    "w_north_sea": {
+      "en": "Severní moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Mělké šelfové moře (průměr ~95 m) s významnými evropskými ropnými poli a větrnými elektrárnami.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "570 000 km²",
+      "deepName": "Norský příkop",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "166",
+          "Norsko",
+          1
+        ],
+        [
+          "060",
+          "Dánsko",
+          1
+        ],
+        [
+          "083",
+          "Německo",
+          1
+        ],
+        [
+          "155",
+          "Nizozemsko",
+          1
+        ],
+        [
+          "021",
+          "Belgie",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ]
+      ]
+    },
+    "w_norwegian": {
+      "en": "Norské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Zůstává pozoruhodně nezamrzající vysoko za polárním kruhem díky teplému Severoatlantickému proudu.",
+      "parent": "Atlantský / Severní ledový oceán",
+      "connects": "",
+      "area": "1 383 000 km²",
+      "deepName": "Lofotská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "166",
+          "Norsko",
+          1
+        ],
+        [
+          "102",
+          "Island",
+          1
+        ],
+        [
+          "235",
+          "Spojené království",
+          1
+        ]
+      ]
+    },
+    "w_adriatic": {
+      "en": "Jaderské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Odděluje Apeninský poloostrov od Balkánu a táhne se od Benátek až po Otrantský průliv.",
+      "parent": "Středozemní moře",
+      "connects": "",
+      "area": "138 600 km²",
+      "deepName": "Jihojadranská kotlina",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "055",
+          "Chorvatsko",
+          1
+        ],
+        [
+          "204",
+          "Slovinsko",
+          1
+        ],
+        [
+          "147",
+          "Černá Hora",
+          1
+        ],
+        [
+          "003",
+          "Albánie",
+          1
+        ],
+        [
+          "028",
+          "Bosna a Hercegovina",
+          1
+        ]
+      ]
+    },
+    "w_aegean": {
+      "en": "Egejské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Poseté více než 2 000 ostrovy — kolébka mínojské a starověké řecké námořní civilizace.",
+      "parent": "Středozemní moře",
+      "connects": "",
+      "area": "214 000 km²",
+      "deepName": "Východně od Kréty",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "086",
+          "Řecko",
+          1
+        ],
+        [
+          "228",
+          "Turecko",
+          1
+        ]
+      ]
+    },
+    "w_celtic": {
+      "en": "Keltské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Leží jižně od Irska a západně od Cornwallu a Bretaně — pojmenováno roku 1921 podle okolních keltských národů.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "300 000 km²",
+      "deepName": "Okraj keltského šelfu",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "107",
+          "Irsko",
+          1
+        ],
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ]
+      ]
+    },
+    "w_biscay": {
+      "en": "Biskajský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Proslulý mezi námořníky prudkými atlantickými bouřemi, protože pevninský šelf tu prudce spadá do hlubin.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "223 000 km²",
+      "deepName": "Biskajská abysální rovina",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "211",
+          "Španělsko",
+          1
+        ]
+      ]
+    },
+    "w_english_channel": {
+      "en": "Lamanšský průliv",
+      "typeEn": "Průliv",
+      "factEn": "Nejrušnější námořní tepna světa (~500 lodí denně), pod jejímž dnem vede 50,5 km dlouhý Eurotunel.",
+      "parent": "Atlantský oceán",
+      "connects": "Atlantský oceán ↔ Severní moře",
+      "area": "33.3 km min. šířka",
+      "deepName": "Prohlubeň Hurd’s Deep",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ]
+      ]
+    },
+    "w_denmark_strait": {
+      "en": "Dánský průliv",
+      "typeEn": "Průliv",
+      "factEn": "Skrývá pod hladinou největší vodopád na Zemi — chladná arktická voda zde padá o 3,5 km do hlubin Atlantiku!",
+      "parent": "Atlantský / Severní ledový oceán",
+      "connects": "Grónské moře ↔ Irmingerovo moře (Atlantik)",
+      "area": "290 km min. šířka",
+      "deepName": "Podmořský vodopád Dánského průlivu",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "102",
+          "Island",
+          1
+        ],
+        [
+          "087",
+          "Grónsko",
+          1
+        ]
+      ]
+    },
+    "w_barents": {
+      "en": "Barentsovo moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Přestože leží v Arktidě, jeho jihozápadní přístav Murmansk zůstává díky Golfskému proudu celoročně bez ledu.",
+      "parent": "Severní ledový oceán",
+      "connects": "",
+      "area": "1 424 000 km²",
+      "deepName": "Příkop Medvědího ostrova",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "166",
+          "Norsko",
+          1
+        ]
+      ]
+    },
+    "w_white_sea": {
+      "en": "Bílé moře",
+      "typeEn": "Vnitřní moře",
+      "factEn": "Leží celé na území Ruska a s Baltským mořem jej spojuje historický Bělomořsko-baltský kanál.",
+      "parent": "Severní ledový oceán (Barentsovo moře)",
+      "connects": "",
+      "area": "90 000 km²",
+      "deepName": "Kandalakšský záliv",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "w_east_siberian": {
+      "en": "Východosibiřské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Jedno z nejméně probádaných a nejvíce zaledněných arktických moří na velmi mělkém šelfu (průměr ~58 m).",
+      "parent": "Severní ledový oceán",
+      "connects": "",
+      "area": "936 000 km²",
+      "deepName": "Okraj arktického šelfu",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "w_caspian": {
+      "en": "Kaspické moře",
+      "typeEn": "Bezodtoké jezero",
+      "factEn": "Největší vnitrozemská vodní plocha Země (28 m pod hladinou oceánu) — domov tuleně kaspického a vyzy velké.",
+      "parent": "Bezodtoké (vnitrozemské)",
+      "connects": "",
+      "area": "371 000 km²",
+      "deepName": "Jihokaspická pánev",
+      "salLbl": "Brakická",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "115",
+          "Kazachstán",
+          1
+        ],
+        [
+          "229",
+          "Turkmenistán",
+          1
+        ],
+        [
+          "105",
+          "Írán",
+          1
+        ],
+        [
+          "015",
+          "Ázerbájdžán",
+          1
+        ]
+      ]
+    },
+    "w_aral": {
+      "en": "Aralské jezero",
+      "typeEn": "Bezodtoké jezero (vysychající)",
+      "factEn": "Kdysi čtvrté největší jezero na Zemi; ztratilo asi 90 % plochy poté, co sovětské zavlažování odvedlo Amudarju a Syrdarju.",
+      "parent": "Bezodtoké (Střední Asie)",
+      "connects": "",
+      "area": "~8 300 km² (dříve 68 000)",
+      "deepName": "Západní pánev Aralu",
+      "salLbl": "Hypersalinní",
+      "coasts": [
+        [
+          "115",
+          "Kazachstán",
+          1
+        ],
+        [
+          "239",
+          "Uzbekistán",
+          1
+        ]
+      ]
+    },
+    "w_red_sea": {
+      "en": "Rudé moře",
+      "typeEn": "Vnitřní moře",
+      "factEn": "Nejslanější a nejteplejší otevřené moře světa — neústí do něj žádná stálá řeka a leží v aktivním tektonickém příkopu.",
+      "parent": "Indický oceán",
+      "connects": "",
+      "area": "438 000 km²",
+      "deepName": "Příkop Suakin",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "065",
+          "Egypt",
+          1
+        ],
+        [
+          "196",
+          "Saúdská Arábie",
+          1
+        ],
+        [
+          "213",
+          "Súdán",
+          1
+        ],
+        [
+          "068",
+          "Eritrea",
+          1
+        ],
+        [
+          "246",
+          "Jemen",
+          0
+        ],
+        [
+          "061",
+          "Džibutsko",
+          1
+        ],
+        [
+          "114",
+          "Jordánsko",
+          1
+        ],
+        [
+          "109",
+          "Izrael",
+          1
+        ]
+      ]
+    },
+    "w_persian_gulf": {
+      "en": "Perský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Velmi mělké moře (průměr 50 m), pod jehož oblastí leží více než polovina prokázaných světových zásob ropy.",
+      "parent": "Indický oceán (Arabské moře)",
+      "connects": "",
+      "area": "251 000 km²",
+      "deepName": "U Hormuzského průlivu",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "105",
+          "Írán",
+          1
+        ],
+        [
+          "106",
+          "Irák",
+          1
+        ],
+        [
+          "119",
+          "Kuvajt",
+          1
+        ],
+        [
+          "196",
+          "Saúdská Arábie",
+          1
+        ],
+        [
+          "017",
+          "Bahrajn",
+          1
+        ],
+        [
+          "180",
+          "Katar",
+          1
+        ],
+        [
+          "234",
+          "Spojené arabské emiráty",
+          1
+        ],
+        [
+          "167",
+          "Omán",
+          1
+        ]
+      ]
+    },
+    "w_dead_sea": {
+      "en": "Mrtvé moře",
+      "typeEn": "Hypersalinní příkopové jezero",
+      "factEn": "Nejnižší místo souše na Zemi (~430 m pod hladinou oceánu) a téměř 10× slanější než oceán — nelze se v něm potopit!",
+      "parent": "Bezodtoké (Jordánský příkop)",
+      "connects": "",
+      "area": "605 km²",
+      "deepName": "Severní pánev",
+      "salLbl": "Hypersalinní",
+      "coasts": [
+        [
+          "109",
+          "Izrael",
+          1
+        ],
+        [
+          "114",
+          "Jordánsko",
+          1
+        ],
+        [
+          "170",
+          "Palestina",
+          1
+        ]
+      ]
+    },
+    "w_galilee": {
+      "en": "Galilejské jezero",
+      "typeEn": "Sladkovodní příkopové jezero",
+      "factEn": "Nejnižší sladkovodní jezero na Zemi (~210 m pod hladinou moře), napájené řekou Jordán směrem k Mrtvému moři.",
+      "parent": "Jordánské příkopové údolí",
+      "connects": "",
+      "area": "166 km²",
+      "deepName": "Severovýchodní pánev",
+      "salLbl": "Sladká",
+      "coasts": [
+        [
+          "109",
+          "Izrael",
+          1
+        ],
+        [
+          "218",
+          "Sýrie",
+          1
+        ]
+      ]
+    },
+    "w_arabian_sea": {
+      "en": "Arabské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Klíčová monzunová křižovatka mezi Arábií a Indií propojující Perský záliv a Rudé moře s Indickým oceánem.",
+      "parent": "Indický oceán",
+      "connects": "",
+      "area": "3 862 000 km²",
+      "deepName": "Prohlubeň Wheatley",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "103",
+          "Indie",
+          1
+        ],
+        [
+          "168",
+          "Pákistán",
+          1
+        ],
+        [
+          "105",
+          "Írán",
+          1
+        ],
+        [
+          "167",
+          "Omán",
+          1
+        ],
+        [
+          "246",
+          "Jemen",
+          0
+        ],
+        [
+          "206",
+          "Somálsko",
+          1
+        ],
+        [
+          "134",
+          "Maledivy",
+          1
+        ]
+      ]
+    },
+    "w_bengal": {
+      "en": "Bengálský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Největší záliv světa — napájený Gangou a Brahmaputrou, které zde vytvářejí obrovskou deltu Sundarbans.",
+      "parent": "Indický oceán",
+      "connects": "",
+      "area": "2 172 000 km²",
+      "deepName": "Andamansko-jávská pánev",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "103",
+          "Indie",
+          1
+        ],
+        [
+          "018",
+          "Bangladéš",
+          1
+        ],
+        [
+          "151",
+          "Myanmar (Barma)",
+          1
+        ],
+        [
+          "212",
+          "Srí Lanka",
+          1
+        ],
+        [
+          "221",
+          "Thajsko",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ]
+      ]
+    },
+    "w_south_china": {
+      "en": "Jihočínské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Prochází jím zhruba třetina celosvětové námořní dopravy (~3,4 bil. $/rok) mezi Indickým a Tichým oceánem.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "3 500 000 km²",
+      "deepName": "Pánev Jihočínského moře",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "045",
+          "Čína",
+          1
+        ],
+        [
+          "242",
+          "Vietnam",
+          1
+        ],
+        [
+          "175",
+          "Filipíny",
+          1
+        ],
+        [
+          "133",
+          "Malajsie",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "033",
+          "Brunej",
+          1
+        ],
+        [
+          "181",
+          "Tchaj-wan",
+          1
+        ]
+      ]
+    },
+    "w_east_china": {
+      "en": "Východočínské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Přijímá mohutnou řeku Jang-c’-ťiang u Šanghaje a na východě jej ohraničuje japonské souostroví Rjúkjú.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "1 249 000 km²",
+      "deepName": "Okinawský příkop",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "045",
+          "Čína",
+          1
+        ],
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "209",
+          "Jižní Korea",
+          1
+        ],
+        [
+          "181",
+          "Tchaj-wan",
+          1
+        ]
+      ]
+    },
+    "w_yellow_sea": {
+      "en": "Žluté moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Svůj zlatavý odstín získává z milionů tun sprašového bahna přinášeného Žlutou řekou a prachovými bouřemi z Gobi.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "380 000 km²",
+      "deepName": "Jihocentrální brázda",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "045",
+          "Čína",
+          1
+        ],
+        [
+          "209",
+          "Jižní Korea",
+          1
+        ],
+        [
+          "163",
+          "Severní Korea",
+          1
+        ]
+      ]
+    },
+    "w_sea_of_japan": {
+      "en": "Japonské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Hluboká pánev téměř bez přílivu sevřená mezi japonským souostrovím, Sachalinem a Korejským poloostrovem.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "978 000 km²",
+      "deepName": "Japonská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "209",
+          "Jižní Korea",
+          1
+        ],
+        [
+          "163",
+          "Severní Korea",
+          1
+        ]
+      ]
+    },
+    "w_okhotsk": {
+      "en": "Ochotské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Uzavřené Kamčatkou, Kurilami a Sachalinem — mořský led zde zasahuje nejjižněji na celé severní polokouli.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "1 583 000 km²",
+      "deepName": "Kurilská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "112",
+          "Japonsko",
+          1
+        ]
+      ]
+    },
+    "w_philippine": {
+      "en": "Filipínské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Rozlohou největší okrajové moře světa — lemované nejhlubšími oceánskými příkopy (Marianským a Filipínským).",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "5 000 000 km²",
+      "deepName": "Marianský příkop (okraj)",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "175",
+          "Filipíny",
+          1
+        ],
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "181",
+          "Tchaj-wan",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "169",
+          "Palau",
+          1
+        ]
+      ]
+    },
+    "w_gulf_of_thailand": {
+      "en": "Thajský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Teplý, velmi mělký záliv (průměr ~45 m) proslulý korálovými ostrovy jako Ko Samui a Phú Quốc.",
+      "parent": "Tichý oceán (Jihočínské moře)",
+      "connects": "",
+      "area": "320 000 km²",
+      "deepName": "Centrální pánev",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "221",
+          "Thajsko",
+          1
+        ],
+        [
+          "038",
+          "Kambodža",
+          1
+        ],
+        [
+          "242",
+          "Vietnam",
+          1
+        ],
+        [
+          "133",
+          "Malajsie",
+          1
+        ]
+      ]
+    },
+    "w_celebes": {
+      "en": "Celebeské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Prastará, 42 milionů let stará hlubokomořská pánev sevřená mezi Borneem, Sulawesi a Mindanaem.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "280 000 km²",
+      "deepName": "Severosulaweská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "175",
+          "Filipíny",
+          1
+        ],
+        [
+          "133",
+          "Malajsie",
+          1
+        ]
+      ]
+    },
+    "w_banda": {
+      "en": "Bandské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Domov Weberovy prohlubně (7 440 m) a historických Ostrovů koření (Moluk), kdysi jediného zdroje muškátového oříšku.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "695 000 km²",
+      "deepName": "Weberova prohlubeň",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "222",
+          "Východní Timor",
+          1
+        ]
+      ]
+    },
+    "w_timor": {
+      "en": "Timorské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Odděluje ostrov Timor od severozápadní Austrálie a je důležitou oblastí vzniku tropických cyklónů.",
+      "parent": "Indický oceán",
+      "connects": "",
+      "area": "610 000 km²",
+      "deepName": "Timorský příkop",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "222",
+          "Východní Timor",
+          1
+        ]
+      ]
+    },
+    "w_coral": {
+      "en": "Korálové moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Domov Velkého bariérového útesu — největší živé struktury na Zemi, viditelné dokonce z vesmíru.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "4 791 000 km²",
+      "deepName": "Bougainvillský příkop",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "172",
+          "Papua Nová Guinea",
+          1
+        ],
+        [
+          "205",
+          "Šalamounovy ostrovy",
+          1
+        ],
+        [
+          "240",
+          "Vanuatu",
+          1
+        ]
+      ]
+    },
+    "w_tasman": {
+      "en": "Tasmanovo moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Australany a Novozélanďany přezdívané „The Ditch“ — pojmenované po nizozemském mořeplavci Abelu Tasmanovi.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "2 300 000 km²",
+      "deepName": "Tasmanská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ]
+      ]
+    },
+    "w_carpentaria": {
+      "en": "Karpentarský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Obří mělký záliv na severu Austrálie proslulý vzácným meteorologickým jevem oblačných válců Morning Glory.",
+      "parent": "Tichý / Indický oceán (Arafurské moře)",
+      "connects": "",
+      "area": "300 000 km²",
+      "deepName": "Centrální šelf zálivu",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "013",
+          "Austrálie",
+          1
+        ]
+      ]
+    },
+    "w_gulf_of_mexico": {
+      "en": "Mexický záliv",
+      "typeEn": "Záliv / Okrajové moře",
+      "factEn": "Jeho teplé vody pohánějí Golfský proud i atlantické hurikány; na jižním okraji leží dinosauří kráter Chicxulub.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "1 550 000 km²",
+      "deepName": "Prohlubeň Sigsbee",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "142",
+          "Mexiko",
+          1
+        ],
+        [
+          "056",
+          "Kuba",
+          1
+        ]
+      ]
+    },
+    "w_caribbean": {
+      "en": "Karibské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Domov druhého největšího bariérového útesu světa (Mezoamerický útes) a 7,7 km hlubokého Kajmanského příkopu.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "2 754 000 km²",
+      "deepName": "Kajmanský příkop",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "056",
+          "Kuba",
+          1
+        ],
+        [
+          "142",
+          "Mexiko",
+          1
+        ],
+        [
+          "048",
+          "Kolumbie",
+          1
+        ],
+        [
+          "241",
+          "Venezuela",
+          1
+        ],
+        [
+          "111",
+          "Jamajka",
+          1
+        ],
+        [
+          "096",
+          "Haiti",
+          1
+        ],
+        [
+          "063",
+          "Dominikánská republika",
+          1
+        ],
+        [
+          "171",
+          "Panama",
+          1
+        ],
+        [
+          "099",
+          "Honduras",
+          1
+        ],
+        [
+          "158",
+          "Nikaragua",
+          1
+        ],
+        [
+          "022",
+          "Belize",
+          1
+        ]
+      ]
+    },
+    "w_hudson_bay": {
+      "en": "Hudsonův záliv",
+      "typeEn": "Vnitřní záliv",
+      "factEn": "Druhý největší záliv světa — půl roku zamrzlý a kolem Churchillu slavný jako světová metropole ledních medvědů.",
+      "parent": "Severní ledový / Atlantský oceán",
+      "connects": "",
+      "area": "1 230 000 km²",
+      "deepName": "Centrální pánev",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "040",
+          "Kanada",
+          1
+        ]
+      ]
+    },
+    "w_labrador": {
+      "en": "Labradorské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Sevřené mezi Labradorem a Grónskem — hlavní „ledovcová alej“ unášející ledovce na jih do severního Atlantiku.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "841 000 km²",
+      "deepName": "Labradorská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "087",
+          "Grónsko",
+          1
+        ]
+      ]
+    },
+    "w_gulf_of_alaska": {
+      "en": "Aljašský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Místo, kde ledovcové řeky bohaté na sedimenty narážejí na hluboké vody Pacifiku a tvoří výrazný dvoubarevný předěl.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "1 533 000 km²",
+      "deepName": "Aleutský příkop",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ]
+      ]
+    },
+    "w_gulf_of_california": {
+      "en": "Kalifornský záliv",
+      "typeEn": "Záliv / Okrajové moře",
+      "factEn": "Jacques Cousteau jej nazval „akváriem světa“ — žije tu přes 900 druhů ryb i kriticky ohrožená sviňucha kalifornská.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "160 000 km²",
+      "deepName": "Pánev Pescadero",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "142",
+          "Mexiko",
+          1
+        ]
+      ]
+    },
+    "w_bering_strait": {
+      "en": "Beringův průliv",
+      "typeEn": "Průliv",
+      "factEn": "Odděluje Asii a Severní Ameriku o pouhých 82 km (a Diomedovy ostrovy o 3,8 km přes datovou hranici!).",
+      "parent": "Tichý / Severní ledový oceán",
+      "connects": "Beringovo moře (Tichý) ↔ Čukotské moře (Sev. ledový)",
+      "area": "82 km min. šířka",
+      "deepName": "Centrální plavební dráha",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ]
+      ]
+    },
+    "w_gulf_of_guinea": {
+      "en": "Guinejský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Leží zde „Null Island“ (0° s. š., 0° v. d.) — přesný průsečík rovníku a nultého poledníku.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "2 350 000 km²",
+      "deepName": "Guinejská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "160",
+          "Nigérie",
+          1
+        ],
+        [
+          "084",
+          "Ghana",
+          1
+        ],
+        [
+          "039",
+          "Kamerun",
+          1
+        ],
+        [
+          "054",
+          "Pobřeží slonoviny",
+          1
+        ],
+        [
+          "080",
+          "Gabon",
+          1
+        ],
+        [
+          "067",
+          "Rovníková Guinea",
+          1
+        ],
+        [
+          "223",
+          "Togo",
+          1
+        ],
+        [
+          "023",
+          "Benin",
+          1
+        ]
+      ]
+    },
+    "w_gibraltar": {
+      "en": "Gibraltarský průliv",
+      "typeEn": "Průliv",
+      "factEn": "Pouhých 14,3 km tu odděluje Evropu a Afriku — ve starověku znám jako Héraklovy sloupy.",
+      "parent": "Atlantik / Středozemní moře",
+      "connects": "Atlantský oceán ↔ Středozemní moře",
+      "area": "14.3 km min. šířka",
+      "deepName": "Prah Camarinal",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ],
+        [
+          "235",
+          "Spojené království",
+          1
+        ]
+      ]
+    },
+    "w_bosphorus": {
+      "en": "Bospor",
+      "typeEn": "Průliv",
+      "factEn": "Nejužší průliv využívaný mezinárodní námořní plavbou (jen 700 m široký), rozdělující Istanbul mezi Evropu a Asii.",
+      "parent": "Černé / Středozemní moře",
+      "connects": "Černé moře ↔ Marmarské moře",
+      "area": "0.7 km min. šířka",
+      "deepName": "Ohbí Kandilli",
+      "salLbl": "Brakická",
+      "coasts": [
+        [
+          "228",
+          "Turecko",
+          1
+        ]
+      ]
+    },
+    "w_hormuz": {
+      "en": "Hormuzský průliv",
+      "typeEn": "Průliv",
+      "factEn": "Nejdůležitější energetické hrdlo planety: zhruba 20 % světové ropy proplouvá touto 39 km úzkou branou.",
+      "parent": "Indický oceán",
+      "connects": "Perský záliv ↔ Ománský záliv",
+      "area": "39 km min. šířka",
+      "deepName": "Kanál Musandam",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "105",
+          "Írán",
+          1
+        ],
+        [
+          "167",
+          "Omán",
+          1
+        ],
+        [
+          "234",
+          "Spojené arabské emiráty",
+          1
+        ]
+      ]
+    },
+    "w_malacca": {
+      "en": "Malacký průliv",
+      "typeEn": "Průliv",
+      "factEn": "Nejkratší námořní dálnice mezi Indií a Čínou — kolem Singapuru zde každoročně propluje přes 80 000 lodí.",
+      "parent": "Indický / Tichý oceán",
+      "connects": "Andamanské moře (Indický) ↔ Jihočínské moře (Tichý)",
+      "area": "2.8 km min. šířka (Singapur)",
+      "deepName": "Severní vjezd",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "133",
+          "Malajsie",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "201",
+          "Singapur",
+          1
+        ]
+      ]
+    },
+    "w_drake": {
+      "en": "Drakeův průliv",
+      "typeEn": "Průliv",
+      "factEn": "Nejširší a nejhlubší průliv světa, obávaný pro nepřerušované vlny Jižního oceánu vysoké přes 12 metrů.",
+      "parent": "Jižní oceán",
+      "connects": "Tichý oceán ↔ Atlantský oceán",
+      "area": "820 km min. šířka",
+      "deepName": "Shackletonova zlomová zóna",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "010",
+          "Argentina",
+          1
+        ]
+      ]
+    },
+    "w_magellan": {
+      "en": "Magalhãesův průliv",
+      "typeEn": "Průliv",
+      "factEn": "Klikatý 570 km dlouhý průliv oddělující jihoamerickou pevninu od Ohňové země — poprvé proplut roku 1520.",
+      "parent": "Tichý / Atlantský oceán",
+      "connects": "Tichý oceán ↔ Atlantský oceán",
+      "area": "2 km min. šířka",
+      "deepName": "Západní fjordový úsek",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "010",
+          "Argentina",
+          1
+        ]
+      ]
+    },
+    "w_bab_el_mandeb": {
+      "en": "Průliv Báb al-Mandab",
+      "typeEn": "Průliv",
+      "factEn": "Arabsky „Brána nářků“ — jižní vstup do Rudého moře a k Suezskému průplavu mezi Arábií a Africkým rohem.",
+      "parent": "Indický oceán",
+      "connects": "Rudé moře ↔ Adenský záliv",
+      "area": "26 km min. šířka",
+      "deepName": "Průliv Perim",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "246",
+          "Jemen",
+          0
+        ],
+        [
+          "061",
+          "Džibutsko",
+          1
+        ],
+        [
+          "068",
+          "Eritrea",
+          1
+        ]
+      ]
+    },
+    "w_bering_sea": {
+      "en": "Beringovo moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Oddělené od Tichého oceánu sopečným obloukem Aleut — jedna z nejbohatších rybolovných oblastí lososů a krabů.",
+      "parent": "Tichý oceán",
+      "connects": "",
+      "area": "2 000 000 km²",
+      "deepName": "Aleutská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ]
+      ]
+    },
+    "w_kara": {
+      "en": "Karské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Asi 9 měsíců v roce pod ledem mezi Novou zemí a Severní zemí; ústí do něj veletoky Ob a Jenisej.",
+      "parent": "Severní ledový oceán",
+      "connects": "",
+      "area": "880 000 km²",
+      "deepName": "Příkop svaté Anny",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "w_laptev": {
+      "en": "Moře Laptěvů",
+      "typeEn": "Okrajové moře",
+      "factEn": "Přezdívané „továrna na arktický led“ — každoročně dodává obrovské objemy mořského ledu směrem k severnímu pólu.",
+      "parent": "Severní ledový oceán",
+      "connects": "",
+      "area": "662 000 km²",
+      "deepName": "Okraj Nansenovy pánve",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "w_chukchi": {
+      "en": "Čukotské moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Rozkládá se těsně severně od Beringova průlivu mezi Čukotkou a Aljaškou a uzavírá Severní mořskou cestu.",
+      "parent": "Severní ledový oceán",
+      "connects": "",
+      "area": "595 000 km²",
+      "deepName": "Okraj čukotského šelfu",
+      "salLbl": "Nízká",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ]
+      ]
+    },
+    "w_azov": {
+      "en": "Azovské moře",
+      "typeEn": "Vnitřní moře",
+      "factEn": "Nejmělčí moře světa — průměrná hloubka jen 7 m (max. 14 m!), spojené s Černým mořem Kerčským průlivem.",
+      "parent": "Atlantský oceán (Černé moře)",
+      "connects": "",
+      "area": "39 000 km²",
+      "deepName": "Centrální pánev",
+      "salLbl": "Brakická",
+      "coasts": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "233",
+          "Ukrajina",
+          1
+        ]
+      ]
+    },
+    "w_sargasso": {
+      "en": "Sargasové moře",
+      "typeEn": "Moře volného oceánu",
+      "factEn": "JEDINÉ moře na Zemi bez jakéhokoli pobřeží — vymezené čtyřmi atlantickými proudy a zlatavými řasami sargasum.",
+      "parent": "Atlantský oceán",
+      "connects": "",
+      "area": "3 500 000 km²",
+      "deepName": "Naresova abysální rovina",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "024",
+          "Bermudy",
+          1
+        ]
+      ]
+    },
+    "w_weddell": {
+      "en": "Weddellovo moře",
+      "typeEn": "Okrajové moře",
+      "factEn": "Má nejprůzračnější naměřenou mořskou vodu na Zemi (viditelnost 80 m) a roku 2022 tu byl nalezen vrak lodi Endurance.",
+      "parent": "Jižní oceán",
+      "connects": "",
+      "area": "2 800 000 km²",
+      "deepName": "Jihosandwichská pánev",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "010",
+          "Argentina",
+          1
+        ],
+        [
+          "044",
+          "Chile",
+          1
+        ]
+      ]
+    },
+    "w_aden": {
+      "en": "Adenský záliv",
+      "typeEn": "Záliv",
+      "factEn": "Životně důležitý námořní koridor mezi Jemenem a Africkým rohem spojující Arabské moře s Rudým mořem a Suezem.",
+      "parent": "Indický oceán",
+      "connects": "",
+      "area": "410 000 km²",
+      "deepName": "Příkop Alula-Fartak",
+      "salLbl": "Vysoká",
+      "coasts": [
+        [
+          "246",
+          "Jemen",
+          0
+        ],
+        [
+          "206",
+          "Somálsko",
+          1
+        ],
+        [
+          "061",
+          "Džibutsko",
+          1
+        ]
+      ]
+    },
+    "w_mozambique": {
+      "en": "Mosambický průliv",
+      "typeEn": "Průliv",
+      "factEn": "Nejdelší průliv světa (~1 600 km), oddělující ostrov Madagaskar od africké pevniny.",
+      "parent": "Indický oceán",
+      "connects": "Indický oceán (sever ↔ jih)",
+      "area": "419 km min. šířka · délka 1 600 km",
+      "deepName": "Centrální pánev průlivu",
+      "salLbl": "Normální",
+      "coasts": [
+        [
+          "150",
+          "Mosambik",
+          1
+        ],
+        [
+          "131",
+          "Madagaskar",
+          1
+        ],
+        [
+          "049",
+          "Komory",
+          1
+        ]
+      ]
+    }
+  },
+  "places": {
+    "c_asia": {
+      "en": "Asie",
+      "typeEn": "Kontinent",
+      "factEn": "Největší a nejlidnatější kontinent Země — leží tu nejvyšší bod (Everest) i nejnižší místo souše (Mrtvé moře).",
+      "parent": "Východní a severní polokoule",
+      "area": "44 580 000 km²",
+      "pop": "4,75 mld. (59 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "48 států OSN",
+      "stat4Lbl": "Nejvyšší hora · Řeka",
+      "stat4Val": "Mount Everest (8 849 m) · Jang-c’-ťiang",
+      "chips": [
+        [
+          "045",
+          "Čína",
+          1
+        ],
+        [
+          "103",
+          "Indie",
+          1
+        ],
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "115",
+          "Kazachstán",
+          1
+        ],
+        [
+          "196",
+          "Saúdská Arábie",
+          1
+        ],
+        [
+          "228",
+          "Turecko",
+          1
+        ],
+        [
+          "209",
+          "Jižní Korea",
+          1
+        ],
+        [
+          "221",
+          "Thajsko",
+          1
+        ],
+        [
+          "242",
+          "Vietnam",
+          1
+        ]
+      ]
+    },
+    "c_africa": {
+      "en": "Afrika",
+      "typeEn": "Kontinent",
+      "factEn": "JEDINÝ kontinent zasahující na všechny čtyři polokoule (S, J, V, Z), s nejvyšším počtem suverénních států (54).",
+      "parent": "Všechny čtyři polokoule",
+      "area": "30 370 000 km²",
+      "pop": "1,48 mld. (18 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "54 států OSN",
+      "stat4Lbl": "Nejvyšší hora · Řeka",
+      "stat4Val": "Kilimandžáro (5 895 m) · Nil",
+      "chips": [
+        [
+          "065",
+          "Egypt",
+          1
+        ],
+        [
+          "160",
+          "Nigérie",
+          1
+        ],
+        [
+          "207",
+          "Jihoafrická republika",
+          1
+        ],
+        [
+          "116",
+          "Keňa",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ],
+        [
+          "071",
+          "Etiopie",
+          1
+        ],
+        [
+          "220",
+          "Tanzanie",
+          1
+        ],
+        [
+          "004",
+          "Alžírsko",
+          1
+        ],
+        [
+          "084",
+          "Ghana",
+          1
+        ],
+        [
+          "131",
+          "Madagaskar",
+          1
+        ]
+      ]
+    },
+    "c_north_america": {
+      "en": "Severní Amerika",
+      "typeEn": "Kontinent",
+      "factEn": "Sahá od arktického Grónska po Panamskou šíji a zahrnuje největší soustavu sladkovodních jezer světa (Velká jezera).",
+      "parent": "Severní a západní polokoule",
+      "area": "24 710 000 km²",
+      "pop": "605 mil. (7,5 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "23 států OSN",
+      "stat4Lbl": "Nejvyšší hora · Řeka",
+      "stat4Val": "Denali (6 190 m) · Mississippi–Missouri",
+      "chips": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "142",
+          "Mexiko",
+          1
+        ],
+        [
+          "056",
+          "Kuba",
+          1
+        ],
+        [
+          "087",
+          "Grónsko",
+          1
+        ],
+        [
+          "091",
+          "Guatemala",
+          1
+        ],
+        [
+          "111",
+          "Jamajka",
+          1
+        ],
+        [
+          "171",
+          "Panama",
+          1
+        ],
+        [
+          "053",
+          "Kostarika",
+          1
+        ],
+        [
+          "063",
+          "Dominikánská republika",
+          1
+        ]
+      ]
+    },
+    "c_south_america": {
+      "en": "Jižní Amerika",
+      "typeEn": "Kontinent",
+      "factEn": "Domov nejdelšího pohoří (Andy), největšího deštného pralesa (Amazonie) a nejsušší nepolární pouště (Atacama).",
+      "parent": "Jižní a západní polokoule",
+      "area": "17 840 000 km²",
+      "pop": "440 mil. (5,5 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "12 států OSN",
+      "stat4Lbl": "Nejvyšší hora · Řeka",
+      "stat4Val": "Aconcagua (6 961 m) · Amazonka",
+      "chips": [
+        [
+          "031",
+          "Brazílie",
+          1
+        ],
+        [
+          "010",
+          "Argentina",
+          1
+        ],
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "174",
+          "Peru",
+          1
+        ],
+        [
+          "048",
+          "Kolumbie",
+          1
+        ],
+        [
+          "241",
+          "Venezuela",
+          1
+        ],
+        [
+          "064",
+          "Ekvádor",
+          1
+        ],
+        [
+          "026",
+          "Bolívie",
+          1
+        ],
+        [
+          "238",
+          "Uruguay",
+          1
+        ],
+        [
+          "173",
+          "Paraguay",
+          1
+        ]
+      ]
+    },
+    "c_antarctica": {
+      "en": "Antarktida",
+      "typeEn": "Kontinent",
+      "factEn": "Nejchladnější, největrnější a v průměru nejvyšší kontinent Země — pod ledovým příkrovem silným až 4,8 km.",
+      "parent": "Jižní polokoule (jižní pól)",
+      "area": "14 200 000 km²",
+      "pop": "~1 000–5 000 vědců",
+      "stat3Lbl": "Správa",
+      "stat3Val": "Antarktický smluvní systém (bez států)",
+      "stat4Lbl": "Nejvyšší hora · Led",
+      "stat4Val": "Vinson Massif (4 892 m) · ~70 % sladké vody",
+      "chips": [
+        [
+          "010",
+          "Argentina",
+          1
+        ],
+        [
+          "044",
+          "Chile",
+          1
+        ],
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ],
+        [
+          "207",
+          "Jihoafrická republika",
+          1
+        ]
+      ]
+    },
+    "c_europe": {
+      "en": "Evropa",
+      "typeEn": "Kontinent",
+      "factEn": "Poloostrov poloostrovů ohraničený na východě Uralem a Kavkazem — druhý nejmenší kontinent podle rozlohy.",
+      "parent": "Severní polokoule",
+      "area": "10 180 000 km²",
+      "pop": "745 mil. (9,2 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "44 států OSN",
+      "stat4Lbl": "Nejvyšší hora · Řeka",
+      "stat4Val": "Elbrus (5 642 m) · Volha",
+      "chips": [
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "083",
+          "Německo",
+          1
+        ],
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "177",
+          "Polsko",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "233",
+          "Ukrajina",
+          1
+        ],
+        [
+          "216",
+          "Švédsko",
+          1
+        ],
+        [
+          "086",
+          "Řecko",
+          1
+        ]
+      ]
+    },
+    "c_oceania": {
+      "en": "Oceánie",
+      "typeEn": "Kontinent / Region",
+      "factEn": "Nejmenší pevninský světadíl rozdělený do 4 subregionů: Australasie, Melanésie, Mikronésie a Polynésie.",
+      "parent": "Tichý oceán",
+      "area": "8 526 000 km²",
+      "pop": "46 mil. (0,6 %)",
+      "stat3Lbl": "Státy",
+      "stat3Val": "14 států OSN (+ území)",
+      "stat4Lbl": "Nejvyšší hora · Oblasti",
+      "stat4Val": "Puncak Jaya (4 884 m) · 4 subregiony",
+      "chips": [
+        [
+          "013",
+          "Austrálie",
+          1
+        ],
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ],
+        [
+          "172",
+          "Papua Nová Guinea",
+          1
+        ],
+        [
+          "074",
+          "Fidži",
+          1
+        ],
+        [
+          "193",
+          "Samoa",
+          1
+        ],
+        [
+          "225",
+          "Tonga",
+          1
+        ],
+        [
+          "205",
+          "Šalamounovy ostrovy",
+          1
+        ],
+        [
+          "240",
+          "Vanuatu",
+          1
+        ],
+        [
+          "169",
+          "Palau",
+          1
+        ],
+        [
+          "117",
+          "Kiribati",
+          1
+        ]
+      ]
+    },
+    "r_eu": {
+      "en": "Evropská unie",
+      "typeEn": "Politická a hospodářská unie",
+      "factEn": "Jednotný trh a celní unie 27 evropských států (20 platí eurem); založena Maastrichtskou smlouvou roku 1993.",
+      "parent": "Evropa",
+      "area": "4 233 000 km²",
+      "pop": "449 mil.",
+      "stat3Lbl": "Členové",
+      "stat3Val": "27 suverénních států",
+      "stat4Lbl": "Sídla",
+      "stat4Val": "Brusel · Štrasburk · Lucemburk",
+      "chips": [
+        [
+          "083",
+          "Německo",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "177",
+          "Polsko",
+          1
+        ],
+        [
+          "155",
+          "Nizozemsko",
+          1
+        ],
+        [
+          "216",
+          "Švédsko",
+          1
+        ],
+        [
+          "086",
+          "Řecko",
+          1
+        ],
+        [
+          "178",
+          "Portugalsko",
+          1
+        ],
+        [
+          "107",
+          "Irsko",
+          1
+        ]
+      ]
+    },
+    "r_scandinavia": {
+      "en": "Skandinávie",
+      "typeEn": "Kulturní a geografický region",
+      "factEn": "V užším smyslu Norsko, Švédsko a Dánsko — spojené blízce příbuznými severogermánskými jazyky a vikinským dědictvím.",
+      "parent": "Severní Evropa",
+      "area": "817 000 km²",
+      "pop": "22,0 mil.",
+      "stat3Lbl": "Hlavní státy",
+      "stat3Val": "Norsko · Švédsko · Dánsko",
+      "stat4Lbl": "Severské sousedství",
+      "stat4Val": "Často spojována s Finskem a Islandem",
+      "chips": [
+        [
+          "166",
+          "Norsko",
+          1
+        ],
+        [
+          "216",
+          "Švédsko",
+          1
+        ],
+        [
+          "060",
+          "Dánsko",
+          1
+        ],
+        [
+          "075",
+          "Finsko",
+          1
+        ],
+        [
+          "102",
+          "Island",
+          1
+        ]
+      ]
+    },
+    "r_balkans": {
+      "en": "Balkánský poloostrov",
+      "typeEn": "Geografický poloostrov",
+      "factEn": "Pojmenován podle bulharského pohoří Balkán; jeho kulturní pestrost dala vzniknout pojmu „balkanizace“.",
+      "parent": "Jihovýchodní Evropa",
+      "area": "~470 000 km²",
+      "pop": "~50 mil.",
+      "stat3Lbl": "Moře",
+      "stat3Val": "Jaderské · Jónské · Egejské · Černé",
+      "stat4Lbl": "Původ názvu",
+      "stat4Val": "Pohoří Balkán (Stara planina)",
+      "chips": [
+        [
+          "086",
+          "Řecko",
+          1
+        ],
+        [
+          "034",
+          "Bulharsko",
+          1
+        ],
+        [
+          "198",
+          "Srbsko",
+          1
+        ],
+        [
+          "055",
+          "Chorvatsko",
+          1
+        ],
+        [
+          "003",
+          "Albánie",
+          1
+        ],
+        [
+          "028",
+          "Bosna a Hercegovina",
+          1
+        ],
+        [
+          "147",
+          "Černá Hora",
+          1
+        ],
+        [
+          "164",
+          "Severní Makedonie",
+          1
+        ],
+        [
+          "204",
+          "Slovinsko",
+          1
+        ],
+        [
+          "118",
+          "Kosovo",
+          1
+        ]
+      ]
+    },
+    "r_melanesia": {
+      "en": "Melanésie",
+      "typeEn": "Subregion Oceánie",
+      "factEn": "Jihozápadní oblouk Oceánie severovýchodně od Austrálie — samotná Papua Nová Guinea má přes 840 jazyků (světový rekord).",
+      "parent": "Oceánie",
+      "area": "~540 000 km²",
+      "pop": "~12,5 mil.",
+      "stat3Lbl": "Státy a území",
+      "stat3Val": "PNG · Fidži · Šalamounovy o. · Vanuatu · N. Kaledonie",
+      "stat4Lbl": "Význam názvu",
+      "stat4Val": "Řecky „Černé ostrovy“",
+      "chips": [
+        [
+          "172",
+          "Papua Nová Guinea",
+          1
+        ],
+        [
+          "074",
+          "Fidži",
+          1
+        ],
+        [
+          "205",
+          "Šalamounovy ostrovy",
+          1
+        ],
+        [
+          "240",
+          "Vanuatu",
+          1
+        ],
+        [
+          "156",
+          "Nová Kaledonie",
+          1
+        ]
+      ]
+    },
+    "r_micronesia": {
+      "en": "Mikronésie",
+      "typeEn": "Subregion Oceánie",
+      "factEn": "Severozápadní pás Pacifiku s asi 2 000 drobnými korálovými atoly a ostrovy přímo nad Marianským příkopem.",
+      "parent": "Oceánie",
+      "area": "~2 700 km² souše",
+      "pop": "~550 000",
+      "stat3Lbl": "Státy a území",
+      "stat3Val": "Mikronésie · Palau · Marshallovy o. · Nauru · Kiribati · Guam",
+      "stat4Lbl": "Význam názvu",
+      "stat4Val": "Řecky „Malé ostrovy“ (~2 000 atolů)",
+      "chips": [
+        [
+          "143",
+          "Mikronésie",
+          1
+        ],
+        [
+          "169",
+          "Palau",
+          1
+        ],
+        [
+          "137",
+          "Marshallovy ostrovy",
+          1
+        ],
+        [
+          "117",
+          "Kiribati",
+          1
+        ],
+        [
+          "153",
+          "Nauru",
+          1
+        ],
+        [
+          "090",
+          "Guam",
+          1
+        ],
+        [
+          "165",
+          "Severní Mariany",
+          1
+        ]
+      ]
+    },
+    "r_polynesia": {
+      "en": "Polynésie",
+      "typeEn": "Subregion Oceánie",
+      "factEn": "Tvoří rozlehlý Polynéský trojúhelník (Havaj–Nový Zéland–Velikonoční ostrov), osídlený mistry oceánské navigace.",
+      "parent": "Oceánie",
+      "area": "~300 000 km² souše",
+      "pop": "~6,5 mil.",
+      "stat3Lbl": "Polynéský trojúhelník",
+      "stat3Val": "Havaj · Nový Zéland · Velikonoční ostrov",
+      "stat4Lbl": "Význam názvu",
+      "stat4Val": "Řecky „Mnoho ostrovů“ (1 000+)",
+      "chips": [
+        [
+          "157",
+          "Nový Zéland",
+          1
+        ],
+        [
+          "193",
+          "Samoa",
+          1
+        ],
+        [
+          "225",
+          "Tonga",
+          1
+        ],
+        [
+          "078",
+          "Francouzská Polynésie",
+          1
+        ],
+        [
+          "052",
+          "Cookovy ostrovy",
+          1
+        ],
+        [
+          "231",
+          "Tuvalu",
+          1
+        ],
+        [
+          "005",
+          "Americká Samoa",
+          1
+        ],
+        [
+          "161",
+          "Niue",
+          1
+        ]
+      ]
+    },
+    "r_england": {
+      "en": "Anglie",
+      "typeEn": "Země Spojeného království",
+      "factEn": "Největší a nejlidnatější ze 4 zemí Spojeného království, zaujímající jižní a střední dvě třetiny Velké Británie.",
+      "parent": "Spojené království",
+      "area": "130 279 km²",
+      "pop": "57,1 mil. (84 % Británie)",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Londýn",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Scafell Pike (978 m)",
+      "chips": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "107",
+          "Irsko",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ]
+      ]
+    },
+    "r_scotland": {
+      "en": "Skotsko",
+      "typeEn": "Země Spojeného království",
+      "factEn": "Severní třetina Velké Británie a přes 790 ostrovů (Hebridy, Orkneje, Shetlandy) s nejvyšší horou Británie Ben Nevis.",
+      "parent": "Spojené království",
+      "area": "77 933 km²",
+      "pop": "5,45 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Edinburgh",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Ben Nevis (1 345 m — nejvyšší v Británii)",
+      "chips": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "166",
+          "Norsko",
+          1
+        ],
+        [
+          "107",
+          "Irsko",
+          1
+        ]
+      ]
+    },
+    "r_wales": {
+      "en": "Wales",
+      "typeEn": "Země Spojeného království",
+      "factEn": "Keltský poloostrov na západě Velké Británie — má nejvíce hradů na km² v Evropě a vlajku s červeným drakem.",
+      "parent": "Spojené království",
+      "area": "20 779 km²",
+      "pop": "3,13 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Cardiff",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Snowdon / Yr Wyddfa (1 085 m)",
+      "chips": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "107",
+          "Irsko",
+          1
+        ]
+      ]
+    },
+    "r_northern_ireland": {
+      "en": "Severní Irsko",
+      "typeEn": "Země Spojeného království",
+      "factEn": "Zaujímá severovýchodní šestinu ostrova Irsko a je jedinou částí Spojeného království s pozemní hranicí s EU.",
+      "parent": "Spojené království",
+      "area": "14 130 km²",
+      "pop": "1,91 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Belfast",
+      "stat4Lbl": "Zajímavost",
+      "stat4Val": "Obrův chodník (čedičové sloupy)",
+      "chips": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "107",
+          "Irsko",
+          1
+        ]
+      ]
+    },
+    "r_alaska": {
+      "en": "Aljaška",
+      "typeEn": "Stát USA (exkláva)",
+      "factEn": "Největší stát USA (2,5× Texas), koupený od Ruska roku 1867 za 7,2 milionu dolarů (~2 centy za akr).",
+      "parent": "Spojené státy americké",
+      "area": "1 723 337 km²",
+      "pop": "733 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Juneau (největší město: Anchorage)",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Denali (6 190 m — nejvyšší v Sev. Americe)",
+      "chips": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ],
+        [
+          "040",
+          "Kanada",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "r_hawaii": {
+      "en": "Havaj",
+      "typeEn": "Ostrovní stát USA",
+      "factEn": "JEDINÝ stát USA ležící v Oceánii a tvořený výhradně sopečnými ostrovy — Mauna Kea je od úpatí na dně vyšší než Everest.",
+      "parent": "Spojené státy (Polynésie)",
+      "area": "28 311 km²",
+      "pop": "1,44 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Honolulu (Oahu)",
+      "stat4Lbl": "Nejvyšší sopka",
+      "stat4Val": "Mauna Kea (10 210 m ode dna oceánu)",
+      "chips": [
+        [
+          "237",
+          "Spojené státy americké",
+          1
+        ]
+      ]
+    },
+    "r_kaliningrad": {
+      "en": "Kaliningradská oblast",
+      "typeEn": "Ruská exkláva",
+      "factEn": "Baltská poloexkláva Ruska mezi Polskem a Litvou — ukrývá zhruba 90 % světových dostupných zásob jantaru.",
+      "parent": "Rusko",
+      "area": "15 125 km²",
+      "pop": "1,03 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Kaliningrad (dříve Královec)",
+      "stat4Lbl": "Sousedé",
+      "stat4Val": "Polsko · Litva · Baltské moře",
+      "chips": [
+        [
+          "184",
+          "Rusko",
+          1
+        ],
+        [
+          "177",
+          "Polsko",
+          1
+        ],
+        [
+          "128",
+          "Litva",
+          1
+        ]
+      ]
+    },
+    "r_corsica": {
+      "en": "Korsika",
+      "typeEn": "Územní společenství",
+      "factEn": "Hornatý středomořský ostrov severně od Sardinie — rodiště Napoleona Bonaparta (1769).",
+      "parent": "Francie",
+      "area": "8 680 km²",
+      "pop": "355 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Ajaccio",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Monte Cinto (2 706 m)",
+      "chips": [
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "110",
+          "Itálie",
+          1
+        ]
+      ]
+    },
+    "r_sardinia": {
+      "en": "Sardinie",
+      "typeEn": "Autonomní oblast",
+      "factEn": "Druhý největší ostrov Středomoří, proslulý kamennými věžemi nuragy z doby bronzové a dlouhověkostí (Modrá zóna).",
+      "parent": "Itálie",
+      "area": "24 100 km²",
+      "pop": "1,58 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Cagliari",
+      "stat4Lbl": "Pořadí rozlohy",
+      "stat4Val": "2. největší ostrov Středozemního moře",
+      "chips": [
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "076",
+          "Francie",
+          1
+        ],
+        [
+          "227",
+          "Tunisko",
+          1
+        ]
+      ]
+    },
+    "r_sicily": {
+      "en": "Sicílie",
+      "typeEn": "Autonomní oblast",
+      "factEn": "Největší ostrov Středozemního moře u špičky italské boty a domov Etny, nejvyšší činné sopky Evropy.",
+      "parent": "Itálie",
+      "area": "25 711 km²",
+      "pop": "4,80 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Palermo",
+      "stat4Lbl": "Činná sopka",
+      "stat4Val": "Etna (3 357 m — nejvyšší činná v Evropě)",
+      "chips": [
+        [
+          "110",
+          "Itálie",
+          1
+        ],
+        [
+          "136",
+          "Malta",
+          1
+        ],
+        [
+          "227",
+          "Tunisko",
+          1
+        ]
+      ]
+    },
+    "r_azores": {
+      "en": "Azory",
+      "typeEn": "Autonomní oblast",
+      "factEn": "Devět sopečných ostrovů uprostřed severního Atlantiku (~1 400 km západně od Lisabonu) na styku tří litosférických desek.",
+      "parent": "Portugalsko",
+      "area": "2 351 km²",
+      "pop": "241 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Ponta Delgada (São Miguel)",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Pico (2 351 m — nejvyšší v Portugalsku)",
+      "chips": [
+        [
+          "178",
+          "Portugalsko",
+          1
+        ]
+      ]
+    },
+    "r_madeira": {
+      "en": "Madeira",
+      "typeEn": "Autonomní oblast",
+      "factEn": "Zelené portugalské sopečné souostroví u Maroka proslulé vínem madeira, zavlažovacími kanály levády a věčným jarem.",
+      "parent": "Portugalsko",
+      "area": "801 km²",
+      "pop": "253 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Funchal",
+      "stat4Lbl": "Geografie",
+      "stat4Val": "Subtropické sopečné souostroví v Atlantiku",
+      "chips": [
+        [
+          "178",
+          "Portugalsko",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ],
+        [
+          "211",
+          "Španělsko",
+          1
+        ]
+      ]
+    },
+    "r_canaries": {
+      "en": "Kanárské ostrovy",
+      "typeEn": "Autonomní společenství",
+      "factEn": "Španělské souostroví jen 100 km od Maroka — pojmenováno po psech (lat. Canariae Insulae), nikoli po kanárcích!",
+      "parent": "Španělsko",
+      "area": "7 493 km²",
+      "pop": "2,23 mil.",
+      "stat3Lbl": "Hlavní města",
+      "stat3Val": "Santa Cruz de Tenerife a Las Palmas",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Pico de Teide (3 715 m — nejvyšší ve Španělsku)",
+      "chips": [
+        [
+          "211",
+          "Španělsko",
+          1
+        ],
+        [
+          "149",
+          "Maroko",
+          1
+        ]
+      ]
+    },
+    "r_sumatra": {
+      "en": "Sumatra",
+      "typeEn": "Hlavní ostrov",
+      "factEn": "Šestý největší ostrov Země přetnutý rovníkem — domov jezera Toba a kriticky ohroženého tygra sumaterského.",
+      "parent": "Indonésie",
+      "area": "473 481 km²",
+      "pop": "~60 mil.",
+      "stat3Lbl": "Pořadí rozlohy",
+      "stat3Val": "6. největší ostrov světa",
+      "stat4Lbl": "Zajímavosti",
+      "stat4Val": "Jezero Toba (supervulkán) · Orangutani",
+      "chips": [
+        [
+          "104",
+          "Indonésie",
+          1
+        ],
+        [
+          "133",
+          "Malajsie",
+          1
+        ],
+        [
+          "201",
+          "Singapur",
+          1
+        ]
+      ]
+    },
+    "r_java": {
+      "en": "Jáva",
+      "typeEn": "Hlavní ostrov",
+      "factEn": "Nejlidnatější ostrov světa — 156 milionů lidí (více než v Rusku!) žije na ploše zhruba o velikosti Řecka.",
+      "parent": "Indonésie",
+      "area": "138 794 km²",
+      "pop": "~156 mil. (č. 1 na světě!)",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Jakarta (hlavní město Indonésie)",
+      "stat4Lbl": "Sopky",
+      "stat4Val": "45 činných sopek (Bromo, Merapi)",
+      "chips": [
+        [
+          "104",
+          "Indonésie",
+          1
+        ]
+      ]
+    },
+    "r_bali": {
+      "en": "Bali",
+      "typeEn": "Ostrovní provincie",
+      "factEn": "Těsně na východ od Jávy — jediný převážně hinduistický ostrov Indonésie, proslulý rýžovými terasami a sopkou Agung.",
+      "parent": "Indonésie",
+      "area": "5 780 km²",
+      "pop": "4,4 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Denpasar",
+      "stat4Lbl": "Kultura",
+      "stat4Val": "Jediná hinduistická provincie Indonésie",
+      "chips": [
+        [
+          "104",
+          "Indonésie",
+          1
+        ]
+      ]
+    },
+    "r_jeju": {
+      "en": "Čedžu",
+      "typeEn": "Zvláštní autonomní provincie",
+      "factEn": "Největší ostrov Jižní Koreje a sopečný klenot proslulý lávovými tunely UNESCO a potápěčkami henjo.",
+      "parent": "Jižní Korea",
+      "area": "1 849 km²",
+      "pop": "675 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Čedžu",
+      "stat4Lbl": "Nejvyšší bod",
+      "stat4Val": "Hallasan (1 947 m — nejvyšší v Jižní Koreji)",
+      "chips": [
+        [
+          "209",
+          "Jižní Korea",
+          1
+        ],
+        [
+          "112",
+          "Japonsko",
+          1
+        ],
+        [
+          "045",
+          "Čína",
+          1
+        ]
+      ]
+    },
+    "r_bougainville": {
+      "en": "Bougainville",
+      "typeEn": "Autonomní oblast",
+      "factEn": "Geograficky největší ze Šalamounových ostrovů, politicky součást PNG — roku 2019 hlasoval 98 % pro nezávislost.",
+      "parent": "Papua Nová Guinea",
+      "area": "9 384 km²",
+      "pop": "~300 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Buka",
+      "stat4Lbl": "Status",
+      "stat4Val": "98 % hlasovalo pro nezávislost (2019)",
+      "chips": [
+        [
+          "172",
+          "Papua Nová Guinea",
+          1
+        ],
+        [
+          "205",
+          "Šalamounovy ostrovy",
+          1
+        ]
+      ]
+    },
+    "r_zanzibar": {
+      "en": "Zanzibar",
+      "typeEn": "Poloautonomní souostroví",
+      "factEn": "Souostroví v Indickém oceánu u Tanzanie (Unguja a Pemba), které se roku 1964 spojilo s Tanganikou v Tanzanii.",
+      "parent": "Tanzanie",
+      "area": "2 461 km²",
+      "pop": "1,89 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Zanzibar (Stone Town)",
+      "stat4Lbl": "Proslulý",
+      "stat4Val": "Ostrovy koření (hřebíček) · Svahilské pobřeží",
+      "chips": [
+        [
+          "220",
+          "Tanzanie",
+          1
+        ],
+        [
+          "116",
+          "Keňa",
+          1
+        ]
+      ]
+    },
+    "r_abkhazia": {
+      "en": "Abcházie",
+      "typeEn": "De facto nezávislý stát",
+      "factEn": "Subtropické černomořské pobřeží na severozápadě Gruzie; leží tu jeskyně Verjovkina, nejhlubší známá jeskyně světa (2 223 m).",
+      "parent": "Kavkaz (nárokováno Gruzií)",
+      "area": "8 665 km²",
+      "pop": "~245 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Suchumi",
+      "stat4Lbl": "Geografie",
+      "stat4Val": "Černomořské pobřeží · Velký Kavkaz",
+      "chips": [
+        [
+          "082",
+          "Gruzie",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "r_south_ossetia": {
+      "en": "Jižní Osetie",
+      "typeEn": "De facto nezávislý stát",
+      "factEn": "Vnitrozemský horský region na jižních svazích Velkého Kavkazu spojený se Severní Osetií Rokským tunelem.",
+      "parent": "Kavkaz (nárokováno Gruzií)",
+      "area": "3 900 km²",
+      "pop": "~56 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Cchinvali",
+      "stat4Lbl": "Geografie",
+      "stat4Val": "Jižní svahy Velkého Kavkazu",
+      "chips": [
+        [
+          "082",
+          "Gruzie",
+          1
+        ],
+        [
+          "184",
+          "Rusko",
+          1
+        ]
+      ]
+    },
+    "r_transnistria": {
+      "en": "Podněstří",
+      "typeEn": "Neuznaný de facto stát",
+      "factEn": "Úzký 200 km dlouhý pruh na východním břehu Dněstru mezi Moldavskem a Ukrajinou — dodnes užívá symbol srpu a kladiva.",
+      "parent": "Východní Evropa (nárokováno Moldavskem)",
+      "area": "4 163 km²",
+      "pop": "~360 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Tiraspol",
+      "stat4Lbl": "Geografie",
+      "stat4Val": "Úzký pás východně od řeky Dněstr",
+      "chips": [
+        [
+          "144",
+          "Moldavsko",
+          1
+        ],
+        [
+          "233",
+          "Ukrajina",
+          1
+        ]
+      ]
+    },
+    "r_northern_cyprus": {
+      "en": "Severní Kypr",
+      "typeEn": "De facto stát (uznán jen Tureckem)",
+      "factEn": "Zabírá severovýchodní třetinu Kypru od roku 1974 — Nikósie zůstává posledním rozděleným hlavním městem světa.",
+      "parent": "Středomoří (Kypr)",
+      "area": "3 355 km²",
+      "pop": "~382 000",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Severní Nikósie (Lefkoşa)",
+      "stat4Lbl": "Hranice",
+      "stat4Val": "Nárazníková zóna OSN („Zelená linie“)",
+      "chips": [
+        [
+          "058",
+          "Kypr",
+          1
+        ],
+        [
+          "228",
+          "Turecko",
+          1
+        ],
+        [
+          "086",
+          "Řecko",
+          1
+        ]
+      ]
+    },
+    "r_akrotiri": {
+      "en": "Akrotiri a Dekelia",
+      "typeEn": "Britské zámořské území",
+      "factEn": "Dvě strategické britské vojenské základny na jižním pobřeží Kypru ponechané po nezávislosti roku 1960.",
+      "parent": "Spojené království (na Kypru)",
+      "area": "254 km²",
+      "pop": "~18 000 (vč. vojáků)",
+      "stat3Lbl": "Centrum",
+      "stat3Val": "Episkopi",
+      "stat4Lbl": "Status",
+      "stat4Val": "2 britské suverénní vojenské základny na Kypru",
+      "chips": [
+        [
+          "235",
+          "Spojené království",
+          1
+        ],
+        [
+          "058",
+          "Kypr",
+          1
+        ]
+      ]
+    },
+    "r_somaliland": {
+      "en": "Somaliland",
+      "typeEn": "De facto nezávislý stát",
+      "factEn": "Severozápad Afrického rohu (bývalé Britské Somálsko) — od roku 1991 funguje s vlastní měnou, pasy i volbami.",
+      "parent": "Africký roh (nárokováno Somálskem)",
+      "area": "177 000 km²",
+      "pop": "~5,7 mil.",
+      "stat3Lbl": "Hlavní město",
+      "stat3Val": "Hargeysa",
+      "stat4Lbl": "Pobřeží",
+      "stat4Val": "Adenský záliv (přístav Berbera)",
+      "chips": [
+        [
+          "206",
+          "Somálsko",
+          1
+        ],
+        [
+          "071",
+          "Etiopie",
+          1
+        ],
+        [
+          "061",
+          "Džibutsko",
+          1
+        ]
+      ]
+    }
+  },
+  "countries": {
+    "001": [
+      "42,6 mil.",
+      "Paštština, darí",
+      "Afghání (AFN)",
+      "Noshaq (7 492 m)",
+      "Vnitrozemský stát na rozhraní Střední a Jižní Asie, jímž prochází mohutné pohoří Hindúkuš.",
+      "Vnitrozemský stát na rozhraní Střední a Jižní Asie, jímž prochází mohutné pohoří Hindúkuš."
+    ],
+    "003": [
+      "2,77 mil.",
+      "Albánština",
+      "Lek (ALL)",
+      "Mount Korab (2 764 m)",
+      "Balkánský stát na pobřeží Jadranu zvaný Shqipëria („Země orlů“), známý zhruba 170 000 bunkry ze studené války.",
+      "Balkánský stát na pobřeží Jadranu zvaný Shqipëria („Země orlů“), známý zhruba 170 000 bunkry ze studené války."
+    ],
+    "004": [
+      "46,8 mil.",
+      "Arabština, berberština (tamazight)",
+      "Alžírský dinár (DZD)",
+      "Mount Tahat (2 908 m)",
+      "Největší stát Afriky a arabského světa — přes 80 % jeho rozlohy tvoří poušť Sahara.",
+      "Největší stát Afriky a arabského světa — přes 80 % jeho rozlohy tvoří poušť Sahara."
+    ],
+    "006": [
+      "82 tis.",
+      "Katalánština",
+      "Euro (EUR)",
+      "Coma Pedrosa (2 942 m)",
+      "Pyrenejský ministát mezi Francií a Španělskem; spoluknížectví v čele s francouzským prezidentem a urgellským biskupem.",
+      "Pyrenejský ministát mezi Francií a Španělskem; spoluknížectví v čele s francouzským prezidentem a urgellským biskupem."
+    ],
+    "007": [
+      "37,9 mil.",
+      "Portugalština",
+      "Kwanza (AOA)",
+      "Mount Moco (2 620 m)",
+      "Atlantický stát jižní Afriky bohatý na nerostné suroviny včetně ropné severní exklávy Cabinda.",
+      "Atlantický stát jižní Afriky bohatý na nerostné suroviny včetně ropné severní exklávy Cabinda."
+    ],
+    "009": [
+      "94 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Boggy Peak (402 m)",
+      "Karibský ostrovní stát proslulý 365 plážemi — jednou na každý den v roce.",
+      "Karibský ostrovní stát proslulý 365 plážemi — jednou na každý den v roce."
+    ],
+    "010": [
+      "45,7 mil.",
+      "Španělština",
+      "Argentinské peso (ARS)",
+      "Aconcagua (6 961 m)",
+      "Osmá největší země světa rozprostírající se od subtropických vodopádů Iguazú až po Ohňovou zemi a horu Aconcagua.",
+      "Osmá největší země světa rozprostírající se od subtropických vodopádů Iguazú až po Ohňovou zemi a horu Aconcagua."
+    ],
+    "011": [
+      "3,0 mil.",
+      "Arménština",
+      "Arménský dram (AMD)",
+      "Mount Aragats (4 090 m)",
+      "Hornatá země Zakavkazska — první stát, který přijal křesťanství (301 n. l.), s výhledem na posvátnou horu Ararat.",
+      "Hornatá země Zakavkazska — první stát, který přijal křesťanství (301 n. l.), s výhledem na posvátnou horu Ararat."
+    ],
+    "013": [
+      "27,2 mil.",
+      "Angličtina",
+      "Australský dolar (AUD)",
+      "Mount Kosciuszko (2 228 m)",
+      "Stát a kontinent v jednom — domov Velkého bariérového útesu, vnitrozemí Outback a jedinečných vačnatců.",
+      "Stát a kontinent v jednom — domov Velkého bariérového útesu, vnitrozemí Outback a jedinečných vačnatců."
+    ],
+    "014": [
+      "9,17 mil.",
+      "Němčina",
+      "Euro (EUR)",
+      "Grossglockner (3 798 m)",
+      "Vnitrozemská alpská republika ve střední Evropě, světová metropole klasické hudby (Mozart, Beethoven, Schubert).",
+      "Vnitrozemská alpská republika ve střední Evropě, světová metropole klasické hudby (Mozart, Beethoven, Schubert)."
+    ],
+    "015": [
+      "10,2 mil.",
+      "Ázerbájdžánština",
+      "Manat (AZN)",
+      "Mount Bazardüzü (4 466 m)",
+      "„Země ohně“ u Kaspického moře — domov poloviny všech bahenních sopek na světě a exklávy Nachičevan.",
+      "„Země ohně“ u Kaspického moře — domov poloviny všech bahenních sopek na světě a exklávy Nachičevan."
+    ],
+    "016": [
+      "401 tis.",
+      "Angličtina",
+      "Bahamský dolar (BSD)",
+      "Mount Alvernia (63 m)",
+      "Souostroví více než 700 korálových ostrovů jihovýchodně od Floridy, kde roku 1492 poprvé přistál Kryštof Kolumbus.",
+      "Souostroví více než 700 korálových ostrovů jihovýchodně od Floridy, kde roku 1492 poprvé přistál Kryštof Kolumbus."
+    ],
+    "017": [
+      "1,58 mil.",
+      "Arabština",
+      "Bahrajnský dinár (BHD)",
+      "Mountain of Smoke (134 m)",
+      "Ostrovní království v Perském zálivu spojené se Saúdskou Arábií 25 km dlouhým mostem krále Fahda.",
+      "Ostrovní království v Perském zálivu spojené se Saúdskou Arábií 25 km dlouhým mostem krále Fahda."
+    ],
+    "018": [
+      "173,6 mil.",
+      "Bengálština",
+      "Taka (BDT)",
+      "Saka Haphong (1 052 m)",
+      "Leží v úrodné deltě Gangy a Brahmaputry; nejhustěji osídlený velký stát světa s mangrovovým lesem Sundarbans.",
+      "Leží v úrodné deltě Gangy a Brahmaputry; nejhustěji osídlený velký stát světa s mangrovovým lesem Sundarbans."
+    ],
+    "019": [
+      "282 tis.",
+      "Angličtina",
+      "Barbadoský dolar (BBD)",
+      "Mount Hillaby (340 m)",
+      "Nejvýchodnější karibský ostrov proslulý korálovými jeskyněmi, tradicí rumu a trojzubcem na státní vlajce.",
+      "Nejvýchodnější karibský ostrov proslulý korálovými jeskyněmi, tradicí rumu a trojzubcem na státní vlajce."
+    ],
+    "020": [
+      "9,15 mil.",
+      "Běloruština, ruština",
+      "Běloruský rubl (BYN)",
+      "Dzyarzhynskaya Hara (345 m)",
+      "Vnitrozemský stát východní Evropy s ledovcovými jezery, mokřady a prastarým Bělověžským pralesem se zubry.",
+      "Vnitrozemský stát východní Evropy s ledovcovými jezery, mokřady a prastarým Bělověžským pralesem se zubry."
+    ],
+    "021": [
+      "11,8 mil.",
+      "Nizozemština, francouzština, němčina",
+      "Euro (EUR)",
+      "Signal de Botrange (694 m)",
+      "Vícejazyčná křižovatka západní Evropy — Brusel je faktickým hlavním městem Evropské unie i NATO.",
+      "Vícejazyčná křižovatka západní Evropy — Brusel je faktickým hlavním městem Evropské unie i NATO."
+    ],
+    "022": [
+      "417 tis.",
+      "Angličtina",
+      "Belizský dolar (BZD)",
+      "Doyle's Delight (1 124 m)",
+      "Jediná anglicky mluvící země Střední Ameriky, domov Velké modré díry (Great Blue Hole) a mayských chrámů.",
+      "Jediná anglicky mluvící země Střední Ameriky, domov Velké modré díry (Great Blue Hole) a mayských chrámů."
+    ],
+    "023": [
+      "14,5 mil.",
+      "Francouzština",
+      "Západoafrický CFA frank (XOF)",
+      "Mont Sokbaro (658 m)",
+      "Úzký západoafrický stát u Guinejského zálivu — historická kolébka vúdú a někdejšího království Dahome.",
+      "Úzký západoafrický stát u Guinejského zálivu — historická kolébka vúdú a někdejšího království Dahome."
+    ],
+    "025": [
+      "792 tis.",
+      "Dzongkha",
+      "Ngultrum (BTN)",
+      "Gangkhar Puensum (7 570 m)",
+      "Himálajské království, které měří hrubé národní štěstí a je prvním uhlíkově negativním státem na světě.",
+      "Himálajské království, které měří hrubé národní štěstí a je prvním uhlíkově negativním státem na světě."
+    ],
+    "026": [
+      "12,4 mil.",
+      "Španělština, kečuánština, ajmarština",
+      "Boliviano (BOB)",
+      "Nevado Sajama (6 542 m)",
+      "Vysokohorský andský stát proslulý solnou plání Salar de Uyuni a jezerem Titicaca; La Paz je nejvýše položené sídlo vlády.",
+      "Vysokohorský andský stát proslulý solnou plání Salar de Uyuni a jezerem Titicaca; La Paz je nejvýše položené sídlo vlády."
+    ],
+    "028": [
+      "3,16 mil.",
+      "Bosenština, chorvatština, srbština",
+      "Konvertibilní marka (BAM)",
+      "Maglić (2 386 m)",
+      "Balkánský stát s pouhými 20 km jadranského pobřeží (Neum), proslulý Sarajevem a Starým mostem v Mostaru.",
+      "Balkánský stát s pouhými 20 km jadranského pobřeží (Neum), proslulý Sarajevem a Starým mostem v Mostaru."
+    ],
+    "029": [
+      "2,52 mil.",
+      "Angličtina, čwanština",
+      "Pula (BWP)",
+      "Otse (1 491 m)",
+      "Vnitrozemský stát jižní Afriky ovládaný pouští Kalahari a unikátní vnitrozemskou deltou řeky Okavango.",
+      "Vnitrozemský stát jižní Afriky ovládaný pouští Kalahari a unikátní vnitrozemskou deltou řeky Okavango."
+    ],
+    "031": [
+      "212,0 mil.",
+      "Portugalština",
+      "Brazilský real (BRL)",
+      "Pico da Neblina (2 995 m)",
+      "Pátá největší země světa a jediný portugalsky mluvící stát Ameriky — zaujímá 60 % amazonského pralesa.",
+      "Pátá největší země světa a jediný portugalsky mluvící stát Ameriky — zaujímá 60 % amazonského pralesa."
+    ],
+    "033": [
+      "463 tis.",
+      "Malajština",
+      "Brunejský dolar (BND)",
+      "Bukit Pagon (1 850 m)",
+      "Malý ropný sultanát rozdělený do dvou enkláv na severu Bornea, známý zlatými mešitami a vodní čtvrtí Kampong Ayer.",
+      "Malý ropný sultanát rozdělený do dvou enkláv na severu Bornea, známý zlatými mešitami a vodní čtvrtí Kampong Ayer."
+    ],
+    "034": [
+      "6,44 mil.",
+      "Bulharština",
+      "Bulharský lev / euro",
+      "Musala (2 925 m)",
+      "Balkánský stát u Černého moře — kolébka cyrilice a producent přibližně 70 % světového růžového oleje.",
+      "Balkánský stát u Černého moře — kolébka cyrilice a producent přibližně 70 % světového růžového oleje."
+    ],
+    "035": [
+      "23,5 mil.",
+      "Mosijština, djulština, fulbština",
+      "Západoafrický CFA frank (XOF)",
+      "Mount Tenakourou (749 m)",
+      "Vnitrozemský stát v Sahelu, jehož jméno znamená „Země spravedlivých lidí“, dějiště filmového festivalu FESPACO.",
+      "Vnitrozemský stát v Sahelu, jehož jméno znamená „Země spravedlivých lidí“, dějiště filmového festivalu FESPACO."
+    ],
+    "036": [
+      "14,0 mil.",
+      "Rundština, francouzština, angličtina",
+      "Burundský frank (BIF)",
+      "Mount Heha (2 684 m)",
+      "Malý kopcovitý východoafrický stát na břehu jezera Tanganika, nejdelšího sladkovodního jezera na světě.",
+      "Malý kopcovitý východoafrický stát na břehu jezera Tanganika, nejdelšího sladkovodního jezera na světě."
+    ],
+    "037": [
+      "525 tis.",
+      "Portugalština",
+      "Kapverdské escudo (CVE)",
+      "Pico do Fogo (2 829 m)",
+      "Sopečné souostroví 10 ostrovů 570 km od Senegalu, propojující západoafrické a portugalské tradice (hudba morna).",
+      "Sopečné souostroví 10 ostrovů 570 km od Senegalu, propojující západoafrické a portugalské tradice (hudba morna)."
+    ],
+    "038": [
+      "17,6 mil.",
+      "Khmerština",
+      "Riel (KHR)",
+      "Phnom Aural (1 813 m)",
+      "Království v jihovýchodní Asii proslulé chrámem Angkor Vat — největší sakrální stavbou světa, vyobrazenou i na vlajce.",
+      "Království v jihovýchodní Asii proslulé chrámem Angkor Vat — největší sakrální stavbou světa, vyobrazenou i na vlajce."
+    ],
+    "039": [
+      "29,1 mil.",
+      "Francouzština, angličtina",
+      "Středoafrický CFA frank (XAF)",
+      "Mount Cameroon (4 040 m)",
+      "Přezdíván „Afrika v malém“, protože na jednom území spojuje saharské duny, pralesy, savany i sopečné vrcholy.",
+      "Přezdíván „Afrika v malém“, protože na jednom území spojuje saharské duny, pralesy, savany i sopečné vrcholy."
+    ],
+    "040": [
+      "41,3 mil.",
+      "Angličtina, francouzština",
+      "Kanadský dolar (CAD)",
+      "Mount Logan (5 959 m)",
+      "Druhá největší země světa s nejdelším pobřežím na Zemi (202 080 km) a více než polovinou všech přírodních jezer.",
+      "Druhá největší země světa s nejdelším pobřežím na Zemi (202 080 km) a více než polovinou všech přírodních jezer."
+    ],
+    "042": [
+      "5,33 mil.",
+      "Sangoština, francouzština",
+      "Středoafrický CFA frank (XAF)",
+      "Mount Ngaoui (1 410 m)",
+      "Vnitrozemský stát přesně v geografickém srdci Afriky, pokrytý hustým pralesem Konžské pánve a savanami.",
+      "Vnitrozemský stát přesně v geografickém srdci Afriky, pokrytý hustým pralesem Konžské pánve a savanami."
+    ],
+    "043": [
+      "20,3 mil.",
+      "Arabština, francouzština",
+      "Středoafrický CFA frank (XAF)",
+      "Emi Koussi (3 445 m)",
+      "Vnitrozemský stát Sahary a Sahelu pojmenovaný podle Čadského jezera a korunovaný sopečným pohořím Tibesti.",
+      "Vnitrozemský stát Sahary a Sahelu pojmenovaný podle Čadského jezera a korunovaný sopečným pohořím Tibesti."
+    ],
+    "044": [
+      "19,8 mil.",
+      "Španělština",
+      "Chilské peso (CLP)",
+      "Ojos del Salado (6 893 m)",
+      "Nejdelší severojižní země světa (4 300 km na délku, průměrně 177 km na šířku): Atacama, Andy, Patagonie i Velikonoční ostrov.",
+      "Nejdelší severojižní země světa (4 300 km na délku, průměrně 177 km na šířku): Atacama, Andy, Patagonie i Velikonoční ostrov."
+    ],
+    "045": [
+      "1,41 mld.",
+      "Mandarínská čínština",
+      "Čínský jüan (CNY)",
+      "Mount Everest (8 849 m)",
+      "Čtvrtá největší země světa, která pokrývá 5 geografických pásem pod jediným časem (pekingským) a má 14 pozemních sousedů.",
+      "Čtvrtá největší země světa, která pokrývá 5 geografických pásem pod jediným časem (pekingským) a má 14 pozemních sousedů."
+    ],
+    "048": [
+      "52,9 mil.",
+      "Španělština",
+      "Kolumbijské peso (COP)",
+      "Pico Cristóbal Colón (5 730 m)",
+      "Jediný jihoamerický stát s pobřežím Tichého oceánu i Karibiku; světová jednička v druhovém bohatství ptáků a smaragdů.",
+      "Jediný jihoamerický stát s pobřežím Tichého oceánu i Karibiku; světová jednička v druhovém bohatství ptáků a smaragdů."
+    ],
+    "049": [
+      "867 tis.",
+      "Komorština, arabština, francouzština",
+      "Komorský frank (KMF)",
+      "Mount Karthala (2 361 m)",
+      "Sopečné „Ostrovy parfémů“ v Mosambickém průlivu — největší světový producent esence ylang-ylang.",
+      "Sopečné „Ostrovy parfémů“ v Mosambickém průlivu — největší světový producent esence ylang-ylang."
+    ],
+    "050": [
+      "109,3 mil.",
+      "Francouzština (lingala, svahilština)",
+      "Konžský frank (CDF)",
+      "Mount Stanley (5 109 m)",
+      "Druhá největší země Afriky kolem mohutné řeky Kongo, domov druhého největšího deštného pralesa na Zemi a šimpanzů bonobo.",
+      "Druhá největší země Afriky kolem mohutné řeky Kongo, domov druhého největšího deštného pralesa na Zemi a šimpanzů bonobo."
+    ],
+    "051": [
+      "6,33 mil.",
+      "Francouzština",
+      "Středoafrický CFA frank (XAF)",
+      "Mont Nabeba (1 020 m)",
+      "Rovníkový stát naproti DR Kongo — Brazzaville a Kinshasa tvoří nejbližší dvojici hlavních měst na světě.",
+      "Rovníkový stát naproti DR Kongo — Brazzaville a Kinshasa tvoří nejbližší dvojici hlavních měst na světě."
+    ],
+    "052": [
+      "15 tis.",
+      "Angličtina, maorština Cookových ostrovů",
+      "Novozélandský dolar (NZD)",
+      "Te Manga (652 m)",
+      "Samosprávné polynéské souostroví 15 ostrovů ve volném sdružení s Novým Zélandem, proslulé lagunou Aitutaki.",
+      "Samosprávné polynéské souostroví 15 ostrovů ve volném sdružení s Novým Zélandem, proslulé lagunou Aitutaki."
+    ],
+    "053": [
+      "5,13 mil.",
+      "Španělština",
+      "Kostarický colón (CRC)",
+      "Cerro Chirripó (3 820 m)",
+      "Středoamerický ekologický průkopník, který roku 1948 zrušil armádu a chrání přes 25 % svého území jako národní parky.",
+      "Středoamerický ekologický průkopník, který roku 1948 zrušil armádu a chrání přes 25 % svého území jako národní parky."
+    ],
+    "054": [
+      "31,9 mil.",
+      "Francouzština",
+      "Západoafrický CFA frank (XOF)",
+      "Mount Nimba (1 752 m)",
+      "Západoafrická velmoc produkující asi 40 % světového kakaa; v Yamoussoukru stojí monumentální bazilika Panny Marie Míru.",
+      "Západoafrická velmoc produkující asi 40 % světového kakaa; v Yamoussoukru stojí monumentální bazilika Panny Marie Míru."
+    ],
+    "055": [
+      "3,86 mil.",
+      "Chorvatština",
+      "Euro (EUR)",
+      "Dinara (1 831 m)",
+      "Balkánský stát ve tvaru půlměsíce s 1 244 jadranskými ostrovy, opevněným Dubrovníkem a historickým původem kravaty.",
+      "Balkánský stát ve tvaru půlměsíce s 1 244 jadranskými ostrovy, opevněným Dubrovníkem a historickým původem kravaty."
+    ],
+    "056": [
+      "10,9 mil.",
+      "Španělština",
+      "Kubánské peso (CUP)",
+      "Pico Turquino (1 974 m)",
+      "Největší ostrov Karibiku pouhých 145 km jižně od Floridy, proslulý Havanou, historickými veterány a salsou.",
+      "Největší ostrov Karibiku pouhých 145 km jižně od Floridy, proslulý Havanou, historickými veterány a salsou."
+    ],
+    "058": [
+      "1,36 mil.",
+      "Řečtina, turečtina",
+      "Euro (EUR)",
+      "Mount Olympus (1 952 m)",
+      "Východostředomořský ostrov na křižovatce Evropy a Blízkého východu — jedna ze dvou zemí, které mají na vlajce vlastní mapu.",
+      "Východostředomořský ostrov na křižovatce Evropy a Blízkého východu — jedna ze dvou zemí, které mají na vlajce vlastní mapu."
+    ],
+    "059": [
+      "10,9 mil.",
+      "Čeština",
+      "Česká koruna (CZK)",
+      "Sněžka (1 603 m)",
+      "Vnitrozemské srdce střední Evropy (Čechy a Morava) proslulé stověžatou Prahou a plzeňským pivem.",
+      "Vnitrozemské srdce střední Evropy (Čechy a Morava) proslulé stověžatou Prahou a plzeňským pivem."
+    ],
+    "060": [
+      "5,98 mil.",
+      "Dánština",
+      "Dánská koruna (DKK)",
+      "Møllehøj (171 m)",
+      "Nejplošší severské království (Jutsko, 400+ ostrovů, Grónsko a Faery) — domov stavebnice LEGO a nejstarší státní vlajky.",
+      "Nejplošší severské království (Jutsko, 400+ ostrovů, Grónsko a Faery) — domov stavebnice LEGO a nejstarší státní vlajky."
+    ],
+    "061": [
+      "1,17 mil.",
+      "Francouzština, arabština",
+      "Džibutský frank (DJF)",
+      "Mousa Ali (2 028 m)",
+      "Strategický přístav Afrického rohu u průlivu Báb al-Mandab; jezero Assal (-155 m) je nejnižším bodem Afriky.",
+      "Strategický přístav Afrického rohu u průlivu Báb al-Mandab; jezero Assal (-155 m) je nejnižším bodem Afriky."
+    ],
+    "062": [
+      "66 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Morne Diablotins (1 447 m)",
+      "Karibský „Ostrov přírody“ s Vařícím jezerem a jednou ze dvou státních vlajek na světě obsahujících fialovou barvu.",
+      "Karibský „Ostrov přírody“ s Vařícím jezerem a jednou ze dvou státních vlajek na světě obsahujících fialovou barvu."
+    ],
+    "063": [
+      "11,4 mil.",
+      "Španělština",
+      "Dominikánské peso (DOP)",
+      "Pico Duarte (3 098 m)",
+      "Východní dvě třetiny Hispanioly — zahrnuje nejvyšší horu (Pico Duarte) i nejnižší bod (jezero Enriquillo) celého Karibiku.",
+      "Východní dvě třetiny Hispanioly — zahrnuje nejvyšší horu (Pico Duarte) i nejnižší bod (jezero Enriquillo) celého Karibiku."
+    ],
+    "064": [
+      "18,1 mil.",
+      "Španělština",
+      "Americký dolar (USD)",
+      "Chimborazo (6 263 m)",
+      "Pojmenován podle rovníku; patří mu Galapágy a vrchol sopky Chimborazo je nejvzdálenějším bodem od středu Země.",
+      "Pojmenován podle rovníku; patří mu Galapágy a vrchol sopky Chimborazo je nejvzdálenějším bodem od středu Země."
+    ],
+    "065": [
+      "116,5 mil.",
+      "Arabština",
+      "Egyptská libra (EGP)",
+      "Mount Catherine (2 629 m)",
+      "Transkontinentální nilská civilizace spojující Afriku a Asii přes Sinajský poloostrov a Suezský průplav.",
+      "Transkontinentální nilská civilizace spojující Afriku a Asii přes Sinajský poloostrov a Suezský průplav."
+    ],
+    "066": [
+      "6,34 mil.",
+      "Španělština",
+      "Americký dolar (USD)",
+      "Cerro El Pital (2 730 m)",
+      "Nejmenší a nejhustěji osídlená země Střední Ameriky — „Země sopek“ obrácená výhradně k Tichému oceánu.",
+      "Nejmenší a nejhustěji osídlená země Střední Ameriky — „Země sopek“ obrácená výhradně k Tichému oceánu."
+    ],
+    "067": [
+      "1,89 mil.",
+      "Španělština, francouzština, portugalština",
+      "Středoafrický CFA frank (XAF)",
+      "Pico Basile (3 011 m)",
+      "Jediná španělsky mluvící země v Africe, rozdělená mezi pevninskou část Río Muni a sopečný ostrov Bioko.",
+      "Jediná španělsky mluvící země v Africe, rozdělená mezi pevninskou část Río Muni a sopečný ostrov Bioko."
+    ],
+    "068": [
+      "3,54 mil.",
+      "Tigrajština, arabština, angličtina",
+      "Nakfa (ERN)",
+      "Emba Soira (3 018 m)",
+      "Stát u Rudého moře v Africkém rohu; jeho modernistická metropole Asmara je skanzenem art deco na seznamu UNESCO.",
+      "Stát u Rudého moře v Africkém rohu; jeho modernistická metropole Asmara je skanzenem art deco na seznamu UNESCO."
+    ],
+    "069": [
+      "1,37 mil.",
+      "Estonština",
+      "Euro (EUR)",
+      "Suur Munamägi (318 m)",
+      "Nejsevernější pobaltský stát s více než 2 200 ostrovy — světový průkopník digitální státní správy (e-government).",
+      "Nejsevernější pobaltský stát s více než 2 200 ostrovy — světový průkopník digitální státní správy (e-government)."
+    ],
+    "070": [
+      "1,24 mil.",
+      "Svazijština, angličtina",
+      "Lilangeni (SZL)",
+      "Emlembe (1 862 m)",
+      "Malé vnitrozemské království v jižní Africe (dříve Svazijsko) vklíněné mezi Jihoafrickou republiku a Mosambik.",
+      "Malé vnitrozemské království v jižní Africe (dříve Svazijsko) vklíněné mezi Jihoafrickou republiku a Mosambik."
+    ],
+    "071": [
+      "132,1 mil.",
+      "Amharština",
+      "Etiopský birr (ETB)",
+      "Ras Dashen (4 550 m)",
+      "Kolébka kávy arabica a Modrého Nilu — nikdy nebyla kolonizována a uchovává si vlastní 13měsíční kalendář i písmo.",
+      "Kolébka kávy arabica a Modrého Nilu — nikdy nebyla kolonizována a uchovává si vlastní 13měsíční kalendář i písmo."
+    ],
+    "074": [
+      "929 tis.",
+      "Angličtina, fidžijština, fidžijská hindština",
+      "Fidžijský dolar (FJD)",
+      "Mount Tomanivi (1 324 m)",
+      "Melanéské souostroví více než 330 ostrovů v jižním Pacifiku, kterým prochází 180. poledník.",
+      "Melanéské souostroví více než 330 ostrovů v jižním Pacifiku, kterým prochází 180. poledník."
+    ],
+    "075": [
+      "5,62 mil.",
+      "Finština, švédština",
+      "Euro (EUR)",
+      "Halti (1 324 m)",
+      "„Země tisíců jezer“ (ve skutečnosti jich je 188 000!) — nejlesnatější země Evropy, domov sauny a Laponska.",
+      "„Země tisíců jezer“ (ve skutečnosti jich je 188 000!) — nejlesnatější země Evropy, domov sauny a Laponska."
+    ],
+    "076": [
+      "68,5 mil.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Mont Blanc (4 808 m)",
+      "Nejnavštěvovanější země světa — díky zámořským územím zasahuje do 12 časových pásem, což je světový rekord!",
+      "Nejnavštěvovanější země světa — díky zámořským územím zasahuje do 12 časových pásem, což je světový rekord!"
+    ],
+    "080": [
+      "2,54 mil.",
+      "Francouzština",
+      "Středoafrický CFA frank (XAF)",
+      "Mont Bengoué (1 070 m)",
+      "Rovníkový atlantický stát z 88 % pokrytý panenským deštným pralesem, útočiště goril a pralesních slonů.",
+      "Rovníkový atlantický stát z 88 % pokrytý panenským deštným pralesem, útočiště goril a pralesních slonů."
+    ],
+    "081": [
+      "2,76 mil.",
+      "Angličtina",
+      "Dalasi (GMD)",
+      "Red Rock (53 m)",
+      "Nejmenší stát kontinentální Afriky — úzký pruh podél řeky Gambie téměř úplně obklopený Senegalem.",
+      "Nejmenší stát kontinentální Afriky — úzký pruh podél řeky Gambie téměř úplně obklopený Senegalem."
+    ],
+    "082": [
+      "3,70 mil.",
+      "Gruzínština",
+      "Gruzínské lari (GEL)",
+      "Shkhara (5 193 m)",
+      "Kavkazský stát mezi Černým mořem a zasněženými štíty — kolébka 8 000 let staré výroby vína v hliněných nádobách kvevri.",
+      "Kavkazský stát mezi Černým mořem a zasněženými štíty — kolébka 8 000 let staré výroby vína v hliněných nádobách kvevri."
+    ],
+    "083": [
+      "83,5 mil.",
+      "Němčina",
+      "Euro (EUR)",
+      "Zugspitze (2 962 m)",
+      "Největší ekonomika Evropy a nejlidnatější země EU — sousedí s 9 státy a pyšní se více než 20 000 hrady a zámky.",
+      "Největší ekonomika Evropy a nejlidnatější země EU — sousedí s 9 státy a pyšní se více než 20 000 hrady a zámky."
+    ],
+    "084": [
+      "34,4 mil.",
+      "Angličtina",
+      "Ghanský cedi (GHS)",
+      "Mount Afadja (885 m)",
+      "První stát subsaharské Afriky, který získal nezávislost (1957); leží zde přehrada Volta, největší umělá nádrž podle rozlohy.",
+      "První stát subsaharské Afriky, který získal nezávislost (1957); leží zde přehrada Volta, největší umělá nádrž podle rozlohy."
+    ],
+    "086": [
+      "10,4 mil.",
+      "Řečtina",
+      "Euro (EUR)",
+      "Olymp (2 917 m)",
+      "Kolébka demokracie a olympijských her, tvořená hornatým balkánským poloostrovem a přibližně 6 000 ostrovy.",
+      "Kolébka demokracie a olympijských her, tvořená hornatým balkánským poloostrovem a přibližně 6 000 ostrovy."
+    ],
+    "088": [
+      "117 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Mount Saint Catherine (840 m)",
+      "Karibský „Ostrov koření“ — jeden z největších světových producentů muškátového oříšku, který je vyobrazen i na vlajce.",
+      "Karibský „Ostrov koření“ — jeden z největších světových producentů muškátového oříšku, který je vyobrazen i na vlajce."
+    ],
+    "091": [
+      "18,4 mil.",
+      "Španělština",
+      "Quetzal (GTQ)",
+      "Volcán Tajumulco (4 220 m)",
+      "Srdce starověké mayské civilizace (Tikal) s nejvyšší horou Střední Ameriky a 37 sopkami.",
+      "Srdce starověké mayské civilizace (Tikal) s nejvyšší horou Střední Ameriky a 37 sopkami."
+    ],
+    "093": [
+      "14,8 mil.",
+      "Francouzština",
+      "Guinejský frank (GNF)",
+      "Mount Nimba (1 752 m)",
+      "„Vodárenská věž západní Afriky“ — v pohoří Fouta Djallon pramení mohutné řeky Niger, Senegal i Gambie.",
+      "„Vodárenská věž západní Afriky“ — v pohoří Fouta Djallon pramení mohutné řeky Niger, Senegal i Gambie."
+    ],
+    "094": [
+      "2,20 mil.",
+      "Portugalština",
+      "Západoafrický CFA frank (XOF)",
+      "Monte Torin (262 m)",
+      "Malý portugalsky mluvící stát západní Afriky s mangrovovými ústími a souostrovím Bijagós na seznamu UNESCO.",
+      "Malý portugalsky mluvící stát západní Afriky s mangrovovými ústími a souostrovím Bijagós na seznamu UNESCO."
+    ],
+    "095": [
+      "831 tis.",
+      "Angličtina",
+      "Guyanský dolar (GYD)",
+      "Mount Roraima (2 810 m)",
+      "Jediná anglicky mluvící země Jižní Ameriky — z 85 % prales, domov vodopádů Kaieteur a stolové hory Roraima.",
+      "Jediná anglicky mluvící země Jižní Ameriky — z 85 % prales, domov vodopádů Kaieteur a stolové hory Roraima."
+    ],
+    "096": [
+      "11,8 mil.",
+      "Francouzština, haitská kreolština",
+      "Gourde (HTG)",
+      "Pic la Selle (2 680 m)",
+      "Západní třetina Hispanioly a první černošská republika světa (1804); domorodý název Ayiti znamená „Země vysokých hor“.",
+      "Západní třetina Hispanioly a první černošská republika světa (1804); domorodý název Ayiti znamená „Země vysokých hor“."
+    ],
+    "098": [
+      "~800",
+      "Italština, latina",
+      "Euro (EUR)",
+      "Vatikánský pahorek (75 m)",
+      "Nejmenší suverénní stát světa (0,49 km²), zcela obklopený Římem — domov baziliky svatého Petra a Sixtinské kaple.",
+      "Nejmenší suverénní stát světa (0,49 km²), zcela obklopený Římem — domov baziliky svatého Petra a Sixtinské kaple."
+    ],
+    "099": [
+      "10,8 mil.",
+      "Španělština",
+      "Lempira (HNL)",
+      "Cerro Las Minas (2 870 m)",
+      "Hornatý středoamerický stát mezi Karibikem a Pacifikem proslulý mayskými plastikami v Copánu a útesem Roatán.",
+      "Hornatý středoamerický stát mezi Karibikem a Pacifikem proslulý mayskými plastikami v Copánu a útesem Roatán."
+    ],
+    "101": [
+      "9,58 mil.",
+      "Maďarština",
+      "Forint (HUF)",
+      "Kékes (1 014 m)",
+      "Podunajský stát s ugrofinským jazykem, proslulý jezerem Balaton a slavnými budapešťskými termálními lázněmi.",
+      "Podunajský stát s ugrofinským jazykem, proslulý jezerem Balaton a slavnými budapešťskými termálními lázněmi."
+    ],
+    "102": [
+      "393 tis.",
+      "Islandština",
+      "Islandská koruna (ISK)",
+      "Hvannadalshnúkur (2 110 m)",
+      "Severoatlantická „Země ohně a ledu“ na Středoatlantickém hřbetu, napájená téměř ze 100 % geotermální a vodní energií.",
+      "Severoatlantická „Země ohně a ledu“ na Středoatlantickém hřbetu, napájená téměř ze 100 % geotermální a vodní energií."
+    ],
+    "103": [
+      "1,45 mld.",
+      "Hindština, angličtina (+21)",
+      "Indická rupie (INR)",
+      "Kangchenjunga (8 586 m)",
+      "Nejlidnatější země světa a sedmá podle rozlohy — od himálajských ledovců po tropickou Kéralu a Tádž Mahal.",
+      "Nejlidnatější země světa a sedmá podle rozlohy — od himálajských ledovců po tropickou Kéralu a Tádž Mahal."
+    ],
+    "104": [
+      "283,5 mil.",
+      "Indonéština",
+      "Indonéská rupie (IDR)",
+      "Puncak Jaya (4 884 m)",
+      "Největší ostrovní stát světa (~17 500 ostrovů) na Ohnivém kruhu — domov varanů komodských a chrámu Borobudur.",
+      "Největší ostrovní stát světa (~17 500 ostrovů) na Ohnivém kruhu — domov varanů komodských a chrámu Borobudur."
+    ],
+    "105": [
+      "91,6 mil.",
+      "Perština (fársí)",
+      "Íránský riál (IRR)",
+      "Damávand (5 610 m)",
+      "Historická Persie mezi Kaspickým mořem a Perským zálivem — domov Persepolis, Isfahánu a nejvyšší asijské sopky Damávand.",
+      "Historická Persie mezi Kaspickým mořem a Perským zálivem — domov Persepolis, Isfahánu a nejvyšší asijské sopky Damávand."
+    ],
+    "106": [
+      "46,0 mil.",
+      "Arabština, kurdština",
+      "Irácký dinár (IQD)",
+      "Cheekha Dar (3 611 m)",
+      "Starověká Mezopotámie („Meziříčí“ Eufratu a Tigridu) — kolébka písma, Babylonu a vynálezu kola.",
+      "Starověká Mezopotámie („Meziříčí“ Eufratu a Tigridu) — kolébka písma, Babylonu a vynálezu kola."
+    ],
+    "107": [
+      "5,38 mil.",
+      "Irština, angličtina",
+      "Euro (EUR)",
+      "Carrauntoohil (1 038 m)",
+      "„Smaragdový ostrov“ na západním okraji Evropy, proslulý Moherským útesem, pivem Guinness a literárními velikány.",
+      "„Smaragdový ostrov“ na západním okraji Evropy, proslulý Moherským útesem, pivem Guinness a literárními velikány."
+    ],
+    "109": [
+      "9,97 mil.",
+      "Hebrejština",
+      "Nový izraelský šekel (ILS)",
+      "Mount Meron (1 208 m)",
+      "Východostředomořský stát s Negevskou pouští, Mrtvým mořem a Jeruzalémem — posvátným pro judaismus, křesťanství i islám.",
+      "Východostředomořský stát s Negevskou pouští, Mrtvým mořem a Jeruzalémem — posvátným pro judaismus, křesťanství i islám."
+    ],
+    "110": [
+      "58,9 mil.",
+      "Italština",
+      "Euro (EUR)",
+      "Mont Blanc (4 808 m)",
+      "Středomořský poloostrov ve tvaru boty s nejvyšším počtem památek UNESCO na světě (60).",
+      "Středomořský poloostrov ve tvaru boty s nejvyšším počtem památek UNESCO na světě (60)."
+    ],
+    "111": [
+      "2,84 mil.",
+      "Angličtina",
+      "Jamajský dolar (JMD)",
+      "Blue Mountain Peak (2 256 m)",
+      "Třetí největší ostrov Karibiku — rodiště reggae, kávy Blue Mountain a jediné státní vlajky bez červené, bílé i modré.",
+      "Třetí největší ostrov Karibiku — rodiště reggae, kávy Blue Mountain a jediné státní vlajky bez červené, bílé i modré."
+    ],
+    "112": [
+      "123,7 mil.",
+      "Japonština",
+      "Japonský jen (JPY)",
+      "Fudži (3 776 m)",
+      "„Země vycházejícího slunce“ na 4 hlavních ostrovech (Honšú, Hokkaidó, Kjúšú, Šikoku) — Tokio je největší metropolí světa.",
+      "„Země vycházejícího slunce“ na 4 hlavních ostrovech (Honšú, Hokkaidó, Kjúšú, Šikoku) — Tokio je největší metropolí světa."
+    ],
+    "114": [
+      "11,6 mil.",
+      "Arabština",
+      "Jordánský dinár (JOD)",
+      "Jabal Umm al Dami (1 854 m)",
+      "Pouštní království u Mrtvého a Rudého moře, proslulé růžovým skalním městem Petra a pouští Vádí Rum.",
+      "Pouštní království u Mrtvého a Rudého moře, proslulé růžovým skalním městem Petra a pouští Vádí Rum."
+    ],
+    "115": [
+      "20,6 mil.",
+      "Kazaština, ruština",
+      "Tenge (KZT)",
+      "Khan Tengri (7 010 m)",
+      "Největší vnitrozemský stát světa (celkově 9.) — širé stepi od Kaspiku k Altaji a kosmodrom Bajkonur.",
+      "Největší vnitrozemský stát světa (celkově 9.) — širé stepi od Kaspiku k Altaji a kosmodrom Bajkonur."
+    ],
+    "116": [
+      "56,4 mil.",
+      "Svahilština, angličtina",
+      "Keňský šilink (KES)",
+      "Mount Kenya (5 199 m)",
+      "Východoafrická metropole safari na rovníku a ve Velké příkopové propadlině, slavná migrací zvěře v Masai Mara.",
+      "Východoafrická metropole safari na rovníku a ve Velké příkopové propadlině, slavná migrací zvěře v Masai Mara."
+    ],
+    "117": [
+      "135 tis.",
+      "Kiribatština, angličtina",
+      "Australský dolar (AUD)",
+      "Banaba (81 m)",
+      "33 tichomořských atolů na rovníku I na 180. poledníku — JEDINÁ země na všech čtyřech polokoulích (UTC+14, první vítá Nový rok!).",
+      "33 tichomořských atolů na rovníku I na 180. poledníku — JEDINÁ země na všech čtyřech polokoulích (UTC+14, první vítá Nový rok!)."
+    ],
+    "119": [
+      "4,93 mil.",
+      "Arabština",
+      "Kuvajtský dinár (KWD)",
+      "Mutla Ridge (306 m)",
+      "Ropný emirát v severním cípu Perského zálivu — kuvajtský dinár je nejhodnotnější měnovou jednotkou na světě.",
+      "Ropný emirát v severním cípu Perského zálivu — kuvajtský dinár je nejhodnotnější měnovou jednotkou na světě."
+    ],
+    "120": [
+      "7,20 mil.",
+      "Kyrgyzština, ruština",
+      "Som (KGS)",
+      "Jengish Chokusu (7 439 m)",
+      "Vysokohorské „Švýcarsko Střední Asie“ — z 94 % hornaté (Ťan-šan) s obrovským horským jezerem Issyk-Kul.",
+      "Vysokohorské „Švýcarsko Střední Asie“ — z 94 % hornaté (Ťan-šan) s obrovským horským jezerem Issyk-Kul."
+    ],
+    "121": [
+      "7,77 mil.",
+      "Laoština",
+      "Kip (LAK)",
+      "Phou Bia (2 819 m)",
+      "JEDINÝ vnitrozemský stát jihovýchodní Asie — utvářený řekou Mekong a zlacenými buddhistickými chrámy v Luang Prabangu.",
+      "JEDINÝ vnitrozemský stát jihovýchodní Asie — utvářený řekou Mekong a zlacenými buddhistickými chrámy v Luang Prabangu."
+    ],
+    "122": [
+      "1,87 mil.",
+      "Lotyština",
+      "Euro (EUR)",
+      "Gaiziņkalns (312 m)",
+      "Střední pobaltská republika u Rižského zálivu — hlavní město Riga je proslulé jako evropská perla secese.",
+      "Střední pobaltská republika u Rižského zálivu — hlavní město Riga je proslulé jako evropská perla secese."
+    ],
+    "123": [
+      "5,81 mil.",
+      "Arabština",
+      "Libanonská libra (LBP)",
+      "Qurnat as Sawda' (3 088 m)",
+      "Východostředomořská vlast starověké Fénicie, chrámů v Baalbeku a prastarých libanonských cedrů na vlajce.",
+      "Východostředomořská vlast starověké Fénicie, chrámů v Baalbeku a prastarých libanonských cedrů na vlajce."
+    ],
+    "124": [
+      "2,34 mil.",
+      "Sotština, angličtina",
+      "Loti (LSL)",
+      "Thabana Ntlenyana (3 482 m)",
+      "„Království v oblacích“ zcela obklopené JAR — JEDINÁ země světa, jejíž celé území leží nad 1 000 m n. m.!",
+      "„Království v oblacích“ zcela obklopené JAR — JEDINÁ země světa, jejíž celé území leží nad 1 000 m n. m.!"
+    ],
+    "125": [
+      "5,61 mil.",
+      "Angličtina",
+      "Liberijský dolar (LRD)",
+      "Mount Wuteve (1 440 m)",
+      "Nejstarší africká republika (1847), založená osvobozenými Afroameričany — Monrovia nese jméno prezidenta Monroea.",
+      "Nejstarší africká republika (1847), založená osvobozenými Afroameričany — Monrovia nese jméno prezidenta Monroea."
+    ],
+    "126": [
+      "7,38 mil.",
+      "Arabština",
+      "Libyjský dinár (LYD)",
+      "Bikku Bitti (2 267 m)",
+      "Čtvrtá největší země Afriky (~90 % Sahara) s největšími ropnými zásobami v Africe a římskými ruinami Leptis Magna.",
+      "Čtvrtá největší země Afriky (~90 % Sahara) s největšími ropnými zásobami v Africe a římskými ruinami Leptis Magna."
+    ],
+    "127": [
+      "40 tis.",
+      "Němčina",
+      "Švýcarský frank (CHF)",
+      "Grauspitz (2 599 m)",
+      "Alpské knížectví na Rýnu mezi Švýcarskem a Rakouskem — jedna z POUZE dvou dvojnásobně vnitrozemských zemí světa!",
+      "Alpské knížectví na Rýnu mezi Švýcarskem a Rakouskem — jedna z POUZE dvou dvojnásobně vnitrozemských zemí světa!"
+    ],
+    "128": [
+      "2,89 mil.",
+      "Litevština",
+      "Euro (EUR)",
+      "Aukštojas (294 m)",
+      "Nejjižnější pobaltský stát — hovoří nejstarším živým indoevropským jazykem Evropy a vedl mocné Litevské velkoknížectví.",
+      "Nejjižnější pobaltský stát — hovoří nejstarším živým indoevropským jazykem Evropy a vedl mocné Litevské velkoknížectví."
+    ],
+    "129": [
+      "672 tis.",
+      "Lucemburština, francouzština, němčina",
+      "Euro (EUR)",
+      "Kneiff (560 m)",
+      "Poslední suverénní velkovévodství světa mezi Francií, Německem a Belgií — první stát s bezplatnou veřejnou dopravou.",
+      "Poslední suverénní velkovévodství světa mezi Francií, Německem a Belgií — první stát s bezplatnou veřejnou dopravou."
+    ],
+    "131": [
+      "31,9 mil.",
+      "Malgaština, francouzština",
+      "Madagaskarský ariary (MGA)",
+      "Maromokotro (2 876 m)",
+      "Čtvrtý největší ostrov Země oddělený od Afriky před 160 mil. let — asi 90 % jeho přírody (lemuři, baobaby) jinde nežije.",
+      "Čtvrtý největší ostrov Země oddělený od Afriky před 160 mil. let — asi 90 % jeho přírody (lemuři, baobaby) jinde nežije."
+    ],
+    "132": [
+      "21,7 mil.",
+      "Angličtina, čičeva",
+      "Malawiská kwacha (MWK)",
+      "Mount Mulanje (3 002 m)",
+      "„Vřelé srdce Afriky“ — protáhlý stát u jezera Malawi, které hostí více druhů ryb než jakékoli jiné jezero na Zemi.",
+      "„Vřelé srdce Afriky“ — protáhlý stát u jezera Malawi, které hostí více druhů ryb než jakékoli jiné jezero na Zemi."
+    ],
+    "133": [
+      "35,6 mil.",
+      "Malajština",
+      "Ringgit (MYR)",
+      "Mount Kinabalu (4 095 m)",
+      "Rozkládá se na Malajském poloostrově a Borneu — proslulá věžemi Petronas v Kuala Lumpuru a horou Kinabalu.",
+      "Rozkládá se na Malajském poloostrově a Borneu — proslulá věžemi Petronas v Kuala Lumpuru a horou Kinabalu."
+    ],
+    "134": [
+      "528 tis.",
+      "Maledivština (divehi)",
+      "Rufiyaa (MVR)",
+      "Villingili (5.1 m)",
+      "Nejníže položený stát světa (průměr 1,5 m n. m.) — 1 192 korálových ostrovů ve 26 atolech Indického oceánu.",
+      "Nejníže položený stát světa (průměr 1,5 m n. m.) — 1 192 korálových ostrovů ve 26 atolech Indického oceánu."
+    ],
+    "135": [
+      "24,5 mil.",
+      "Bambarština (+12 národních)",
+      "Západoafrický CFA frank (XOF)",
+      "Hombori Tondo (1 155 m)",
+      "Rozlehlá země mezi Saharou a řekou Niger — domov legendárního Timbuktu a Velké mešity v Djenné (největší hliněná stavba).",
+      "Rozlehlá země mezi Saharou a řekou Niger — domov legendárního Timbuktu a Velké mešity v Djenné (největší hliněná stavba)."
+    ],
+    "136": [
+      "563 tis.",
+      "Maltština, angličtina",
+      "Euro (EUR)",
+      "Ta' Dmejrek (253 m)",
+      "Středomořské souostroví jižně od Sicílie s 5 500 let starými megalitickými chrámy staršími než Stonehenge.",
+      "Středomořské souostroví jižně od Sicílie s 5 500 let starými megalitickými chrámy staršími než Stonehenge."
+    ],
+    "137": [
+      "38 tis.",
+      "Maršálština, angličtina",
+      "Americký dolar (USD)",
+      "Likiep Atoll (10 m)",
+      "29 korálových atolů v Mikronésii — včetně atolu Bikini, podle něhož dostaly jméno moderní dvoudílné plavky.",
+      "29 korálových atolů v Mikronésii — včetně atolu Bikini, podle něhož dostaly jméno moderní dvoudílné plavky."
+    ],
+    "139": [
+      "5,17 mil.",
+      "Arabština",
+      "Ugia (MRU)",
+      "Kediet ej Jill (915 m)",
+      "Atlanticko-saharský stát proslulý geologickým útvarem Richat („Oko Sahary“) a 2,5 km dlouhým pouštním vlakem na železnou rudu.",
+      "Atlanticko-saharský stát proslulý geologickým útvarem Richat („Oko Sahary“) a 2,5 km dlouhým pouštním vlakem na železnou rudu."
+    ],
+    "140": [
+      "1,27 mil.",
+      "Angličtina, francouzština, kreolština",
+      "Mauricijská rupie (MUR)",
+      "Piton de la Petite Rivière Noire (828 m)",
+      "Sopečný ostrov v Indickém oceánu východně od Madagaskaru — někdejší jediný domov vyhynulého ptáka dronta (dodo).",
+      "Sopečný ostrov v Indickém oceánu východně od Madagaskaru — někdejší jediný domov vyhynulého ptáka dronta (dodo)."
+    ],
+    "142": [
+      "130,9 mil.",
+      "Španělština",
+      "Mexické peso (MXN)",
+      "Pico de Orizaba (5 636 m)",
+      "Nejlidnatější španělsky mluvící země světa — kolébka mayské a aztécké říše, čokolády i kráteru Chicxulub.",
+      "Nejlidnatější španělsky mluvící země světa — kolébka mayské a aztécké říše, čokolády i kráteru Chicxulub."
+    ],
+    "143": [
+      "113 tis.",
+      "Angličtina",
+      "Americký dolar (USD)",
+      "Nanlaud (782 m)",
+      "607 ostrovů západního Pacifiku ve 4 státech (Yap, Chuuk, Pohnpei, Kosrae) — domov čedičových ruin Nan Madol.",
+      "607 ostrovů západního Pacifiku ve 4 státech (Yap, Chuuk, Pohnpei, Kosrae) — domov čedičových ruin Nan Madol."
+    ],
+    "144": [
+      "2,42 mil.",
+      "Rumunština",
+      "Moldavský lei (MDL)",
+      "Bălănești (430 m)",
+      "Vnitrozemská vinařská země mezi Rumunskem a Ukrajinou — Mileștii Mici má s 200 km chodeb největší vinný sklep světa.",
+      "Vnitrozemská vinařská země mezi Rumunskem a Ukrajinou — Mileștii Mici má s 200 km chodeb největší vinný sklep světa."
+    ],
+    "145": [
+      "39 tis.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Chemin des Révoires (161 m)",
+      "Druhý nejmenší suverénní stát (2,08 km²) na Azurovém pobřeží a nejhustěji osídlená země, proslulá Monte Carlem a F1.",
+      "Druhý nejmenší suverénní stát (2,08 km²) na Azurovém pobřeží a nejhustěji osídlená země, proslulá Monte Carlem a F1."
+    ],
+    "146": [
+      "3,50 mil.",
+      "Mongolština",
+      "Tugrik (MNT)",
+      "Khüiten Peak (4 374 m)",
+      "Nejřidčeji osídlený suverénní stát světa (~2 obyv./km²) — země nekonečných stepí, pouště Gobi a Čingischána.",
+      "Nejřidčeji osídlený suverénní stát světa (~2 obyv./km²) — země nekonečných stepí, pouště Gobi a Čingischána."
+    ],
+    "147": [
+      "624 tis.",
+      "Černohorština",
+      "Euro (EUR)",
+      "Zla Kolata (2 534 m)",
+      "Jadranský klenot Balkánu s fjordovitou Bokou Kotorskou a nejhlubším kaňonem Evropy (řeka Tara).",
+      "Jadranský klenot Balkánu s fjordovitou Bokou Kotorskou a nejhlubším kaňonem Evropy (řeka Tara)."
+    ],
+    "149": [
+      "38,1 mil.",
+      "Arabština, berberština (tamazight)",
+      "Marocký dirham (MAD)",
+      "Toubkal (4 167 m)",
+      "Severozápadní cíp Afriky u Atlantiku i Středozemního moře — Marrákeš, pohoří Atlas a nejstarší univerzita Al-Karavijín.",
+      "Severozápadní cíp Afriky u Atlantiku i Středozemního moře — Marrákeš, pohoří Atlas a nejstarší univerzita Al-Karavijín."
+    ],
+    "150": [
+      "34,6 mil.",
+      "Portugalština",
+      "Metical (MZN)",
+      "Monte Binga (2 436 m)",
+      "2 500 km pobřeží Indického oceánu naproti Madagaskaru — jediná státní vlajka s moderní puškou (AK-47) vedle knihy a motyky.",
+      "2 500 km pobřeží Indického oceánu naproti Madagaskaru — jediná státní vlajka s moderní puškou (AK-47) vedle knihy a motyky."
+    ],
+    "151": [
+      "54,5 mil.",
+      "Barmština",
+      "Kyat (MMK)",
+      "Hkakabo Razi (5 881 m)",
+      "Země řeky Iravádí v jihovýchodní Asii proslulá více než 2 000 starověkými pagodami v Baganu.",
+      "Země řeky Iravádí v jihovýchodní Asii proslulá více než 2 000 starověkými pagodami v Baganu."
+    ],
+    "152": [
+      "3,03 mil.",
+      "Angličtina",
+      "Namibijský dolar (NAD)",
+      "Königstein (2 573 m)",
+      "Stát jihozápadní Afriky pojmenovaný podle nejstarší pouště Země Namib (~55 mil. let) s rudými dunami Sossusvlei.",
+      "Stát jihozápadní Afriky pojmenovaný podle nejstarší pouště Země Namib (~55 mil. let) s rudými dunami Sossusvlei."
+    ],
+    "153": [
+      "12 tis.",
+      "Nauruština, angličtina",
+      "Australský dolar (AUD)",
+      "Command Ridge (71 m)",
+      "Nejmenší ostrovní stát (21 km²) a třetí nejmenší země světa — jediný fosfátový ostrov v Mikronésii.",
+      "Nejmenší ostrovní stát (21 km²) a třetí nejmenší země světa — jediný fosfátový ostrov v Mikronésii."
+    ],
+    "154": [
+      "29,7 mil.",
+      "Nepálština",
+      "Nepálská rupie (NPR)",
+      "Mount Everest (8 849 m)",
+      "Himálajský domov 8 z 10 nejvyšších hor světa (včetně Everestu) a JEDINÉ neobdélníkové státní vlajky na světě.",
+      "Himálajský domov 8 z 10 nejvyšších hor světa (včetně Everestu) a JEDINÉ neobdélníkové státní vlajky na světě."
+    ],
+    "155": [
+      "18,0 mil.",
+      "Nizozemština",
+      "Euro (EUR)",
+      "Mount Scenery (887 m, Saba)",
+      "Zhruba čtvrtina jeho evropského území leží pod hladinou moře za hrázemi; světová velmoc tulipánů, kanálů a cyklistiky.",
+      "Zhruba čtvrtina jeho evropského území leží pod hladinou moře za hrázemi; světová velmoc tulipánů, kanálů a cyklistiky."
+    ],
+    "157": [
+      "5,34 mil.",
+      "Angličtina, maorština",
+      "Novozélandský dolar (NZD)",
+      "Aoraki / Mount Cook (3 724 m)",
+      "Dva dramatické tichomořské ostrovy plné fjordů, gejzírů a Jižních Alp — první země, která zavedla volební právo žen (1893).",
+      "Dva dramatické tichomořské ostrovy plné fjordů, gejzírů a Jižních Alp — první země, která zavedla volební právo žen (1893)."
+    ],
+    "158": [
+      "6,92 mil.",
+      "Španělština",
+      "Córdoba (NIO)",
+      "Mogotón (2 107 m)",
+      "Největší země Střední Ameriky („Země jezer a sopek“) se sladkovodním jezerem Nikaragua, kde žijí žraloci bělaví.",
+      "Největší země Střední Ameriky („Země jezer a sopek“) se sladkovodním jezerem Nikaragua, kde žijí žraloci bělaví."
+    ],
+    "159": [
+      "27,0 mil.",
+      "Hauština, francouzština",
+      "Západoafrický CFA frank (XOF)",
+      "Mont Idoukal-n-Taghès (2 022 m)",
+      "Největší vnitrozemský stát západní Afriky pojmenovaný podle řeky Niger, zahrnující pohoří Aïr a duny Ténéré.",
+      "Největší vnitrozemský stát západní Afriky pojmenovaný podle řeky Niger, zahrnující pohoří Aïr a duny Ténéré."
+    ],
+    "160": [
+      "232,7 mil.",
+      "Angličtina (+500 místních)",
+      "Naira (NGN)",
+      "Chappal Waddi (2 419 m)",
+      "Nejlidnatější země Afriky („Obr Afriky“) s Lagosem, filmovým průmyslem Nollywood a více než 500 jazyky.",
+      "Nejlidnatější země Afriky („Obr Afriky“) s Lagosem, filmovým průmyslem Nollywood a více než 500 jazyky."
+    ],
+    "163": [
+      "26,5 mil.",
+      "Korejština",
+      "Severokorejský won (KPW)",
+      "Paektu (2 744 m)",
+      "Severní polovina Korejského poloostrova hraničící s Čínou a Ruskem, nad níž se tyčí sopka Pektusan.",
+      "Severní polovina Korejského poloostrova hraničící s Čínou a Ruskem, nad níž se tyčí sopka Pektusan."
+    ],
+    "164": [
+      "1,82 mil.",
+      "Makedonština, albánština",
+      "Denár (MKD)",
+      "Mount Korab (2 764 m)",
+      "Vnitrozemský balkánský stát s Ochridským jezerem — jedním z nejstarších a nejhlubších jezer Evropy (~3 mil. let).",
+      "Vnitrozemský balkánský stát s Ochridským jezerem — jedním z nejstarších a nejhlubších jezer Evropy (~3 mil. let)."
+    ],
+    "166": [
+      "5,58 mil.",
+      "Norština",
+      "Norská koruna (NOK)",
+      "Galdhøpiggen (2 469 m)",
+      "Skandinávská „Země půlnočního slunce“ rozbrázděná hlubokými fjordy a vlastník největšího státního fondu světa.",
+      "Skandinávská „Země půlnočního slunce“ rozbrázděná hlubokými fjordy a vlastník největšího státního fondu světa."
+    ],
+    "167": [
+      "5,28 mil.",
+      "Arabština",
+      "Ománský riál (OMR)",
+      "Jebel Shams (3 009 m)",
+      "Sultanát Arabského poloostrova střežící Hormuzský průliv (exkláva Musandam), proslulý kadidlem a pouštními vádí.",
+      "Sultanát Arabského poloostrova střežící Hormuzský průliv (exkláva Musandam), proslulý kadidlem a pouštními vádí."
+    ],
+    "168": [
+      "251,3 mil.",
+      "Urdština, angličtina",
+      "Pákistánská rupie (PKR)",
+      "K2 (8 611 m)",
+      "Pátý nejlidnatější stát světa rozkládající se kolem Indu a korunovaný druhou nejvyšší horou Země K2 v Karákóramu.",
+      "Pátý nejlidnatější stát světa rozkládající se kolem Indu a korunovaný druhou nejvyšší horou Země K2 v Karákóramu."
+    ],
+    "169": [
+      "18 tis.",
+      "Palauština, angličtina",
+      "Americký dolar (USD)",
+      "Mount Ngerchelchuus (242 m)",
+      "Západo-tichomořské souostroví 340+ vápencových ostrůvků Rock Islands — první žraločí rezervace světa a Medúzové jezero.",
+      "Západo-tichomořské souostroví 340+ vápencových ostrůvků Rock Islands — první žraločí rezervace světa a Medúzové jezero."
+    ],
+    "171": [
+      "4,52 mil.",
+      "Španělština",
+      "Balboa / americký dolar (PAB/USD)",
+      "Volcán Barú (3 475 m)",
+      "Šíje ve tvaru písmene S spojující Severní a Jižní Ameriku — 82 km dlouhý Panamský průplav propojuje Atlantik s Pacifikem.",
+      "Šíje ve tvaru písmene S spojující Severní a Jižní Ameriku — 82 km dlouhý Panamský průplav propojuje Atlantik s Pacifikem."
+    ],
+    "172": [
+      "10,6 mil.",
+      "Tok pisin, angličtina, hiri motu",
+      "Kina (PGK)",
+      "Mount Wilhelm (4 509 m)",
+      "Východní polovina Nové Guineje a jazykově nejpestřejší země na Zemi s více než 840 živými jazyky.",
+      "Východní polovina Nové Guineje a jazykově nejpestřejší země na Zemi s více než 840 živými jazyky."
+    ],
+    "173": [
+      "6,93 mil.",
+      "Španělština, guaranština",
+      "Guaraní (PYG)",
+      "Cerro Peró (842 m)",
+      "„Srdce Jižní Ameriky“ — jeden ze dvou jihoamerických vnitrozemských států, se vzácnou oboustrannou státní vlajkou.",
+      "„Srdce Jižní Ameriky“ — jeden ze dvou jihoamerických vnitrozemských států, se vzácnou oboustrannou státní vlajkou."
+    ],
+    "174": [
+      "34,2 mil.",
+      "Španělština, kečuánština, ajmarština",
+      "Sol (PEN)",
+      "Huascarán (6 768 m)",
+      "Srdce incké říše (Machu Picchu, Cusco), prameniště Amazonky a domov záhadných obrazců na planině Nazca.",
+      "Srdce incké říše (Machu Picchu, Cusco), prameniště Amazonky a domov záhadných obrazců na planině Nazca."
+    ],
+    "175": [
+      "115,8 mil.",
+      "Filipínština, angličtina",
+      "Filipínské peso (PHP)",
+      "Mount Apo (2 954 m)",
+      "7 641 tropických tichomořských ostrovů pojmenovaných po španělském králi Filipovi II.; největší katolický stát Asie.",
+      "7 641 tropických tichomořských ostrovů pojmenovaných po španělském králi Filipovi II.; největší katolický stát Asie."
+    ],
+    "177": [
+      "37,6 mil.",
+      "Polština",
+      "Zlotý (PLN)",
+      "Rysy (2 499 m)",
+      "Středoevropský stát mezi Baltským mořem a Tatrami — domov Krakova, solného dolu Vělička a Mikuláše Koperníka.",
+      "Středoevropský stát mezi Baltským mořem a Tatrami — domov Krakova, solného dolu Vělička a Mikuláše Koperníka."
+    ],
+    "178": [
+      "10,6 mil.",
+      "Portugalština",
+      "Euro (EUR)",
+      "Mount Pico (2 351 m, Azores)",
+      "Nejzápadnější pevninský stát Evropy (Cabo da Roca) — průkopník zámořských objevů a producent poloviny světového korku.",
+      "Nejzápadnější pevninský stát Evropy (Cabo da Roca) — průkopník zámořských objevů a producent poloviny světového korku."
+    ],
+    "180": [
+      "3,05 mil.",
+      "Arabština",
+      "Katarský riál (QAR)",
+      "Qurayn Abu al Bawl (103 m)",
+      "Poloostrovní emirát v Perském zálivu s jedním z největších světových ložisek zemního plynu a futuristickým Dauhá.",
+      "Poloostrovní emirát v Perském zálivu s jedním z největších světových ložisek zemního plynu a futuristickým Dauhá."
+    ],
+    "183": [
+      "19,0 mil.",
+      "Rumunština",
+      "Rumunský lei (RON)",
+      "Moldoveanu (2 544 m)",
+      "Karpatsko-dunajský stát u Černého moře — domov Sedmihradska, delty Dunaje a jediného východorománského jazyka.",
+      "Karpatsko-dunajský stát u Černého moře — domov Sedmihradska, delty Dunaje a jediného východorománského jazyka."
+    ],
+    "184": [
+      "144,8 mil.",
+      "Ruština",
+      "Ruský rubl (RUB)",
+      "Elbrus (5 642 m)",
+      "Největší země světa (17,1 mil. km²) přes 11 časových pásem — domov jezera Bajkal (20 % světové tekuté sladké vody).",
+      "Největší země světa (17,1 mil. km²) přes 11 časových pásem — domov jezera Bajkal (20 % světové tekuté sladké vody)."
+    ],
+    "185": [
+      "14,3 mil.",
+      "Rwandština, francouzština, angličtina",
+      "Rwandský frank (RWF)",
+      "Mount Karisimbi (4 507 m)",
+      "„Země tisíce kopců“ ve východní Africe proslulá horskými gorilami v pohoří Virunga a čistou metropolí Kigali.",
+      "„Země tisíce kopců“ ve východní Africe proslulá horskými gorilami v pohoří Virunga a čistou metropolí Kigali."
+    ],
+    "188": [
+      "47 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Mount Liamuiga (1 156 m)",
+      "Nejmenší suverénní stát západní polokoule (261 km²) — dvojice sopečných ostrovů v Malých Antilách.",
+      "Nejmenší suverénní stát západní polokoule (261 km²) — dvojice sopečných ostrovů v Malých Antilách."
+    ],
+    "189": [
+      "180 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Mount Gimie (950 m)",
+      "Karibský ostrov proslulý dvojicí sopečných kuželů Pitons (na vlajce) a JEDINÝ stát pojmenovaný po historické ženě.",
+      "Karibský ostrov proslulý dvojicí sopečných kuželů Pitons (na vlajce) a JEDINÝ stát pojmenovaný po historické ženě."
+    ],
+    "191": [
+      "101 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "La Soufrière (1 234 m)",
+      "Jihokaribské souostroví Svatého Vincence a 32 ostrůvků Grenadin — místo natáčení Pirátů z Karibiku.",
+      "Jihokaribské souostroví Svatého Vincence a 32 ostrůvků Grenadin — místo natáčení Pirátů z Karibiku."
+    ],
+    "193": [
+      "218 tis.",
+      "Samojština, angličtina",
+      "Tālā (WST)",
+      "Mount Silisili (1 858 m)",
+      "Srdce Polynésie (Savai’i a Upolu) — roku 2011 přeskočila datovou hranici na západ, aby měla stejný den jako Austrálie.",
+      "Srdce Polynésie (Savai’i a Upolu) — roku 2011 přeskočila datovou hranici na západ, aby měla stejný den jako Austrálie."
+    ],
+    "194": [
+      "34 tis.",
+      "Italština",
+      "Euro (EUR)",
+      "Monte Titano (739 m)",
+      "Nejstarší dosud existující republika světa (založena 301 n. l.), rozkládající se na hoře Monte Titano uvnitř Itálie.",
+      "Nejstarší dosud existující republika světa (založena 301 n. l.), rozkládající se na hoře Monte Titano uvnitř Itálie."
+    ],
+    "195": [
+      "236 tis.",
+      "Portugalština",
+      "Dobra (STN)",
+      "Pico de São Tomé (2 024 m)",
+      "Druhý nejmenší stát Afriky — dva zelené sopečné ostrovy ležící přímo na rovníku v Guinejském zálivu.",
+      "Druhý nejmenší stát Afriky — dva zelené sopečné ostrovy ležící přímo na rovníku v Guinejském zálivu."
+    ],
+    "196": [
+      "34,0 mil.",
+      "Arabština",
+      "Saúdský riál (SAR)",
+      "Jabal Ferwa (3 002 m)",
+      "Největší stát Arabského poloostrova — domov Mekky, Medíny, pouště Rub al-Chálí a země bez jediné stálé řeky.",
+      "Největší stát Arabského poloostrova — domov Mekky, Medíny, pouště Rub al-Chálí a země bez jediné stálé řeky."
+    ],
+    "197": [
+      "18,5 mil.",
+      "Francouzština, wolofština",
+      "Západoafrický CFA frank (XOF)",
+      "Baunez Ridge (648 m)",
+      "Nejzápadnější bod kontinentální Afriky (Zelený mys v Dakaru) — proslulý růžovým jezerem Retba a obklopením Gambie.",
+      "Nejzápadnější bod kontinentální Afriky (Zelený mys v Dakaru) — proslulý růžovým jezerem Retba a obklopením Gambie."
+    ],
+    "198": [
+      "6,60 mil.",
+      "Srbština",
+      "Srbský dinár (RSD)",
+      "Midžor (2 169 m)",
+      "Balkánsko-dunajská křižovatka s Bělehradem na soutoku Sávy a Dunaje, spojená s odkazem Nikoly Tesly.",
+      "Balkánsko-dunajská křižovatka s Bělehradem na soutoku Sávy a Dunaje, spojená s odkazem Nikoly Tesly."
+    ],
+    "199": [
+      "130 tis.",
+      "Seychelská kreolština, angličtina, francouzština",
+      "Seychelská rupie (SCR)",
+      "Morne Seychellois (905 m)",
+      "Nejmenší stát Afriky podle rozlohy i obyvatelstva — 115 žulových a korálových ostrovů s obřími želvami z Aldabry.",
+      "Nejmenší stát Afriky podle rozlohy i obyvatelstva — 115 žulových a korálových ostrovů s obřími želvami z Aldabry."
+    ],
+    "200": [
+      "8,64 mil.",
+      "Angličtina, krio",
+      "Leone (SLE)",
+      "Mount Bintumani (1 945 m)",
+      "Západoafrické pobřeží nazvané Portugalci „Lví hory“; metropole Freetown byla založena pro osvobozené otroky.",
+      "Západoafrické pobřeží nazvané Portugalci „Lví hory“; metropole Freetown byla založena pro osvobozené otroky."
+    ],
+    "201": [
+      "6,04 mil.",
+      "Angličtina, malajština, mandarínština, tamilština",
+      "Singapurský dolar (SGD)",
+      "Bukit Timah (164 m)",
+      "Ultramoderní ostrovní městský stát u Malackého průlivu — jeden z nejrušnějších přístavů a nejzelenějších vertikálních měst.",
+      "Ultramoderní ostrovní městský stát u Malackého průlivu — jeden z nejrušnějších přístavů a nejzelenějších vertikálních měst."
+    ],
+    "203": [
+      "5,42 mil.",
+      "Slovenština",
+      "Euro (EUR)",
+      "Gerlachovský štít (2 655 m)",
+      "Karpatské srdce Evropy s nejvyšším počtem hradů a zámků i nejvyšší výrobou automobilů na obyvatele na světě.",
+      "Karpatské srdce Evropy s nejvyšším počtem hradů a zámků i nejvyšší výrobou automobilů na obyvatele na světě."
+    ],
+    "204": [
+      "2,12 mil.",
+      "Slovinština",
+      "Euro (EUR)",
+      "Triglav (2 864 m)",
+      "Alpsko-jadranský klenot s jezerem Bled, jeskyněmi Postojna a trojvrcholovým Triglavem ve státním znaku.",
+      "Alpsko-jadranský klenot s jezerem Bled, jeskyněmi Postojna a trojvrcholovým Triglavem ve státním znaku."
+    ],
+    "205": [
+      "819 tis.",
+      "Angličtina",
+      "Dolar Šalamounových ostrovů (SBD)",
+      "Mount Popomanaseu (2 335 m)",
+      "Melanéský řetězec přes 900 zalesněných ostrovů východně od Papuy Nové Guineje — dějiště bitvy o Guadalcanal.",
+      "Melanéský řetězec přes 900 zalesněných ostrovů východně od Papuy Nové Guineje — dějiště bitvy o Guadalcanal."
+    ],
+    "206": [
+      "19,0 mil.",
+      "Somálština, arabština",
+      "Somálský šilink (SOS)",
+      "Shimbiris (2 460 m)",
+      "Tvoří východní cíp Afrického rohu a má nejdelší pobřeží na africké pevnině (3 333 km).",
+      "Tvoří východní cíp Afrického rohu a má nejdelší pobřeží na africké pevnině (3 333 km)."
+    ],
+    "207": [
+      "64,0 mil.",
+      "12 úředních (zulština, xhoština, afrikánština, angličtina...)",
+      "Jihoafrický rand (ZAR)",
+      "Mafadi (3 450 m)",
+      "„Duhový národ“ na jižním cípu Afriky (Střelkový mys) — JEDINÝ stát se 3 hlavními městy (Pretoria, Kapské Město, Bloemfontein)!",
+      "„Duhový národ“ na jižním cípu Afriky (Střelkový mys) — JEDINÝ stát se 3 hlavními městy (Pretoria, Kapské Město, Bloemfontein)!"
+    ],
+    "209": [
+      "51,7 mil.",
+      "Korejština",
+      "Jihokorejský won (KRW)",
+      "Hallasan (1 947 m)",
+      "Technologická a popkulturní velmoc na jihu Korejského poloostrova, která se během několika dekád stala světovým lídrem inovací.",
+      "Technologická a popkulturní velmoc na jihu Korejského poloostrova, která se během několika dekád stala světovým lídrem inovací."
+    ],
+    "210": [
+      "11,9 mil.",
+      "Angličtina",
+      "Jihosúdánská libra (SSP)",
+      "Kinyeti (3 187 m)",
+      "Nejmladší členský stát OSN (nezávislý od roku 2011), jímž protéká Bílý Nil a rozlehlé mokřady Sudd.",
+      "Nejmladší členský stát OSN (nezávislý od roku 2011), jímž protéká Bílý Nil a rozlehlé mokřady Sudd."
+    ],
+    "211": [
+      "48,8 mil.",
+      "Španělština (+katalánština, baskičtina, galicijština)",
+      "Euro (EUR)",
+      "Mount Teide (3 715 m, Tenerife)",
+      "Zabírá asi 85 % Pyrenejského poloostrova plus Baleáry a Kanáry — domov Sagrady Famílie, Alhambry i muzea Prado.",
+      "Zabírá asi 85 % Pyrenejského poloostrova plus Baleáry a Kanáry — domov Sagrady Famílie, Alhambry i muzea Prado."
+    ],
+    "212": [
+      "21,9 mil.",
+      "Sinhálština, tamilština",
+      "Srílanská rupie (LKR)",
+      "Pidurutalagala (2 524 m)",
+      "Ostrov ve tvaru kapky pod jižním cípem Indie (dříve Cejlon) — proslulý cejlonským čajem, skořicí a skalní pevností Sigiriya.",
+      "Ostrov ve tvaru kapky pod jižním cípem Indie (dříve Cejlon) — proslulý cejlonským čajem, skořicí a skalní pevností Sigiriya."
+    ],
+    "213": [
+      "50,4 mil.",
+      "Arabština, angličtina",
+      "Súdánská libra (SDG)",
+      "Deriba Caldera (3 042 m)",
+      "Třetí největší stát Afriky — v Chartúmu se stéká Bílý a Modrý Nil a v Núbii stojí více pyramid než v Egyptě!",
+      "Třetí největší stát Afriky — v Chartúmu se stéká Bílý a Modrý Nil a v Núbii stojí více pyramid než v Egyptě!"
+    ],
+    "214": [
+      "634 tis.",
+      "Nizozemština",
+      "Surinamský dolar (SRD)",
+      "Julianatop (1 230 m)",
+      "Nejmenší stát Jižní Ameriky a JEDINÝ nizozemsky mluvící suverénní stát Ameriky — z 93 % pokrytý amazonským pralesem!",
+      "Nejmenší stát Jižní Ameriky a JEDINÝ nizozemsky mluvící suverénní stát Ameriky — z 93 % pokrytý amazonským pralesem!"
+    ],
+    "216": [
+      "10,6 mil.",
+      "Švédština",
+      "Švédská koruna (SEK)",
+      "Kebnekaise (2 096 m)",
+      "Největší severský stát — domov Nobelových cen, Stockholmu na 14 ostrovech a zhruba 267 000 ostrovů (světové č. 1!).",
+      "Největší severský stát — domov Nobelových cen, Stockholmu na 14 ostrovech a zhruba 267 000 ostrovů (světové č. 1!)."
+    ],
+    "217": [
+      "9,0 mil.",
+      "Němčina, francouzština, italština, rétorománština",
+      "Švýcarský frank (CHF)",
+      "Dufourspitze (4 634 m)",
+      "Neutrální alpská konfederace se čtvercovou vlajkou — domov Matterhornu, CERN, Červeného kříže a 4 zemských jazyků.",
+      "Neutrální alpská konfederace se čtvercovou vlajkou — domov Matterhornu, CERN, Červeného kříže a 4 zemských jazyků."
+    ],
+    "218": [
+      "24,7 mil.",
+      "Arabština",
+      "Syrská libra (SYP)",
+      "Mount Hermon (2 814 m)",
+      "Levantská kolébka civilizace — Damašek a Aleppo patří k nejstarším nepřetržitě osídleným městům na Zemi.",
+      "Levantská kolébka civilizace — Damašek a Aleppo patří k nejstarším nepřetržitě osídleným městům na Zemi."
+    ],
+    "219": [
+      "10,6 mil.",
+      "Tádžičtina",
+      "Somoni (TJS)",
+      "Štít Ismoila Somoniho (7 495 m)",
+      "Středoasijská „Střecha světa“ — z 93 % pokrytá mohutným pohořím Pamír s legendární Pamírskou dálnicí.",
+      "Středoasijská „Střecha světa“ — z 93 % pokrytá mohutným pohořím Pamír s legendární Pamírskou dálnicí."
+    ],
+    "220": [
+      "68,6 mil.",
+      "Svahilština, angličtina",
+      "Tanzanský šilink (TZS)",
+      "Kilimandžáro (5 895 m)",
+      "Východoafrický obr divoké přírody vzniklý spojením Tanganiky a Zanzibaru — Serengeti, kráter Ngorongoro a Kilimandžáro.",
+      "Východoafrický obr divoké přírody vzniklý spojením Tanganiky a Zanzibaru — Serengeti, kráter Ngorongoro a Kilimandžáro."
+    ],
+    "221": [
+      "71,7 mil.",
+      "Thajština",
+      "Baht (THB)",
+      "Doi Inthanon (2 565 m)",
+      "JEDINÁ země jihovýchodní Asie, která nikdy nebyla kolonizována evropskou mocností — Bangkok, zlaté chrámy a ostrovy.",
+      "JEDINÁ země jihovýchodní Asie, která nikdy nebyla kolonizována evropskou mocností — Bangkok, zlaté chrámy a ostrovy."
+    ],
+    "222": [
+      "1,40 mil.",
+      "Tetumština, portugalština",
+      "Americký dolar (USD)",
+      "Tatamailau (2 986 m)",
+      "První nový suverénní stát 21. století (2002), rozkládající se na východní polovině ostrova Timor severně od Austrálie.",
+      "První nový suverénní stát 21. století (2002), rozkládající se na východní polovině ostrova Timor severně od Austrálie."
+    ],
+    "223": [
+      "9,52 mil.",
+      "Francouzština",
+      "Západoafrický CFA frank (XOF)",
+      "Mount Agou (986 m)",
+      "Úzký západoafrický pás (~56 km pobřeží) vklíněný svisle mezi Ghanu a Benin u Guinejského zálivu.",
+      "Úzký západoafrický pás (~56 km pobřeží) vklíněný svisle mezi Ghanu a Benin u Guinejského zálivu."
+    ],
+    "225": [
+      "104 tis.",
+      "Tonžština, angličtina",
+      "Paʻanga (TOP)",
+      "Kao Island (1 033 m)",
+      "Polynéské „Přátelské ostrovy“ — jediný tichomořský stát, který nebyl formálně kolonizován, a poslední monarchie oblasti.",
+      "Polynéské „Přátelské ostrovy“ — jediný tichomořský stát, který nebyl formálně kolonizován, a poslední monarchie oblasti."
+    ],
+    "226": [
+      "1,51 mil.",
+      "Angličtina",
+      "Dolar Trinidadu a Tobaga (TTD)",
+      "El Cerro del Aripo (940 m)",
+      "Dvojostrovní stát 11 km od Venezuely — kolébka ocelových bubnů (steelpan), calypsa a největšího přírodního asfaltového jezera.",
+      "Dvojostrovní stát 11 km od Venezuely — kolébka ocelových bubnů (steelpan), calypsa a největšího přírodního asfaltového jezera."
+    ],
+    "227": [
+      "12,3 mil.",
+      "Arabština",
+      "Tuniský dinár (TND)",
+      "Jebel ech Chambi (1 544 m)",
+      "Nejsevernější země Afriky (mys Angela) — domov antického Kartága, římského amfiteátru v El Djemu a kulis Star Wars.",
+      "Nejsevernější země Afriky (mys Angela) — domov antického Kartága, římského amfiteátru v El Djemu a kulis Star Wars."
+    ],
+    "228": [
+      "87,5 mil.",
+      "Turečtina",
+      "Turecká lira (TRY)",
+      "Mount Ararat (5 137 m)",
+      "Transkontinentální most mezi Evropou a Asií přes Bospor — Istanbul je jedinou velkou metropolí na dvou kontinentech.",
+      "Transkontinentální most mezi Evropou a Asií přes Bospor — Istanbul je jedinou velkou metropolí na dvou kontinentech."
+    ],
+    "229": [
+      "7,49 mil.",
+      "Turkmenština",
+      "Manat (TMT)",
+      "Aýrybaba (3 139 m)",
+      "Středoasijský stát u Kaspického moře z 80 % pokrytý pouští Karakum — bílý mramorový Ašchabad a plynový kráter Darvaza.",
+      "Středoasijský stát u Kaspického moře z 80 % pokrytý pouští Karakum — bílý mramorový Ašchabad a plynový kráter Darvaza."
+    ],
+    "231": [
+      "10 tis.",
+      "Tuvalština, angličtina",
+      "Australský dolar (AUD)",
+      "Niulakita (4.6 m)",
+      "Čtvrtý nejmenší stát světa (26 km²) na 9 polynéských atolech — významnou část příjmů mu přináší pronájem domény „.tv“!",
+      "Čtvrtý nejmenší stát světa (26 km²) na 9 polynéských atolech — významnou část příjmů mu přináší pronájem domény „.tv“!"
+    ],
+    "232": [
+      "50,0 mil.",
+      "Angličtina, svahilština",
+      "Ugandský šilink (UGX)",
+      "Mount Stanley (5 109 m)",
+      "„Perla Afriky“ na rovníku a Viktoriině jezeře, kde Bílý Nil zahajuje svou 6 650 km dlouhou cestu na sever.",
+      "„Perla Afriky“ na rovníku a Viktoriině jezeře, kde Bílý Nil zahajuje svou 6 650 km dlouhou cestu na sever."
+    ],
+    "233": [
+      "37,9 mil.",
+      "Ukrajinština",
+      "Hřivna (UAH)",
+      "Hoverla (2 061 m)",
+      "Největší země ležící celá v Evropě — „obilnice Evropy“, jíž od Karpat k Černému moři protéká řeka Dněpr.",
+      "Největší země ležící celá v Evropě — „obilnice Evropy“, jíž od Karpat k Černému moři protéká řeka Dněpr."
+    ],
+    "234": [
+      "11,0 mil.",
+      "Arabština",
+      "Dirham SAE (AED)",
+      "Jebel Jais (1 934 m)",
+      "Federace 7 emirátů v Perském zálivu — domov Abú Zabí a dubajské věže Burdž Chalífa (828 m, nejvyšší budova světa).",
+      "Federace 7 emirátů v Perském zálivu — domov Abú Zabí a dubajské věže Burdž Chalífa (828 m, nejvyšší budova světa)."
+    ],
+    "235": [
+      "69,1 mil.",
+      "Angličtina",
+      "Britská libra (GBP)",
+      "Ben Nevis (1 345 m)",
+      "Ostrovní unie Anglie, Skotska, Walesu a Severního Irska — Greenwich vymezuje nultý poledník (0° délky).",
+      "Ostrovní unie Anglie, Skotska, Walesu a Severního Irska — Greenwich vymezuje nultý poledník (0° délky)."
+    ],
+    "237": [
+      "345,4 mil.",
+      "Angličtina",
+      "Americký dolar (USD)",
+      "Denali (6 190 m)",
+      "Federace 50 států přes 6 časových pásem od Atlantiku k Pacifiku plus Aljaška a Havaj — Grand Canyon a Yellowstone.",
+      "Federace 50 států přes 6 časových pásem od Atlantiku k Pacifiku plus Aljaška a Havaj — Grand Canyon a Yellowstone."
+    ],
+    "238": [
+      "3,39 mil.",
+      "Španělština",
+      "Uruguayské peso (UYU)",
+      "Cerro Catedral (514 m)",
+      "Druhá nejmenší země Jižní Ameriky mezi Brazílií a Argentinou — uspořádala a vyhrála historicky první mistrovství světa ve fotbale (1930).",
+      "Druhá nejmenší země Jižní Ameriky mezi Brazílií a Argentinou — uspořádala a vyhrála historicky první mistrovství světa ve fotbale (1930)."
+    ],
+    "239": [
+      "36,4 mil.",
+      "Uzbečtina",
+      "Uzbecký sum (UZS)",
+      "Khazret Sultan (4 643 m)",
+      "Klenot Hedvábné stezky (Samarkand, Buchara, Chiva) — vedle Lichtenštejnska jedna z POUZE dvou dvojnásobně vnitrozemských zemí!",
+      "Klenot Hedvábné stezky (Samarkand, Buchara, Chiva) — vedle Lichtenštejnska jedna z POUZE dvou dvojnásobně vnitrozemských zemí!"
+    ],
+    "240": [
+      "328 tis.",
+      "Bislamština, angličtina, francouzština",
+      "Vatu (VUV)",
+      "Mount Tabwemasana (1 879 m)",
+      "Melanéské souostroví 83 sopečných ostrovů ve tvaru Y — kolébka bungee jumpingu (skoků na liánách) a podmořské pošty.",
+      "Melanéské souostroví 83 sopečných ostrovů ve tvaru Y — kolébka bungee jumpingu (skoků na liánách) a podmořské pošty."
+    ],
+    "241": [
+      "28,4 mil.",
+      "Španělština",
+      "Bolívar (VES)",
+      "Pico Bolívar (4 978 m)",
+      "Karibsko-andský stát s nejvyšším vodopádem světa Salto Ángel (979 m) a největšími prokázanými zásobami ropy na Zemi.",
+      "Karibsko-andský stát s nejvyšším vodopádem světa Salto Ángel (979 m) a největšími prokázanými zásobami ropy na Zemi."
+    ],
+    "242": [
+      "101,0 mil.",
+      "Vietnamština",
+      "Dong (VND)",
+      "Fansipan (3 143 m)",
+      "Pobřeží tvaru S v jihovýchodní Asii proslulé krasovou zátokou Ha Long, obří jeskyní Sơn Đoòng a deltou Mekongu.",
+      "Pobřeží tvaru S v jihovýchodní Asii proslulé krasovou zátokou Ha Long, obří jeskyní Sơn Đoòng a deltou Mekongu."
+    ],
+    "246": [
+      "40,6 mil.",
+      "Arabština",
+      "Jemenský riál (YER)",
+      "Jabal an-Nabi Shu'ayb (3 666 m)",
+      "Jihoarabská křižovatka u průlivu Báb al-Mandab — domov dračinců na ostrově Sokotra a hliněných mrakodrapů v Šibámu.",
+      "Jihoarabská křižovatka u průlivu Báb al-Mandab — domov dračinců na ostrově Sokotra a hliněných mrakodrapů v Šibámu."
+    ],
+    "247": [
+      "21,3 mil.",
+      "Angličtina",
+      "Zambijská kwacha (ZMW)",
+      "Mafinga Central (2 339 m)",
+      "Vnitrozemský stát měděného pásu jižní Afriky, který se Zimbabwe sdílí mohutné Viktoriiny vodopády na řece Zambezi.",
+      "Vnitrozemský stát měděného pásu jižní Afriky, který se Zimbabwe sdílí mohutné Viktoriiny vodopády na řece Zambezi."
+    ],
+    "248": [
+      "16,6 mil.",
+      "Šonština, ndebelština, angličtina (+13)",
+      "Zimbabwské zlato (ZiG)",
+      "Mount Nyangani (2 592 m)",
+      "Pojmenováno podle středověkých kamenných ruin Velkého Zimbabwe — sdílí Viktoriiny vodopády a má 16 úředních jazyků (rekord!).",
+      "Pojmenováno podle středověkých kamenných ruin Velkého Zimbabwe — sdílí Viktoriiny vodopády a má 16 úředních jazyků (rekord!)."
+    ],
+    "002": [
+      "30,6 tis.",
+      "Švédština",
+      "Euro (EUR)",
+      "Orrdalsklint (129 m)",
+      "Demilitarizované švédskojazyčné autonomní souostroví více než 6 700 ostrovů patřící Finsku v Baltském moři.",
+      "Demilitarizované švédskojazyčné autonomní souostroví více než 6 700 ostrovů patřící Finsku v Baltském moři."
+    ],
+    "005": [
+      "47,5 tis.",
+      "Samojština, angličtina",
+      "Americký dolar (USD)",
+      "Lata (966 m)",
+      "Jediné obydlené území USA na jižní polokouli, proslulé mimořádným počtem hráčů v americké lize NFL.",
+      "Jediné obydlené území USA na jižní polokouli, proslulé mimořádným počtem hráčů v americké lize NFL."
+    ],
+    "008": [
+      "15,9 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Crocus (73 m)",
+      "Plochý britský korálový ostrov v Karibiku lemovaný 33 plážemi s bílým pískem — jeho jméno znamená španělsky „úhoř“.",
+      "Plochý britský korálový ostrov v Karibiku lemovaný 33 plážemi s bílým pískem — jeho jméno znamená španělsky „úhoř“."
+    ],
+    "012": [
+      "108 tis.",
+      "Nizozemština, papiamento",
+      "Arubský florin (AWG)",
+      "Mount Jamanota (188 m)",
+      "Nejzápadnější z nizozemských ostrovů ABC ležící mimo pás hurikánů, proslulý stromy divi-divi ohnutými pasáty.",
+      "Nejzápadnější z nizozemských ostrovů ABC ležící mimo pás hurikánů, proslulý stromy divi-divi ohnutými pasáty."
+    ],
+    "024": [
+      "64,6 tis.",
+      "Angličtina",
+      "Bermudský dolar (BMD)",
+      "Town (79 m)",
+      "Subtropické britské souostroví v severním Atlantiku proslulé růžovými plážemi, bílými střechami a Bermudským trojúhelníkem.",
+      "Subtropické britské souostroví v severním Atlantiku proslulé růžovými plážemi, bílými střechami a Bermudským trojúhelníkem."
+    ],
+    "027": [
+      "30,4 tis.",
+      "Nizozemština, papiamento, angličtina",
+      "Americký dolar (USD)",
+      "Mount Scenery (887 m)",
+      "Tři zvláštní obce Nizozemska — Bonaire, Svatý Eustach a Saba s nejvyšší sopkou celého království.",
+      "Tři zvláštní obce Nizozemska — Bonaire, Svatý Eustach a Saba s nejvyšší sopkou celého království."
+    ],
+    "030": [
+      "0 (neobydleno)",
+      "Norština (úř.)",
+      "Norská koruna (NOK)",
+      "Olavtoppen (780 m)",
+      "Nejosamělejší neobydlený sopečný ostrov na Zemi — z 93 % zaledněné norské území v jižním Atlantiku.",
+      "Nejosamělejší neobydlený sopečný ostrov na Zemi — z 93 % zaledněné norské území v jižním Atlantiku."
+    ],
+    "032": [
+      "~3 tis. (vojáci)",
+      "Angličtina",
+      "Dolar / libra (USD/GBP)",
+      "Diego Garcia (15 m)",
+      "Atoly Čagoského souostroví v Indickém oceánu se strategickou vojenskou základnou Diego Garcia.",
+      "Atoly Čagoského souostroví v Indickém oceánu se strategickou vojenskou základnou Diego Garcia."
+    ],
+    "041": [
+      "84,7 tis.",
+      "Angličtina",
+      "Dolar Kajmanských ostrovů (KYD)",
+      "The Bluff (43 m)",
+      "Tři nízké karibské ostrovy proslulé jako významné finanční centrum a křišťálovými písčinami Stingray City.",
+      "Tři nízké karibské ostrovy proslulé jako významné finanční centrum a křišťálovými písčinami Stingray City."
+    ],
+    "046": [
+      "1,7 tis.",
+      "Angličtina, čínština, malajština",
+      "Australský dolar (AUD)",
+      "Murray (361 m)",
+      "Australský ostrov v Indickém oceánu blíže Jávě než Perthu, proslulý každoroční migrací přes 50 milionů červených krabů.",
+      "Australský ostrov v Indickém oceánu blíže Jávě než Perthu, proslulý každoroční migrací přes 50 milionů červených krabů."
+    ],
+    "047": [
+      "590",
+      "Malajština, angličtina",
+      "Australský dolar (AUD)",
+      "Jižní ostrov (5 m)",
+      "Dva nízké australské korálové atoly v Indickém oceánu s 27 ostrůvky obývanými převážně Kokosovými Malajci.",
+      "Dva nízké australské korálové atoly v Indickém oceánu s 27 ostrůvky obývanými převážně Kokosovými Malajci."
+    ],
+    "057": [
+      "155 tis.",
+      "Nizozemština, papiamento, angličtina",
+      "Karibský gulden (XCG)",
+      "Christoffelberg (372 m)",
+      "Největší z nizozemských ostrovů ABC — proslulý pastelovým nábřežím Willemstadu a modrým likérem curaçao.",
+      "Největší z nizozemských ostrovů ABC — proslulý pastelovým nábřežím Willemstadu a modrým likérem curaçao."
+    ],
+    "072": [
+      "3,7 tis.",
+      "Angličtina",
+      "Falklandská libra (FKP)",
+      "Mount Usborne (705 m)",
+      "Větrné jihoatlantické souostroví u Patagonie, kde ovce a pět druhů tučňáků mnohonásobně převyšují počet obyvatel.",
+      "Větrné jihoatlantické souostroví u Patagonie, kde ovce a pět druhů tučňáků mnohonásobně převyšují počet obyvatel."
+    ],
+    "073": [
+      "54,8 tis.",
+      "Faerština, dánština",
+      "Faerská koruna (DKK)",
+      "Slættaratindur (880 m)",
+      "18 sopečných ostrovů mezi Islandem a Norskem propojených podmořskými tunely včetně prvního podmořského kruhového objezdu.",
+      "18 sopečných ostrovů mezi Islandem a Norskem propojených podmořskými tunely včetně prvního podmořského kruhového objezdu."
+    ],
+    "077": [
+      "308 tis.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Bellevue de l'Inini (851 m)",
+      "Francouzské zámořské území v Jižní Americe z 95 % pokryté amazonským pralesem, sídlo evropského kosmodromu Kourou.",
+      "Francouzské zámořské území v Jižní Americe z 95 % pokryté amazonským pralesem, sídlo evropského kosmodromu Kourou."
+    ],
+    "078": [
+      "281 tis.",
+      "Francouzština, tahitština",
+      "CFP frank (XPF)",
+      "Mont Orohena (2 241 m)",
+      "118 ostrovů jižního Pacifiku — včetně Tahiti a Bora Bora — rozesetých na oceánské ploše velké jako západní Evropa.",
+      "118 ostrovů jižního Pacifiku — včetně Tahiti a Bora Bora — rozesetých na oceánské ploše velké jako západní Evropa."
+    ],
+    "079": [
+      "~200 (střídavě)",
+      "Francouzština",
+      "Euro (EUR)",
+      "Mont Ross (1 850 m)",
+      "Francouzské subantarktické ostrovy v Indickém oceánu (Kergueleny, Crozetovy ostrovy) bez stálých obyvatel — jen vědci a tučňáci.",
+      "Francouzské subantarktické ostrovy v Indickém oceánu (Kergueleny, Crozetovy ostrovy) bez stálých obyvatel — jen vědci a tučňáci."
+    ],
+    "085": [
+      "34 tis.",
+      "Angličtina, llanito",
+      "Gibraltarská libra (GIP)",
+      "Gibraltarská skála (426 m)",
+      "Malý britský poloostrov střežící 14 km široký průliv mezi Evropou a Afrikou — domov jediných divokých makaků v Evropě.",
+      "Malý britský poloostrov střežící 14 km široký průliv mezi Evropou a Afrikou — domov jediných divokých makaků v Evropě."
+    ],
+    "087": [
+      "56,8 tis.",
+      "Grónština, dánština",
+      "Dánská koruna (DKK)",
+      "Gunnbjørn Fjeld (3 694 m)",
+      "Největší ostrov světa (autonomní území Dánska) z 80 % pohřbený pod ledovcovým příkrovem silným až 3 km.",
+      "Největší ostrov světa (autonomní území Dánska) z 80 % pohřbený pod ledovcovým příkrovem silným až 3 km."
+    ],
+    "089": [
+      "378 tis.",
+      "Francouzština, antilská kreolština",
+      "Euro (EUR)",
+      "La Grande Soufrière (1 467 m)",
+      "Francouzské karibské souostroví ve tvaru motýla složené ze sopečného Basse-Terre a vápencového Grande-Terre.",
+      "Francouzské karibské souostroví ve tvaru motýla složené ze sopečného Basse-Terre a vápencového Grande-Terre."
+    ],
+    "090": [
+      "168 tis.",
+      "Angličtina, čamorština",
+      "Americký dolar (USD)",
+      "Mount Lamlam (406 m)",
+      "Nejzápadnější území USA v Mikronésii („Kde začíná americký den“) hned vedle 11 km hlubokého Marianského příkopu.",
+      "Nejzápadnější území USA v Mikronésii („Kde začíná americký den“) hned vedle 11 km hlubokého Marianského příkopu."
+    ],
+    "092": [
+      "64,5 tis.",
+      "Angličtina, guernseyský dialekt",
+      "Guernseyská libra (GGP)",
+      "Le Moulin, Sark (114 m)",
+      "Britská korunní dependence u Normandie, kde Victor Hugo napsal Bídníky; zahrnuje i ostrovy Sark a Alderney.",
+      "Britská korunní dependence u Normandie, kde Victor Hugo napsal Bídníky; zahrnuje i ostrovy Sark a Alderney."
+    ],
+    "097": [
+      "0 (neobydleno)",
+      "Angličtina (úř.)",
+      "Australský dolar (AUD)",
+      "Mawson Peak (2 745 m)",
+      "Zaledněné subantarktické australské sopečné ostrovy — Mawson Peak je nejvyšší činnou sopkou Austrálie.",
+      "Zaledněné subantarktické australské sopečné ostrovy — Mawson Peak je nejvyšší činnou sopkou Austrálie."
+    ],
+    "100": [
+      "7,53 mil.",
+      "Kantonština, angličtina, mandarínština",
+      "Hongkongský dolar (HKD)",
+      "Tai Mo Shan (957 m)",
+      "Zvláštní správní oblast Číny s nejhustším panoramatem mrakodrapů na světě kolem přístavu Victoria Harbour.",
+      "Zvláštní správní oblast Číny s nejhustším panoramatem mrakodrapů na světě kolem přístavu Victoria Harbour."
+    ],
+    "108": [
+      "84,5 tis.",
+      "Angličtina, manština",
+      "Manská libra (IMP)",
+      "Snaefell (621 m)",
+      "Samosprávný ostrov v Irském moři známý vlajkou s trojnožkou (triskelion), tisíciletým parlamentem Tynwald a závody TT.",
+      "Samosprávný ostrov v Irském moři známý vlajkou s trojnožkou (triskelion), tisíciletým parlamentem Tynwald a závody TT."
+    ],
+    "113": [
+      "103 tis.",
+      "Angličtina, francouzština",
+      "Jerseyská libra (JEP)",
+      "Les Platons (136 m)",
+      "Největší z Normanských ostrovů jen 22 km od Francie — dal jméno státu New Jersey, žerzejové látce i slavnému skotu.",
+      "Největší z Normanských ostrovů jen 22 km od Francie — dal jméno státu New Jersey, žerzejové látce i slavnému skotu."
+    ],
+    "118": [
+      "1,59 mil.",
+      "Albánština, srbština",
+      "Euro (EUR)",
+      "Velika Rudoka (2 658 m)",
+      "Vnitrozemská balkánská republika nezávislá od roku 2008; používá euro a na vlajce zobrazuje zlatou mapu svého území.",
+      "Vnitrozemská balkánská republika nezávislá od roku 2008; používá euro a na vlajce zobrazuje zlatou mapu svého území."
+    ],
+    "130": [
+      "687 tis.",
+      "Kantonština, portugalština, mandarínština",
+      "Macajská pataca (MOP)",
+      "Alto de Coloane (172 m)",
+      "Nejhustěji osídlené území planety — bývalá portugalská enkláva v Číně spojující iberská náměstí s obřími kasiny.",
+      "Nejhustěji osídlené území planety — bývalá portugalská enkláva v Číně spojující iberská náměstí s obřími kasiny."
+    ],
+    "138": [
+      "355 tis.",
+      "Francouzština, martinická kreolština",
+      "Euro (EUR)",
+      "Mount Pelée (1 397 m)",
+      "Sopečný francouzský karibský „Ostrov květin“ pod horou Mont Pelée, jejíž erupce roku 1902 zničila Saint-Pierre.",
+      "Sopečný francouzský karibský „Ostrov květin“ pod horou Mont Pelée, jejíž erupce roku 1902 zničila Saint-Pierre."
+    ],
+    "141": [
+      "321 tis.",
+      "Francouzština, šimaore",
+      "Euro (EUR)",
+      "Mont Bénara (660 m)",
+      "Francouzský zámořský departement v Komorském souostroví obklopený jednou z největších dvojitých korálových lagun světa.",
+      "Francouzský zámořský departement v Komorském souostroví obklopený jednou z největších dvojitých korálových lagun světa."
+    ],
+    "148": [
+      "4,4 tis.",
+      "Angličtina",
+      "Východokaribský dolar (XCD)",
+      "Chances Peak (915 m)",
+      "Karibský „Smaragdový ostrov“, jehož původní metropoli Plymouth pohřbila v letech 1995–1997 sopka Soufrière Hills.",
+      "Karibský „Smaragdový ostrov“, jehož původní metropoli Plymouth pohřbila v letech 1995–1997 sopka Soufrière Hills."
+    ],
+    "156": [
+      "268 tis.",
+      "Francouzština",
+      "CFP frank (XPF)",
+      "Mont Panié (1 628 m)",
+      "Francouzské melanéské souostroví s asi 25 % světových zásob niklu a největší uzavřenou korálovou lagunou na Zemi.",
+      "Francouzské melanéské souostroví s asi 25 % světových zásob niklu a největší uzavřenou korálovou lagunou na Zemi."
+    ],
+    "161": [
+      "1,7 tis.",
+      "Niueština, angličtina",
+      "Novozélandský dolar (NZD)",
+      "Mutalau (68 m)",
+      "Samosprávný vyzdvižený korálový atol („Skála Polynésie“) ve volném sdružení s Novým Zélandem — první stát tmavé oblohy.",
+      "Samosprávný vyzdvižený korálový atol („Skála Polynésie“) ve volném sdružení s Novým Zélandem — první stát tmavé oblohy."
+    ],
+    "162": [
+      "2,2 tis.",
+      "Angličtina, norfolčtina",
+      "Australský dolar (AUD)",
+      "Mount Bates (319 m)",
+      "Zelený australský ostrov v jižním Pacifiku proslulý blahočety a potomky vzbouřenců z lodi Bounty.",
+      "Zelený australský ostrov v jižním Pacifiku proslulý blahočety a potomky vzbouřenců z lodi Bounty."
+    ],
+    "165": [
+      "47,3 tis.",
+      "Angličtina, čamorština, karolínština",
+      "Americký dolar (USD)",
+      "Agrihan (965 m)",
+      "14 sopečných ostrovů USA v Mikronésii severně od Guamu (včetně Saipanu a Tinianu), dějiště klíčových bitev 2. sv. války.",
+      "14 sopečných ostrovů USA v Mikronésii severně od Guamu (včetně Saipanu a Tinianu), dějiště klíčových bitev 2. sv. války."
+    ],
+    "170": [
+      "5,48 mil.",
+      "Arabština",
+      "Šekel / dinár / libra (ILS/JOD/EGP)",
+      "Mount Nabi Yunis (1 030 m)",
+      "Částečně uznaný pozorovatelský stát OSN (Západní břeh a Pásmo Gazy) s historickými místy v Jeruzalémě, Betlémě a Jerichu.",
+      "Částečně uznaný pozorovatelský stát OSN (Západní břeh a Pásmo Gazy) s historickými místy v Jeruzalémě, Betlémě a Jerichu."
+    ],
+    "176": [
+      "~35",
+      "Angličtina, pitcairnština",
+      "Novozélandský dolar (NZD)",
+      "Pawala Valley Ridge (347 m)",
+      "Nejméně lidnaté území na Zemi — čtyři odlehlé sopečné ostrovy v jižním Pacifiku osídlené vzbouřenci z Bounty roku 1790.",
+      "Nejméně lidnaté území na Zemi — čtyři odlehlé sopečné ostrovy v jižním Pacifiku osídlené vzbouřenci z Bounty roku 1790."
+    ],
+    "179": [
+      "3,20 mil.",
+      "Španělština, angličtina",
+      "Americký dolar (USD)",
+      "Cerro de Punta (1 338 m)",
+      "Karibské přidružené území USA proslulé pevnostmi Starého San Juanu, pralesem El Yunque a bioluminiscenčními zátokami.",
+      "Karibské přidružené území USA proslulé pevnostmi Starého San Juanu, pralesem El Yunque a bioluminiscenčními zátokami."
+    ],
+    "181": [
+      "23,4 mil.",
+      "Mandarínština",
+      "Nový tchajwanský dolar (TWD)",
+      "Yu Shan (3 952 m)",
+      "Hornatá východoasijská demokracie vyrábějící přes 60 % světových polovodičů (a přes 90 % těch nejpokročilejších).",
+      "Hornatá východoasijská demokracie vyrábějící přes 60 % světových polovodičů (a přes 90 % těch nejpokročilejších)."
+    ],
+    "182": [
+      "885 tis.",
+      "Francouzština, réunionská kreolština",
+      "Euro (EUR)",
+      "Piton des Neiges (3 070 m)",
+      "Dramatický francouzský sopečný ostrov východně od Madagaskaru s vulkánem Piton de la Fournaise.",
+      "Dramatický francouzský sopečný ostrov východně od Madagaskaru s vulkánem Piton de la Fournaise."
+    ],
+    "186": [
+      "10,6 tis.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Morne du Vitet (286 m)",
+      "Malý luxusní francouzský karibský ostrov, který téměř sto let patřil Švédsku — dodnes to připomíná metropole Gustavia.",
+      "Malý luxusní francouzský karibský ostrov, který téměř sto let patřil Švédsku — dodnes to připomíná metropole Gustavia."
+    ],
+    "187": [
+      "5,6 tis.",
+      "Angličtina",
+      "Svatohelenská libra (SHP)",
+      "Queen Mary's Peak (2 062 m)",
+      "Tři odlehlé britské ostrovy jižního Atlantiku: Napoleonův exil Svatá Helena, Ascension a Tristan da Cunha.",
+      "Tři odlehlé britské ostrovy jižního Atlantiku: Napoleonův exil Svatá Helena, Ascension a Tristan da Cunha."
+    ],
+    "190": [
+      "5,8 tis.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Morne de la Grande Montagne (240 m)",
+      "Poslední pozůstatek Nové Francie v Severní Americe — malé francouzské souostroví jen 25 km od kanadského Newfoundlandu.",
+      "Poslední pozůstatek Nové Francie v Severní Americe — malé francouzské souostroví jen 25 km od kanadského Newfoundlandu."
+    ],
+    "192": [
+      "31,5 tis.",
+      "Francouzština",
+      "Euro (EUR)",
+      "Pic Paradis (424 m)",
+      "Severní francouzská polovina nejmenšího obydleného mořského ostrova rozděleného mezi dva evropské státy (Francii a Nizozemsko).",
+      "Severní francouzská polovina nejmenšího obydleného mořského ostrova rozděleného mezi dva evropské státy (Francii a Nizozemsko)."
+    ],
+    "202": [
+      "43,3 tis.",
+      "Nizozemština, angličtina",
+      "Karibský gulden (XCG)",
+      "Sentry (341 m)",
+      "Jižní nizozemská polovina ostrova Svatý Martin, proslulá pláží Maho, kde letadla přistávají jen pár metrů nad hlavami lidí.",
+      "Jižní nizozemská polovina ostrova Svatý Martin, proslulá pláží Maho, kde letadla přistávají jen pár metrů nad hlavami lidí."
+    ],
+    "208": [
+      "~30 (sezónně)",
+      "Angličtina",
+      "Falklandská libra (FKP)",
+      "Mount Paget (2 934 m)",
+      "Zaledněné subantarktické britské souostroví — místo posledního odpočinku Ernesta Shackletona a domov milionů tučňáků.",
+      "Zaledněné subantarktické britské souostroví — místo posledního odpočinku Ernesta Shackletona a domov milionů tučňáků."
+    ],
+    "215": [
+      "2,6 tis.",
+      "Norština",
+      "Norská koruna (NOK)",
+      "Newtontoppen (1 713 m)",
+      "Vysokoarktické norské souostroví, kde lední medvědi přečíslují lidi — sídlo Globálního úložiště semen v permafrostu.",
+      "Vysokoarktické norské souostroví, kde lední medvědi přečíslují lidi — sídlo Globálního úložiště semen v permafrostu."
+    ],
+    "224": [
+      "1,9 tis.",
+      "Tokelauština, angličtina",
+      "Novozélandský dolar (NZD)",
+      "Okraj atolu (5 m)",
+      "Tři odlehlé novozélandské atoly bez letiště a přístavu, proslulé provozem na solární energii a internetovou doménou .tk.",
+      "Tři odlehlé novozélandské atoly bez letiště a přístavu, proslulé provozem na solární energii a internetovou doménou .tk."
+    ],
+    "230": [
+      "46,5 tis.",
+      "Angličtina",
+      "Americký dolar (USD)",
+      "Blue Hills (49 m)",
+      "40 nízkých korálových ostrovů jihovýchodně od Baham proslulých tyrkysovými útesy zátoky Grace Bay a ostrovem Providenciales.",
+      "40 nízkých korálových ostrovů jihovýchodně od Baham proslulých tyrkysovými útesy zátoky Grace Bay a ostrovem Providenciales."
+    ],
+    "236": [
+      "87,1 tis.",
+      "Angličtina",
+      "Americký dolar (USD)",
+      "Crown (474 m)",
+      "Tři hlavní karibské ostrovy (St. Thomas, St. John, St. Croix) koupené USA od Dánska roku 1917 — jediné území USA s jízdou vlevo.",
+      "Tři hlavní karibské ostrovy (St. Thomas, St. John, St. Croix) koupené USA od Dánska roku 1917 — jediné území USA s jízdou vlevo."
+    ],
+    "243": [
+      "31,5 tis.",
+      "Angličtina",
+      "Americký dolar (USD)",
+      "Mount Sage (521 m)",
+      "Přes 60 britských karibských ostrovů kolem Tortoly a Virgin Gordy — jachtařský ráj proslulý žulovými balvany The Baths.",
+      "Přes 60 britských karibských ostrovů kolem Tortoly a Virgin Gordy — jachtařský ráj proslulý žulovými balvany The Baths."
+    ],
+    "244": [
+      "11,2 tis.",
+      "Francouzština, wallisština, futunština",
+      "CFP frank (XPF)",
+      "Mont Puke (524 m)",
+      "Odlehlé francouzské polynéské území tří tradičních království mezi Fidži a Samoou.",
+      "Odlehlé francouzské polynéské území tří tradičních království mezi Fidži a Samoou."
+    ],
+    "245": [
+      "590 tis.",
+      "Arabština, španělština",
+      "Marocký dirham (MAD)",
+      "Nepojmenovaný vrchol (805 m)",
+      "Řídce osídlené atlantické území Sahary sporné mezi Marokem a Saharskou arabskou demokratickou republikou, bohaté na fosfáty.",
+      "Řídce osídlené atlantické území Sahary sporné mezi Marokem a Saharskou arabskou demokratickou republikou, bohaté na fosfáty."
+    ]
+  },
+  "countries_meta": {
+    "001": [
+      "Afghánistán",
+      "Kábul"
+    ],
+    "002": [
+      "Alandy",
+      "Mariehamn"
+    ],
+    "003": [
+      "Albánie",
+      "Tirana"
+    ],
+    "004": [
+      "Alžírsko",
+      "Alžír"
+    ],
+    "005": [
+      "Americká Samoa",
+      "Pago Pago"
+    ],
+    "006": [
+      "Andorra",
+      "Andorra la Vella"
+    ],
+    "007": [
+      "Angola",
+      "Luanda"
+    ],
+    "008": [
+      "Anguilla",
+      "The Valley"
+    ],
+    "009": [
+      "Antigua a Barbuda",
+      "Saint John’s"
+    ],
+    "010": [
+      "Argentina",
+      "Buenos Aires"
+    ],
+    "011": [
+      "Arménie",
+      "Jerevan"
+    ],
+    "012": [
+      "Aruba",
+      "Oranjestad"
+    ],
+    "013": [
+      "Austrálie",
+      "Canberra"
+    ],
+    "014": [
+      "Rakousko",
+      "Vídeň"
+    ],
+    "015": [
+      "Ázerbájdžán",
+      "Baku"
+    ],
+    "016": [
+      "Bahamy",
+      "Nassau"
+    ],
+    "017": [
+      "Bahrajn",
+      "Manama"
+    ],
+    "018": [
+      "Bangladéš",
+      "Dháka"
+    ],
+    "019": [
+      "Barbados",
+      "Bridgetown"
+    ],
+    "020": [
+      "Bělorusko",
+      "Minsk"
+    ],
+    "021": [
+      "Belgie",
+      "Brusel"
+    ],
+    "022": [
+      "Belize",
+      "Belmopan"
+    ],
+    "023": [
+      "Benin",
+      "Porto-Novo"
+    ],
+    "024": [
+      "Bermudy",
+      "Hamilton"
+    ],
+    "025": [
+      "Bhútán",
+      "Thimphu"
+    ],
+    "026": [
+      "Bolívie",
+      "Sucre"
+    ],
+    "027": [
+      "Karibské Nizozemsko",
+      "Kralendijk"
+    ],
+    "028": [
+      "Bosna a Hercegovina",
+      "Sarajevo"
+    ],
+    "029": [
+      "Botswana",
+      "Gaborone"
+    ],
+    "030": [
+      "Bouvetův ostrov",
+      "Oslo"
+    ],
+    "031": [
+      "Brazílie",
+      "Brasília"
+    ],
+    "032": [
+      "Britské indickooceánské území",
+      "Londýn"
+    ],
+    "033": [
+      "Brunej",
+      "Bandar Seri Begawan"
+    ],
+    "034": [
+      "Bulharsko",
+      "Sofie"
+    ],
+    "035": [
+      "Burkina Faso",
+      "Ouagadougou"
+    ],
+    "036": [
+      "Burundi",
+      "Gitega"
+    ],
+    "037": [
+      "Kapverdy",
+      "Praia"
+    ],
+    "038": [
+      "Kambodža",
+      "Phnom Penh"
+    ],
+    "039": [
+      "Kamerun",
+      "Yaoundé"
+    ],
+    "040": [
+      "Kanada",
+      "Ottawa"
+    ],
+    "041": [
+      "Kajmanské ostrovy",
+      "George Town"
+    ],
+    "042": [
+      "Středoafrická republika",
+      "Bangui"
+    ],
+    "043": [
+      "Čad",
+      "N’Djamena"
+    ],
+    "044": [
+      "Chile",
+      "Santiago de Chile"
+    ],
+    "045": [
+      "Čína",
+      "Peking"
+    ],
+    "046": [
+      "Vánoční ostrov",
+      "Flying Fish Cove"
+    ],
+    "047": [
+      "Kokosové ostrovy",
+      "West Island"
+    ],
+    "048": [
+      "Kolumbie",
+      "Bogotá"
+    ],
+    "049": [
+      "Komory",
+      "Moroni"
+    ],
+    "050": [
+      "Demokratická republika Kongo",
+      "Kinshasa"
+    ],
+    "051": [
+      "Konžská republika",
+      "Brazzaville"
+    ],
+    "052": [
+      "Cookovy ostrovy",
+      "Avarua"
+    ],
+    "053": [
+      "Kostarika",
+      "San José"
+    ],
+    "054": [
+      "Pobřeží slonoviny",
+      "Yamoussoukro"
+    ],
+    "055": [
+      "Chorvatsko",
+      "Záhřeb"
+    ],
+    "056": [
+      "Kuba",
+      "Havana"
+    ],
+    "057": [
+      "Curaçao",
+      "Willemstad"
+    ],
+    "058": [
+      "Kypr",
+      "Nikósie"
+    ],
+    "059": [
+      "Česko (Česká republika)",
+      "Praha"
+    ],
+    "060": [
+      "Dánsko",
+      "Kodaň"
+    ],
+    "061": [
+      "Džibutsko",
+      "Džibuti"
+    ],
+    "062": [
+      "Dominika",
+      "Roseau"
+    ],
+    "063": [
+      "Dominikánská republika",
+      "Santo Domingo"
+    ],
+    "064": [
+      "Ekvádor",
+      "Quito"
+    ],
+    "065": [
+      "Egypt",
+      "Káhira"
+    ],
+    "066": [
+      "Salvador",
+      "San Salvador"
+    ],
+    "067": [
+      "Rovníková Guinea",
+      "Ciudad de la Paz"
+    ],
+    "068": [
+      "Eritrea",
+      "Asmara"
+    ],
+    "069": [
+      "Estonsko",
+      "Tallinn"
+    ],
+    "070": [
+      "Eswatini (Svazijsko)",
+      "Mbabane"
+    ],
+    "071": [
+      "Etiopie",
+      "Addis Abeba"
+    ],
+    "072": [
+      "Falklandy",
+      "Stanley"
+    ],
+    "073": [
+      "Faerské ostrovy",
+      "Tórshavn"
+    ],
+    "074": [
+      "Fidži",
+      "Suva"
+    ],
+    "075": [
+      "Finsko",
+      "Helsinki"
+    ],
+    "076": [
+      "Francie",
+      "Paříž"
+    ],
+    "077": [
+      "Francouzská Guyana",
+      "Cayenne"
+    ],
+    "078": [
+      "Francouzská Polynésie",
+      "Papeete"
+    ],
+    "079": [
+      "Francouzská jižní a antarktická území",
+      "Saint Pierre"
+    ],
+    "080": [
+      "Gabon",
+      "Libreville"
+    ],
+    "081": [
+      "Gambie",
+      "Banjul"
+    ],
+    "082": [
+      "Gruzie",
+      "Tbilisi"
+    ],
+    "083": [
+      "Německo",
+      "Berlín"
+    ],
+    "084": [
+      "Ghana",
+      "Accra"
+    ],
+    "085": [
+      "Gibraltar",
+      "Gibraltar"
+    ],
+    "086": [
+      "Řecko",
+      "Athény"
+    ],
+    "087": [
+      "Grónsko",
+      "Nuuk"
+    ],
+    "088": [
+      "Grenada",
+      "St. George’s"
+    ],
+    "089": [
+      "Guadeloupe",
+      "Basse-Terre"
+    ],
+    "090": [
+      "Guam",
+      "Hagåtña"
+    ],
+    "091": [
+      "Guatemala",
+      "Ciudad de Guatemala"
+    ],
+    "092": [
+      "Guernsey",
+      "St. Peter Port"
+    ],
+    "093": [
+      "Guinea",
+      "Conakry"
+    ],
+    "094": [
+      "Guinea-Bissau",
+      "Bissau"
+    ],
+    "095": [
+      "Guyana",
+      "Georgetown"
+    ],
+    "096": [
+      "Haiti",
+      "Port-au-Prince"
+    ],
+    "097": [
+      "Heardův ostrov a McDonaldovy ostrovy",
+      "Canberra"
+    ],
+    "098": [
+      "Vatikán",
+      "Vatikán"
+    ],
+    "099": [
+      "Honduras",
+      "Tegucigalpa"
+    ],
+    "100": [
+      "Hongkong",
+      "Hongkong"
+    ],
+    "101": [
+      "Maďarsko",
+      "Budapešť"
+    ],
+    "102": [
+      "Island",
+      "Reykjavík"
+    ],
+    "103": [
+      "Indie",
+      "Nové Dillí"
+    ],
+    "104": [
+      "Indonésie",
+      "Jakarta"
+    ],
+    "105": [
+      "Írán",
+      "Teherán"
+    ],
+    "106": [
+      "Irák",
+      "Bagdád"
+    ],
+    "107": [
+      "Irsko",
+      "Dublin"
+    ],
+    "108": [
+      "Ostrov Man",
+      "Douglas"
+    ],
+    "109": [
+      "Izrael",
+      "Jeruzalém"
+    ],
+    "110": [
+      "Itálie",
+      "Řím"
+    ],
+    "111": [
+      "Jamajka",
+      "Kingston"
+    ],
+    "112": [
+      "Japonsko",
+      "Tokio"
+    ],
+    "113": [
+      "Jersey",
+      "Saint Helier"
+    ],
+    "114": [
+      "Jordánsko",
+      "Ammán"
+    ],
+    "115": [
+      "Kazachstán",
+      "Astana"
+    ],
+    "116": [
+      "Keňa",
+      "Nairobi"
+    ],
+    "117": [
+      "Kiribati",
+      "South Tarawa"
+    ],
+    "118": [
+      "Kosovo",
+      "Pristina"
+    ],
+    "119": [
+      "Kuvajt",
+      "Kuvajt"
+    ],
+    "120": [
+      "Kyrgyzstán",
+      "Biškek"
+    ],
+    "121": [
+      "Laos",
+      "Vientiane"
+    ],
+    "122": [
+      "Lotyšsko",
+      "Riga"
+    ],
+    "123": [
+      "Libanon",
+      "Bejrút"
+    ],
+    "124": [
+      "Lesotho",
+      "Maseru"
+    ],
+    "125": [
+      "Libérie",
+      "Monrovia"
+    ],
+    "126": [
+      "Libye",
+      "Tripolis"
+    ],
+    "127": [
+      "Lichtenštejnsko",
+      "Vaduz"
+    ],
+    "128": [
+      "Litva",
+      "Vilnius"
+    ],
+    "129": [
+      "Lucembursko",
+      "Lucemburk"
+    ],
+    "130": [
+      "Macao",
+      "Macao"
+    ],
+    "131": [
+      "Madagaskar",
+      "Antananarivo"
+    ],
+    "132": [
+      "Malawi",
+      "Lilongwe"
+    ],
+    "133": [
+      "Malajsie",
+      "Kuala Lumpur"
+    ],
+    "134": [
+      "Maledivy",
+      "Malé"
+    ],
+    "135": [
+      "Mali",
+      "Bamako"
+    ],
+    "136": [
+      "Malta",
+      "Valletta"
+    ],
+    "137": [
+      "Marshallovy ostrovy",
+      "Majuro"
+    ],
+    "138": [
+      "Martinik",
+      "Fort-de-France"
+    ],
+    "139": [
+      "Mauritánie",
+      "Nouakchott"
+    ],
+    "140": [
+      "Mauricius",
+      "Port Louis"
+    ],
+    "141": [
+      "Mayotte",
+      "Mamoudzou"
+    ],
+    "142": [
+      "Mexiko",
+      "Ciudad de México"
+    ],
+    "143": [
+      "Mikronésie",
+      "Palikir"
+    ],
+    "144": [
+      "Moldavsko",
+      "Kišiněv"
+    ],
+    "145": [
+      "Monako",
+      "Monako"
+    ],
+    "146": [
+      "Mongolsko",
+      "Ulánbátar"
+    ],
+    "147": [
+      "Černá Hora",
+      "Podgorica"
+    ],
+    "148": [
+      "Montserrat",
+      "Plymouth"
+    ],
+    "149": [
+      "Maroko",
+      "Rabat"
+    ],
+    "150": [
+      "Mosambik",
+      "Maputo"
+    ],
+    "151": [
+      "Myanmar (Barma)",
+      "Naypyidaw"
+    ],
+    "152": [
+      "Namibie",
+      "Windhoek"
+    ],
+    "153": [
+      "Nauru",
+      "Yaren"
+    ],
+    "154": [
+      "Nepál",
+      "Káthmándú"
+    ],
+    "155": [
+      "Nizozemsko",
+      "Amsterdam"
+    ],
+    "156": [
+      "Nová Kaledonie",
+      "Nouméa"
+    ],
+    "157": [
+      "Nový Zéland",
+      "Wellington"
+    ],
+    "158": [
+      "Nikaragua",
+      "Managua"
+    ],
+    "159": [
+      "Niger",
+      "Niamey"
+    ],
+    "160": [
+      "Nigérie",
+      "Abuja"
+    ],
+    "161": [
+      "Niue",
+      "Alofi"
+    ],
+    "162": [
+      "Norfolk",
+      "Kingston"
+    ],
+    "163": [
+      "Severní Korea",
+      "Pchjongjang"
+    ],
+    "164": [
+      "Severní Makedonie",
+      "Skopje"
+    ],
+    "165": [
+      "Severní Mariany",
+      "Saipan"
+    ],
+    "166": [
+      "Norsko",
+      "Oslo"
+    ],
+    "167": [
+      "Omán",
+      "Maskat"
+    ],
+    "168": [
+      "Pákistán",
+      "Islamabad"
+    ],
+    "169": [
+      "Palau",
+      "Ngerulmud"
+    ],
+    "170": [
+      "Palestina",
+      "Východní Jeruzalém"
+    ],
+    "171": [
+      "Panama",
+      "Ciudad de Panamá"
+    ],
+    "172": [
+      "Papua Nová Guinea",
+      "Port Moresby"
+    ],
+    "173": [
+      "Paraguay",
+      "Asunción"
+    ],
+    "174": [
+      "Peru",
+      "Lima"
+    ],
+    "175": [
+      "Filipíny",
+      "Manila"
+    ],
+    "176": [
+      "Pitcairnovy ostrovy",
+      "Adamstown"
+    ],
+    "177": [
+      "Polsko",
+      "Varšava"
+    ],
+    "178": [
+      "Portugalsko",
+      "Lisabon"
+    ],
+    "179": [
+      "Portoriko",
+      "San Juan"
+    ],
+    "180": [
+      "Katar",
+      "Dauhá"
+    ],
+    "181": [
+      "Tchaj-wan",
+      "Tchaj-pej"
+    ],
+    "182": [
+      "Réunion",
+      "Saint-Denis"
+    ],
+    "183": [
+      "Rumunsko",
+      "Bukurešť"
+    ],
+    "184": [
+      "Rusko",
+      "Moskva"
+    ],
+    "185": [
+      "Rwanda",
+      "Kigali"
+    ],
+    "186": [
+      "Svatý Bartoloměj",
+      "Gustavia"
+    ],
+    "187": [
+      "Svatá Helena, Ascension a Tristan da Cunha",
+      "Jamestown"
+    ],
+    "188": [
+      "Svatý Kryštof a Nevis",
+      "Basseterre"
+    ],
+    "189": [
+      "Svatá Lucie",
+      "Castries"
+    ],
+    "190": [
+      "Saint-Pierre a Miquelon",
+      "Saint-Pierre"
+    ],
+    "191": [
+      "Svatý Vincenc a Grenadiny",
+      "Kingstown"
+    ],
+    "192": [
+      "Svatý Martin (Francie)",
+      "Marigot"
+    ],
+    "193": [
+      "Samoa",
+      "Apia"
+    ],
+    "194": [
+      "San Marino",
+      "San Marino"
+    ],
+    "195": [
+      "Svatý Tomáš a Princův ostrov",
+      "São Tomé"
+    ],
+    "196": [
+      "Saúdská Arábie",
+      "Rijád"
+    ],
+    "197": [
+      "Senegal",
+      "Dakar"
+    ],
+    "198": [
+      "Srbsko",
+      "Bělehrad"
+    ],
+    "199": [
+      "Seychely",
+      "Victoria"
+    ],
+    "200": [
+      "Sierra Leone",
+      "Freetown"
+    ],
+    "201": [
+      "Singapur",
+      "Singapur"
+    ],
+    "202": [
+      "Svatý Martin (Nizozemsko)",
+      "Philipsburg"
+    ],
+    "203": [
+      "Slovensko",
+      "Bratislava"
+    ],
+    "204": [
+      "Slovinsko",
+      "Lublaň"
+    ],
+    "205": [
+      "Šalamounovy ostrovy",
+      "Honiara"
+    ],
+    "206": [
+      "Somálsko",
+      "Mogadišo"
+    ],
+    "207": [
+      "Jihoafrická republika",
+      "Pretoria"
+    ],
+    "208": [
+      "Jižní Georgie a Jižní Sandwichovy ostrovy",
+      "King Edward Point"
+    ],
+    "209": [
+      "Jižní Korea",
+      "Soul"
+    ],
+    "210": [
+      "Jižní Súdán",
+      "Juba"
+    ],
+    "211": [
+      "Španělsko",
+      "Madrid"
+    ],
+    "212": [
+      "Srí Lanka",
+      "Šrí Džajavardanapura Kotte"
+    ],
+    "213": [
+      "Súdán",
+      "Chartúm"
+    ],
+    "214": [
+      "Surinam",
+      "Paramaribo"
+    ],
+    "215": [
+      "Špicberky a Jan Mayen",
+      "Longyearbyen"
+    ],
+    "216": [
+      "Švédsko",
+      "Stockholm"
+    ],
+    "217": [
+      "Švýcarsko",
+      "Bern"
+    ],
+    "218": [
+      "Sýrie",
+      "Damašek"
+    ],
+    "219": [
+      "Tádžikistán",
+      "Dušanbe"
+    ],
+    "220": [
+      "Tanzanie",
+      "Dodoma"
+    ],
+    "221": [
+      "Thajsko",
+      "Bangkok"
+    ],
+    "222": [
+      "Východní Timor",
+      "Dili"
+    ],
+    "223": [
+      "Togo",
+      "Lomé"
+    ],
+    "224": [
+      "Tokelau",
+      "Fakaofo"
+    ],
+    "225": [
+      "Tonga",
+      "Nukuʻalofa"
+    ],
+    "226": [
+      "Trinidad a Tobago",
+      "Port of Spain"
+    ],
+    "227": [
+      "Tunisko",
+      "Tunis"
+    ],
+    "228": [
+      "Turecko",
+      "Ankara"
+    ],
+    "229": [
+      "Turkmenistán",
+      "Ašchabad"
+    ],
+    "230": [
+      "Turks a Caicos",
+      "Cockburn Town"
+    ],
+    "231": [
+      "Tuvalu",
+      "Funafuti"
+    ],
+    "232": [
+      "Uganda",
+      "Kampala"
+    ],
+    "233": [
+      "Ukrajina",
+      "Kyjev"
+    ],
+    "234": [
+      "Spojené arabské emiráty",
+      "Abú Zabí"
+    ],
+    "235": [
+      "Spojené království",
+      "Londýn"
+    ],
+    "236": [
+      "Americké Panenské ostrovy",
+      "Charlotte Amalie"
+    ],
+    "237": [
+      "Spojené státy americké",
+      "Washington, D.C."
+    ],
+    "238": [
+      "Uruguay",
+      "Montevideo"
+    ],
+    "239": [
+      "Uzbekistán",
+      "Taškent"
+    ],
+    "240": [
+      "Vanuatu",
+      "Port Vila"
+    ],
+    "241": [
+      "Venezuela",
+      "Caracas"
+    ],
+    "242": [
+      "Vietnam",
+      "Hanoj"
+    ],
+    "243": [
+      "Britské Panenské ostrovy",
+      "Road Town"
+    ],
+    "244": [
+      "Wallis a Futuna",
+      "Mata-Utu"
+    ],
+    "245": [
+      "Západní Sahara",
+      "El Aaiún"
+    ],
+    "246": [
+      "Jemen",
+      "San’á"
+    ],
+    "247": [
+      "Zambie",
+      "Lusaka"
+    ],
+    "248": [
+      "Zimbabwe",
+      "Harare"
+    ]
+  },
+  "landmarks_globe": {
+    "lm_001": [
+      "Bazilika svatého Petra",
+      "Vatikán"
+    ],
+    "lm_002": [
+      "Chrám Vasila Blaženého",
+      "Rudé náměstí, Moskva, Rusko"
+    ],
+    "lm_003": [
+      "Sagrada Família",
+      "Barcelona, Španělsko"
+    ],
+    "lm_004": [
+      "Hagia Sofia",
+      "Istanbul, Turecko"
+    ],
+    "lm_005": [
+      "Santa Maria del Fiore (Florentský dóm)",
+      "Florencie, Toskánsko, Itálie"
+    ],
+    "lm_006": [
+      "Katedrála v Pise",
+      "Pisa, Toskánsko, Itálie"
+    ],
+    "lm_007": [
+      "Bazilika svatého Marka",
+      "Benátky, Itálie"
+    ],
+    "lm_008": [
+      "Mešita-katedrála v Córdobě",
+      "Córdoba, Andalusie, Španělsko"
+    ],
+    "lm_009": [
+      "Katedrála Notre-Dame v Paříži",
+      "Paříž, Francie"
+    ],
+    "lm_010": [
+      "Bazilika Sacré-Cœur",
+      "Paříž, Francie"
+    ],
+    "lm_011": [
+      "Katedrála svatého Pavla (St Paul’s)",
+      "Londýn, Anglie, Spojené království"
+    ],
+    "lm_012": [
+      "Kolínský dóm",
+      "Kolín nad Rýnem, Severní Porýní-Vestfálsko, Německo"
+    ],
+    "lm_013": [
+      "Milánský dóm (Duomo)",
+      "Milán, Lombardie, Itálie"
+    ],
+    "lm_014": [
+      "Bazilika Panny Marie v Aparecidě",
+      "Aparecida, São Paulo, Brazílie"
+    ],
+    "lm_015": [
+      "Sevillská katedrála",
+      "Sevilla, Andalusie, Španělsko"
+    ],
+    "lm_016": [
+      "Katedrála svatého Jana Evangelisty",
+      "Manhattan, New York, USA"
+    ],
+    "lm_017": [
+      "Bazilika Panny Marie v Licheni",
+      "Licheń Stary, Velkopolsko, Polsko"
+    ],
+    "lm_018": [
+      "Liverpoolská katedrála",
+      "Liverpool, Anglie, Spojené království"
+    ],
+    "lm_019": [
+      "Bazilika Panny Marie Míru",
+      "Yamoussoukro, Pobřeží slonoviny"
+    ],
+    "lm_020": [
+      "Katedrála svatého Izáka",
+      "Petrohrad, Rusko"
+    ],
+    "lm_021": [
+      "Špýrský dóm",
+      "Špýr, Porýní-Falc, Německo"
+    ],
+    "lm_022": [
+      "Bazilika Nejsvětější Trojice",
+      "Fátima, Portugalsko"
+    ],
+    "lm_023": [
+      "Ulmský dóm (Ulmer Münster)",
+      "Ulm, Bádensko-Württembersko, Německo"
+    ],
+    "lm_024": [
+      "Lincolnská katedrála",
+      "Lincoln, Anglie, Spojené království"
+    ],
+    "lm_025": [
+      "Kostel svatého Olafa (Oleviste)",
+      "Tallinn, Estonsko"
+    ],
+    "lm_026": [
+      "Katedrála v Beauvais",
+      "Beauvais, Pikardie, Francie"
+    ],
+    "lm_027": [
+      "Kostel Panny Marie (Stralsund)",
+      "Stralsund, Meklenbursko-Přední Pomořansko, Německo"
+    ],
+    "lm_028": [
+      "Rouenská katedrála",
+      "Rouen, Normandie, Francie"
+    ],
+    "lm_029": [
+      "Štrasburská katedrála",
+      "Štrasburk, Alsasko, Francie"
+    ],
+    "lm_030": [
+      "Petropavlovská katedrála",
+      "Petrohrad, Rusko"
+    ],
+    "lm_031": [
+      "Salisburská katedrála",
+      "Salisbury, Anglie, Spojené království"
+    ],
+    "lm_032": [
+      "Kláštery Meteora",
+      "Thesalská nížina, Řecko"
+    ],
+    "lm_033": [
+      "Mont-Saint-Michel",
+      "Normandie, Francie"
+    ],
+    "lm_034": [
+      "Skalní kostely v Lalibele",
+      "Lalibela, Etiopie"
+    ],
+    "lm_035": [
+      "Skalní kostely v Ivanovu",
+      "Ivanovo, Bulharsko"
+    ],
+    "lm_036": [
+      "Rilský klášter",
+      "Pohoří Rila, Bulharsko"
+    ],
+    "lm_037": [
+      "Kostely míru",
+      "Svídnice a Javor, Polsko"
+    ],
+    "lm_038": [
+      "Klášter Sumela",
+      "Maçka, Trabzon, Turecko"
+    ],
+    "lm_039": [
+      "Kostel svatého Augustina v Paoay",
+      "Paoay, Ilocos Norte, Filipíny"
+    ],
+    "lm_040": [
+      "Sloupový kostel v Borgundu",
+      "Borgund, Norsko"
+    ],
+    "lm_041": [
+      "Klášter Chor Virap",
+      "Araratská provincie, Arménie"
+    ],
+    "lm_042": [
+      "Kostel Nejsvětější Trojice (Antarktida)",
+      "Ostrov krále Jiřího, Antarktida"
+    ],
+    "lm_043": [
+      "Klášter Skellig Michael",
+      "Ostrovy Skellig, hrabství Kerry, Irsko"
+    ],
+    "lm_044": [
+      "Bazilika San Vitale",
+      "Ravenna, Itálie"
+    ],
+    "lm_045": [
+      "Eufraziova bazilika",
+      "Poreč, Chorvatsko"
+    ],
+    "lm_046": [
+      "Chrám svaté Sofie (Veliký Novgorod)",
+      "Veliký Novgorod, Rusko"
+    ],
+    "lm_047": [
+      "Opatství svatého Štěpána (Abbaye aux Hommes)",
+      "Caen, Normandie, Francie"
+    ],
+    "lm_048": [
+      "Trevírský dóm",
+      "Trevír, Porýní-Falc, Německo"
+    ],
+    "lm_049": [
+      "Stará katedrála v Coimbře (Sé Velha)",
+      "Coimbra, Portugalsko"
+    ],
+    "lm_050": [
+      "Bazilika svaté Máří Magdalény (Vézelay)",
+      "Vézelay, Burgundsko, Francie"
+    ],
+    "lm_051": [
+      "Wormský dóm",
+      "Worms, Porýní-Falc, Německo"
+    ],
+    "lm_052": [
+      "Bazilika svatého Mikuláše",
+      "Bari, Apulie, Itálie"
+    ],
+    "lm_053": [
+      "Remešská katedrála",
+      "Remeš, Champagne, Francie"
+    ],
+    "lm_054": [
+      "Katedrála v Chartres",
+      "Chartres, Centre, Francie"
+    ],
+    "lm_055": [
+      "Bazilika Saint-Denis",
+      "Saint-Denis, Paříž, Francie"
+    ],
+    "lm_056": [
+      "Yorská katedrála (York Minster)",
+      "York, Severní Yorkshire, Spojené království"
+    ],
+    "lm_057": [
+      "Katedrála v Burgosu",
+      "Burgos, Kastilie a León, Španělsko"
+    ],
+    "lm_058": [
+      "Katedrála v Roskilde",
+      "Roskilde, Dánsko"
+    ],
+    "lm_059": [
+      "Katedrála svatého Štěpána (Stephansdom)",
+      "Vídeň, Rakousko"
+    ],
+    "lm_060": [
+      "Klášter Batalha",
+      "Batalha, střední Portugalsko"
+    ],
+    "lm_061": [
+      "Sainte-Chapelle",
+      "Palais de la Cité, Paříž, Francie"
+    ],
+    "lm_062": [
+      "Tempietto di Bramante",
+      "Řím, Itálie"
+    ],
+    "lm_063": [
+      "Santa Maria Novella",
+      "Florencie, Itálie"
+    ],
+    "lm_064": [
+      "Klášter El Escorial",
+      "San Lorenzo de El Escorial, u Madridu, Španělsko"
+    ],
+    "lm_065": [
+      "Nová katedrála v Salamance",
+      "Salamanca, Španělsko"
+    ],
+    "lm_066": [
+      "Katedrála svatého Jakuba",
+      "Šibenik, Chorvatsko"
+    ],
+    "lm_067": [
+      "Sixtinská kaple",
+      "Apoštolský palác, Vatikán"
+    ],
+    "lm_068": [
+      "Katedrála svaté Hedviky",
+      "Berlín, Německo"
+    ],
+    "lm_069": [
+      "Frauenkirche (Mnichov)",
+      "Mnichov, Bavorsko, Německo"
+    ],
+    "lm_070": [
+      "Frauenkirche (Drážďany)",
+      "Drážďany, Sasko, Německo"
+    ],
+    "lm_071": [
+      "Kostel Panny Marie (Lübeck)",
+      "Lübeck, Německo"
+    ],
+    "lm_072": [
+      "Palazzo Pubblico",
+      "Siena, Toskánsko, Itálie"
+    ],
+    "lm_073": [
+      "Staré muzeum (Altes Museum)",
+      "Berlín, Německo"
+    ],
+    "lm_074": [
+      "Pantheon",
+      "Řím, Itálie"
+    ],
+    "lm_075": [
+      "Burdž Chalífa",
+      "Dubaj, Spojené arabské emiráty"
+    ],
+    "lm_076": [
+      "Vila Savoye",
+      "Poissy, u Paříže, Francie"
+    ],
+    "lm_077": [
+      "Flatiron Building",
+      "Manhattan, New York, USA"
+    ],
+    "lm_078": [
+      "Guggenheimovo muzeum",
+      "Manhattan, New York, USA"
+    ],
+    "lm_079": [
+      "Fallingwater (Dům nad vodopádem)",
+      "Mill Run, Pensylvánie, USA"
+    ],
+    "lm_080": [
+      "Buckinghamský palác",
+      "Westminster, Londýn, Spojené království"
+    ],
+    "lm_081": [
+      "Space Needle",
+      "Seattle, Washington, USA"
+    ],
+    "lm_082": [
+      "Opera v Sydney",
+      "Sydney, Nový Jižní Wales, Austrálie"
+    ],
+    "lm_083": [
+      "Casa Batlló",
+      "Eixample, Barcelona, Španělsko"
+    ],
+    "lm_084": [
+      "Eiffelova věž",
+      "Paříž, Francie"
+    ],
+    "lm_085": [
+      "Chufuova (Velká) pyramida v Gíze",
+      "Gíza, u Káhiry, Egypt"
+    ],
+    "lm_086": [
+      "Tádž Mahal",
+      "Ágra, Uttarpradéš, Indie"
+    ],
+    "lm_087": [
+      "Skalní dóm",
+      "Jeruzalém"
+    ],
+    "lm_088": [
+      "Casa Milà (La Pedrera)",
+      "Barcelona, Španělsko"
+    ],
+    "lm_089": [
+      "One World Trade Center",
+      "Manhattan, New York, USA"
+    ],
+    "lm_090": [
+      "Petronas Towers",
+      "Kuala Lumpur, Malajsie"
+    ],
+    "lm_091": [
+      "Empire State Building",
+      "Manhattan, New York, USA"
+    ],
+    "lm_092": [
+      "Chrysler Building",
+      "Manhattan, New York, USA"
+    ],
+    "lm_096": [
+      "Zámek Neuschwanstein",
+      "Hohenschwangau, Bavorsko, Německo"
+    ],
+    "lm_098": [
+      "Guggenheimovo muzeum v Bilbau",
+      "Bilbao, Baskicko, Španělsko"
+    ],
+    "lm_099": [
+      "Zakázané město",
+      "Peking, Čína"
+    ],
+    "lm_100": [
+      "Velká čínská zeď",
+      "Severní Čína"
+    ],
+    "lm_101": [
+      "Chrám nebes",
+      "Peking, Čína"
+    ],
+    "lm_102": [
+      "Velká pagoda divoké husy",
+      "Si-an, Šen-si, Čína"
+    ],
+    "lm_103": [
+      "Palác Potála",
+      "Lhasa, Tibet, Čína"
+    ],
+    "lm_104": [
+      "Shanghai Tower",
+      "Pchu-tung, Šanghaj, Čína"
+    ],
+    "lm_105": [
+      "Věž Perla Orientu",
+      "Šanghaj, Čína"
+    ],
+    "lm_106": [
+      "Tokyo Skytree",
+      "Tokio, Japonsko"
+    ],
+    "lm_107": [
+      "Chrám Hórjúdži",
+      "Ikaruga, prefektura Nara, Japonsko"
+    ],
+    "lm_108": [
+      "Hrad Himedži",
+      "Himedži, prefektura Hjógo, Japonsko"
+    ],
+    "lm_109": [
+      "Chrám Sandžúsangendó",
+      "Higašijama, Kjóto, Japonsko"
+    ],
+    "lm_110": [
+      "El Castillo (Chichén Itzá)",
+      "Yucatán, Mexiko"
+    ],
+    "lm_111": [
+      "Angkor Vat",
+      "Siem Reap, Kambodža"
+    ],
+    "lm_112": [
+      "Koloseum",
+      "Řím, Itálie"
+    ],
+    "lm_113": [
+      "Fajsalova mešita",
+      "Islámábád, Pákistán"
+    ],
+    "lm_114": [
+      "Alhambra",
+      "Granada, Andalusie, Španělsko"
+    ],
+    "lm_115": [
+      "Citadela v Aleppu",
+      "Aleppo, Sýrie"
+    ],
+    "lm_116": [
+      "Borobudur",
+      "Magelang, Jáva, Indonésie"
+    ],
+    "lm_117": [
+      "Chrám Lakšmana",
+      "Khadžuráho, Madhjapradéš, Indie"
+    ],
+    "lm_118": [
+      "Lotosový chrám",
+      "Nové Dillí, Indie"
+    ],
+    "lm_119": [
+      "Jeskyně Adžanta",
+      "Aurangábád, Maháráštra, Indie"
+    ],
+    "lm_120": [
+      "Čánd Báorí",
+      "Abhaneri, Rádžasthán, Indie"
+    ],
+    "lm_121": [
+      "Chrámy v Khadžuráhu",
+      "Čhatarpúr, Madhjapradéš, Indie"
+    ],
+    "lm_122": [
+      "Zlatý chrám (Harmandir Sáhib)",
+      "Amritsar, Paňdžáb, Indie"
+    ],
+    "lm_123": [
+      "Prorokova mešita (Al-Masdžid an-Nabawí)",
+      "Medína, Saúdská Arábie"
+    ],
+    "lm_124": [
+      "Velká mešita v Mekce (Al-Masdžid al-Harám)",
+      "Mekka, Hidžáz, Saúdská Arábie"
+    ],
+    "lm_125": [
+      "Koncertní sál Harpa",
+      "Reykjavík, Island"
+    ],
+    "lm_126": [
+      "Centrum Hejdara Alijeva",
+      "Baku, Ázerbájdžán"
+    ],
+    "lm_127": [
+      "Katedrála v Brasílii",
+      "Brasília, Brazílie"
+    ],
+    "lm_128": [
+      "Muzeum umění v Milwaukee",
+      "Milwaukee, Wisconsin, USA"
+    ],
+    "lm_129": [
+      "Tančící dům",
+      "Praha, Česko"
+    ],
+    "lm_130": [
+      "Hotel Rjukjong",
+      "Pchjongjang, Severní Korea"
+    ],
+    "lm_131": [
+      "Velká mešita v Djenné",
+      "Djenné, Mali"
+    ],
+    "lm_132": [
+      "The Shard",
+      "Londýn, Anglie, Spojené království"
+    ],
+    "lm_133": [
+      "Santuario de Las Lajas",
+      "Ipiales, Nariño, Kolumbie"
+    ],
+    "lm_134": [
+      "Lloyd’s Building",
+      "Londýn, Anglie, Spojené království"
+    ],
+    "lm_135": [
+      "Hotel Parkroyal Collection Pickering",
+      "Singapur"
+    ],
+    "lm_136": [
+      "Klášter Taktshang („Tygří hnízdo“)",
+      "Paro, Bhútán"
+    ],
+    "lm_137": [
+      "Chrám Ranganáthasvámí",
+      "Šrírangam, Tamilnádu, Indie"
+    ],
+    "lm_138": [
+      "Santuário Dom Bosco",
+      "Brasília, Brazílie"
+    ],
+    "lm_139": [
+      "Kruhový dům v Moskvě („Bublik“)",
+      "Moskva, Rusko"
+    ],
+    "lm_140": [
+      "Šáhi Zinda",
+      "Samarkand, Uzbekistán"
+    ],
+    "lm_141": [
+      "Parthenón",
+      "Akropole, Athény, Řecko"
+    ],
+    "lm_143": [
+      "Kostel San Francisco Acatepec",
+      "San Francisco Acatepec, Puebla, Mexiko"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "crt": 1797109388,
+  "ver": 11,
+  "conf": {
+    "nextPos": 1,
+    "estTimes": true,
+    "activeDecks": [
+      1754676142019
+    ],
+    "sortType": "noteFld",
+    "timeLim": 0,
+    "sortBackwards": false,
+    "addToCur": true,
+    "curDeck": 1754676142019,
+    "newBury": true,
+    "newSpread": 0,
+    "dueCounts": true,
+    "curModel": 1984726250001,
+    "collapseTime": 1200
+  },
+  "dconf": {
+    "1": {
+      "name": "Default",
+      "replayq": true,
+      "lapse": {
+        "leechFails": 8,
+        "minInt": 1,
+        "delays": [
+          10
+        ],
+        "leechAction": 0,
+        "mult": 0
+      },
+      "rev": {
+        "perDay": 200,
+        "fuzz": 0.05,
+        "ivlFct": 1,
+        "maxIvl": 36500,
+        "ease4": 1.3,
+        "bury": true,
+        "minSpace": 1
+      },
+      "timer": 0,
+      "maxTaken": 60,
+      "usn": 0,
+      "new": {
+        "perDay": 20,
+        "delays": [
+          1,
+          10
+        ],
+        "separate": true,
+        "ints": [
+          1,
+          4,
+          7
+        ],
+        "initialFactor": 2500,
+        "bury": true,
+        "order": 1
+      },
+      "mod": 0,
+      "id": 1,
+      "autoplay": true
+    }
+  },
+  "base_js_hashes": {
+    "detail": "_cotw-globe-detail-e04bfa64.js",
+    "zones": "_cotw-globe-zones-5b861ab1.js"
+  }
+}

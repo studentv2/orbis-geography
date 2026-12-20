@@ -1,0 +1,45 @@
+name: Validate & Build Orbis Decks
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate JSON data, GUIDs, locales & JS engine
+        run: python scripts/validate_data.py
+
+      - name: Build all language decks (.apkg)
+        run: python scripts/build_deck.py --all
+
+      - name: Upload built decks as workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: orbis-apkg-builds
+          path: dist/*.apkg
+
+      - name: Publish GitHub Release on version tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            dist/*.apkg CREDITS_AND_LICENSES.txt \
+            --title "Orbis — 3D World Geography Extended ${GITHUB_REF_NAME}" \
+            --generate-notes

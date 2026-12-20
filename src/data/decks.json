@@ -1,0 +1,756 @@
+{
+  "1": {
+    "id": 1,
+    "mod": 1797631671,
+    "name": "Default",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1754676142019": {
+    "id": 1754676142019,
+    "mod": 1797683260,
+    "name": "Orbis",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "<div style=\"font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.55;max-width:680px;margin:0 auto\"><h3 style=\"margin:0 0 6px\">Orbis v2.0.1 Extended — Complete Interactive 3D World Atlas</h3><p style=\"margin:0 0 10px\">Complete geography &amp; world heritage atlas: <b>350 countries, territories, oceans &amp; regions + 144 iconic landmarks &amp; architectural monuments</b> with interactive 3D Globe, Flag Drawing Studio, <b>248 Country &amp; Territory Dossiers</b>, <b>115 visual Flag Duels</b>, GeoGuessr Pinpoint, Neighbors Blitz, and 64 Marine Passports.</p><ul style=\"margin:0 0 8px;padding-left:18px\"><li><b>Core path:</b> <code>01 Sovereign States</code> → <code>02 Continents</code> → <code>03 Oceans, Seas &amp; Straits</code> → <code>04 Dependencies &amp; Disputed</code>.</li><li><b>Extended mastery:</b> <code>06 Landmarks &amp; Architecture</code> and <code>07 Globe Challenges</code> (Flag/Capital → 3D Globe, Neighbors Blitz, GeoGuessr Pinpoint).</li><li><b>195 UN vs 205 Sovereign:</b> Filter by <code>tag:Geo::Status::UN-Member-Observer</code> (195) or <code>tag:Geo::Status::Sovereign</code> (205).</li></ul></div>",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1757501114962": {
+    "id": 1757501114962,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "All 195 UN sovereign states organized by skill (sorted Europe → Americas → Asia → Africa → Oceania inside each deck). Trivial city-state capitals (Monaco, Singapore, Vatican City, San Marino, Luxembourg) are suspended by default.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1762705246144": {
+    "id": 1762705246144,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::03 Capitals (Country → Capital)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1701455026058": {
+    "id": 1701455026058,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::06 Draw & Recall Flag",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1772592085763": {
+    "id": 1772592085763,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::04 Capitals Reverse (Capital → Country)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1710433171074": {
+    "id": 1710433171074,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::02 Flags (Flag → Country)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1772963604192": {
+    "id": 1772963604192,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::01 Maps (Map → Country)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1748960380457": {
+    "id": 1748960380457,
+    "mod": 1797631671,
+    "name": "Orbis::08 Extras (ISO, Borders) [Suspended]",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "ISO-2 / ISO-3 country codes and reverse Land Borders cards. Suspended by default so they don't dilute core study.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1726786369039": {
+    "id": 1726786369039,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Interactive 3D Globe mastery modes: Flag → 3D Globe, Capital → 3D Globe, Neighbors Blitz (find all land borders), and Capital Pinpoint (GeoGuessr).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1736608969507": {
+    "id": 1736608969507,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges::03 Neighbors Blitz",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1710502519461": {
+    "id": 1710502519461,
+    "mod": 1797631671,
+    "name": "Orbis::01 Sovereign States::05 Find on 3D Globe",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1751897594830": {
+    "id": 1751897594830,
+    "mod": 1797631671,
+    "name": "Orbis::04 Dependencies & Disputed",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "53 overseas territories, crown dependencies & partially recognized states — now with full interactive Country/Territory Dossiers.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1712670701038": {
+    "id": 1712670701038,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges::05 Dependencies Challenges [Suspended]",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1705163597503": {
+    "id": 1705163597503,
+    "mod": 1797631671,
+    "name": "Orbis::02 Continents",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "All 7 continents: map identification + interactive 3D Globe pinpoint.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1783243561843": {
+    "id": 1783243561843,
+    "mod": 1797631671,
+    "name": "Orbis::03 Oceans, Seas & Straits",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "64 oceans, seas, gulfs & strategic straits with interactive Marine Passports (depth, salinity, coasts) + 3D Globe pinpoint.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1733391095876": {
+    "id": 1733391095876,
+    "mod": 1797631671,
+    "name": "Orbis::05 Regions & Special Territories",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "31 iconic cultural/geographic regions & de-facto territories with 3D Globe pinpoint.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1723741630186": {
+    "id": 1723741630186,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "138 iconic landmarks & monuments (+ 6 architectural style reference cards) with custom 3D pins, GPS pinpoint (GeoGuessr), and WebP photo lightbox.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1737207794730": {
+    "id": 1737207794730,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture::01 Photo → Landmark",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1728754338199": {
+    "id": 1728754338199,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture::02 Landmark → Location",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1741354549578": {
+    "id": 1741354549578,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture::05 Styles & Info [Suspended]",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1777735329419": {
+    "id": 1777735329419,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges::01 Flag → 3D Globe",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1763664195224": {
+    "id": 1763664195224,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges::02 Capital → 3D Globe",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1720181699435": {
+    "id": 1720181699435,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture::03 Find on 3D Globe",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1729214415500": {
+    "id": 1729214415500,
+    "mod": 1797631671,
+    "name": "Orbis::07 Globe Challenges::04 Capital Pinpoint (GeoGuessr)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1701258297878": {
+    "id": 1701258297878,
+    "mod": 1797631671,
+    "name": "Orbis::06 Landmarks & Architecture::04 Pinpoint (GeoGuessr)",
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  }
+}
